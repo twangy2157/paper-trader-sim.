@@ -20103,3 +20103,12 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-11-28T23:21:40Z,ENTRY,7NrxW23trzGuDktUvXf81Umq9u7qg1VRrqY56F4mMhPz,DEG / SOL,0,4.93871421026e-05,100.0,control_no_momentum,,,412.7,score=0.00 momentum=-1%,control
 2026-11-28T23:21:40Z,ENTRY,Gx7CgNwnHZrZYK7FF9az7iRRoCTEmmg1ssSv45vVzVY7,RLEADER / SOL,0,2.08501421602e-05,100.0,control_no_momentum,,,412.7,score=0.00 momentum=0%,control
 2026-11-28T23:23:17Z,ENTRY,CQsjbGZfmct8DEidinzsc68qsWFCGcn95oGP6MC8p569,DCTY / SOL,0,2.90573806663e-05,100.0,control_no_momentum,,,412.7,score=0.00 momentum=0%,control
+2026-11-28T23:26:23Z,EXIT,GQ1PBosLC6U882ybxGZcfRNjnsFWLJXprafwPfb7dsoj,VGP / SOL,1,2.68012314951e-05,100.0,timeout,-9.06,-9.06,503.64,exit_bar=2026-11-28T23:24:00Z,mom
+2026-11-28T23:27:45Z,ENTRY,jXMoF7kEJUcGGXuT83ax8vzvLKbEjZmAoAZj6gfZZGh,Cooke / SOL,0,3.13485034026e-05,100.0,research_failed,,,503.64,score=0.00 momentum=15%,mom
+2026-11-28T23:29:15Z,EXIT,B3auUcmrKDrPHhRLKS5i1JrDaUrCLXrsGSzwq5ebS733,Huss / SOL,0,2.1503692709e-05,100.0,tp,92.63,92.63,503.64,exit_bar=2026-11-28T22:40:00Z,mom
+2026-11-28T23:30:31Z,ENTRY,GDmsUasREsDjZe6YWYxtxszQgHsRJoaCQDkLptUSjmWZ,DICE / SOL,0,3.61634778723e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=-0%,control
+2026-11-28T23:32:01Z,ENTRY,14DejFkUPjarfbKZvj6KJzpSLH2xxir8kyg6g2zn59R9,Fortnite2 / SOL,0,5.59211624009e-05,100.0,research_failed,,,503.64,score=0.00 momentum=103%,mom
+2026-11-28T23:33:17Z,ENTRY,6kBRNYTDBB6DuwzT3vqaUP8MVtt3vYh1ZZaaTzaoZSz9,$AURA / SOL,0,9.73868446891e-06,100.0,control_no_momentum,,,503.64,score=0.00 momentum=-0%,control
+2026-11-28T23:34:32Z,ENTRY,HkA65Z1hxp69sjNt3z9d4vwcA2vyxXNH5koFgkLCr67D,FORTNITE2 / SOL,0,6.19783820656e-05,100.0,research_failed,,,503.64,score=0.00 momentum=37%,mom
+2026-11-28T23:34:32Z,ENTRY,6GEnjGTRsZzNwD6NLG5wtn1N9D32NFnFejjGa2oqQBpN,SpaceXCoin / SOL,0,2.55663249311e-05,100.0,research_failed,,,503.64,score=0.00 momentum=58%,mom
+2026-11-28T23:36:02Z,EXIT,DhDo6ErcGHxBiLZjtF5WB2Qk6QgP8hV8WZD47QjgQjKT,PUBG UC / USDC,0,1.25892079264e-05,100.0,timeout,-9.43,-9.43,503.64,exit_bar=2026-11-28T23:34:00Z,control
