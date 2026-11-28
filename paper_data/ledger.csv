@@ -20078,3 +20078,11 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-11-28T22:39:19Z,EXIT,5aBx7iYreKMjvW7ZUbMbJg2xDPkpKjJE9s1nqnLUuqGC,Duckcat / SOL,0,3.93382887443e-05,100.0,tp,-100.01,-100.01,412.7,exit_bar=2026-11-28T22:04:00Z,mom
 2026-11-28T22:40:43Z,EXIT,4nKoP5NsvvJaChV2ZQLi49WutRpB8UBQSnhVhqhJvfh9,SATINU / USDC,0,6.84356028655e-06,100.0,timeout,-9.69,-9.69,412.7,exit_bar=2026-11-28T22:37:00Z,control
 2026-11-28T22:40:43Z,ENTRY,8foW1DTtwVyKFK7G47eufRYLBkhdfE2wkGWKcuUk6h7h,mrdog / SOL,0,1.59293822462e-05,100.0,control_no_momentum,,,412.7,score=0.00 momentum=-31%,control
+2026-11-28T22:42:25Z,FAILED,GhdEgome91mH6wgPVW7n1ZGMBv6vP24gBF6Aumk22ExA,uinhim / SOL,0,1.16643700433e-05,0,tx_failed,-0.5,,412.7,"buy reverted, tip lost",control
+2026-11-28T22:42:25Z,ENTRY,6jsHYN7FjFhqs5ae2wyYhh1EtyEqBpaDB8vLdZGgn2KJ,Artcoin / SOL,0,2.19451073033e-05,100.0,control_no_momentum,,,412.7,score=0.00 momentum=0%,control
+2026-11-28T22:43:55Z,ENTRY,ChsZ5DxSKcbUgpbeYHekiZgeXHXEt6XpDnu6HoEyG1cV,BADCAT / SOL,0,2.26797377627e-05,100.0,control_no_momentum,,,412.7,score=0.00 momentum=-0%,control
+2026-11-28T22:45:25Z,ENTRY,3EyJrz4fFwQoqFnFHELirA5eru1qJwuVkZNN5ZdDsCY5,NEX Ai / SOL,0,1.88935696735e-05,100.0,research_failed,,,412.7,score=0.00 momentum=28%,mom
+2026-11-28T22:46:55Z,ENTRY,GXTo7TzsYhPEpDbY59Nav18vH3NLpUaHqzEf5aXVihk9,mrdog / SOL,0,1.1991918876e-05,100.0,research_failed,,,412.7,score=0.00 momentum=93%,mom
+2026-11-28T22:48:25Z,EXIT,4gmJJUvyRfc6KYmRwdjQxmk6kaGi3SEhBqiQibjxGWCb,MoonBoy / SOL,0,4.94568006268e-07,100.0,rug,-100.02,-100.02,412.7,exit_bar=2026-11-28T22:46:00Z,control
+2026-11-28T22:49:55Z,EXIT,GTEU87aCzBhqM24dZvjHBoYe7ZbMszMXbDZcoBDkikpm,APPLE / SOL,0,8.15757050197e-08,100.0,rug,-100.75,-100.75,412.7,exit_bar=2026-11-28T21:53:00Z,mom
+2026-11-28T22:51:25Z,EXIT,9HPkjhfUQGSvfU6PVtUMoJkbMev6doFdv8uB3cQpcrGb,income / SOL,0,9.00181160338e-06,100.0,timeout,-10.81,-10.81,412.7,exit_bar=2026-11-28T22:49:00Z,control
