@@ -19981,3 +19981,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-11-28T20:20:18Z,ENTRY,2qyVFqUtTqSzPxCrvCeH7oYswhGo5SFqzZ3qDnQiGenT,RECRUIT / SOL,0,2.55266115505e-05,100.0,control_no_momentum,,,512.7,score=0.00 momentum=2%,control
 2026-11-28T20:21:41Z,ENTRY,Ef6Yt1yiYiSJFSNXmXyyUcBBw5BpY6HrWWNFq7WubnNg,Datacat / SOL,0,1.42488175887e-05,100.0,research_failed,,,512.7,score=0.00 momentum=180%,mom
 2026-11-28T20:21:41Z,ENTRY,G68dm6ENgwEkap5MqrjEiBJHsFN6BVfd6QYcV4Wxrk8C,Movement / SOL,0,2.07829564082e-05,100.0,control_no_momentum,,,512.7,score=0.00 momentum=2%,control
+2026-11-28T20:27:40Z,ENTRY,NwYftoHCeYRjsQxqZZ2J4VnGwxQ4sSF8J6xjRro5uLz,PEPE / SOL,0,4.51383734185e-05,100.0,control_no_momentum,,,512.7,score=0.00 momentum=-0%,control
+2026-11-28T20:27:40Z,ENTRY,EQ9mK7nJqBVPt2FMggfX2n6p2FXGr434fxQa9WK3kU3J,BASKET / SOL,0,6.57911269732e-05,100.0,control_no_momentum,,,512.7,score=0.00 momentum=7%,control
+2026-11-28T20:29:17Z,FAILED,69vpT6VmDh8GeSPinEmCuXUwtYbdqYaf3iuNCD558tit,MoonBoy / SOL,0,1.4028320564e-05,0,tx_failed,-0.5,,512.7,"buy reverted, tip lost",mom
+2026-11-28T20:30:40Z,ENTRY,GSSWDYFTHkt9Ct2AaizUp2ZK4nxAAc9RMBVsgiaqGfRF,NAVE / SOL,0,1.61488017037e-05,100.0,research_failed,,,512.7,score=0.00 momentum=96%,mom
