@@ -20059,3 +20059,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-11-28T22:03:03Z,EXIT,Gpp1LZjXqBnR1GevnKqLjGBUnJ67ZsnPwSQHNZsKXKHV,NPC / TTWO,0,5.40066180533e-06,100.0,sl,-39.82,-39.82,512.7,exit_bar=2026-11-28T21:00:00Z,control
 2026-11-28T22:04:25Z,EXIT,FV7zLvVqA6LUV55Pv7EC3MyiT8PjojKcusqyVYiB12QT,KLM / SOL,0,1.37242622616e-06,100.0,rug,-99.1,-99.1,512.7,exit_bar=2026-11-28T21:19:00Z,mom
 2026-11-28T22:05:56Z,ENTRY,FQP3DMfj8PWUHLoX38F1JUVXRxGXJ4fBiUdu9qhLHRxS,Optimus / SOL,0,6.68398955271e-05,100.0,research_failed,,,512.7,score=0.00 momentum=15%,mom
+2026-11-28T22:11:47Z,ENTRY,DR1jXtUFJctgbmkgnwvCqWLBvw8EV9scPnmNHB5hTPBm,KarenBench / SOL,0,2.74096482112e-05,100.0,research_failed,,,512.7,score=0.00 momentum=81%,mom
+2026-11-28T22:14:33Z,ENTRY,GcNEjzimfwbdi5bFrppqybEb5jRK7gcDvpSJRNqqB5H9,MGOAT / SOL,0,7.84414788646e-06,100.0,control_no_momentum,,,512.7,score=0.00 momentum=0%,control
+2026-11-28T22:14:33Z,ENTRY,AuX32UUKZSjP3qBAWMonGeB5YmWPchsZiUhejxDJsXTZ,KarenBench / SOL,0,1.87848899074e-05,100.0,research_failed,,,512.7,score=0.00 momentum=46%,mom
+2026-11-28T22:16:10Z,EXIT,6vLAweQso1GzphNoY1Z71u9rBESjjvHzFeHJRGgEkUTN,PEPMAS / SOL,0,3.29051094013e-05,100.0,tp,-100.01,-100.01,512.7,exit_bar=2026-11-28T21:32:00Z,control
+2026-11-28T22:17:26Z,FAILED,2fdDNLFczzvWoazM6Krzuit6qCuvAWqS47FTiTtrgzap,nelson / SOL,0,2.08984613122e-05,0,tx_failed,-0.5,,512.7,"buy reverted, tip lost",mom
+2026-11-28T22:18:56Z,EXIT,3RMu5qThhk4SKbUdTTsa8qm7ywhq7qmzcKvBgvFofr9X,PEPMAS / SOL,0,2.79985542393e-05,100.0,timeout,-4.34,-4.34,512.7,exit_bar=2026-11-28T22:17:00Z,mom
