@@ -19973,3 +19973,11 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-11-28T20:09:41Z,ENTRY,7EmCrrR5gVdcJgN7WJRGEqP9nhmivVG5oi7vDGhYvKPg,69 / SOL,0,2.12697026688e-05,100.0,control_no_momentum,,,512.7,score=0.00 momentum=-0%,control
 2026-11-28T20:11:18Z,EXIT,4fVH77DEdfb4KeBQ4usGegV1y4QC7qhoqHMP92fdvoDJ,Stefan / SOL,0,2.45694751896e-05,100.0,timeout,-3.91,-3.91,512.7,exit_bar=2026-11-28T13:48:00Z,mom
 2026-11-28T20:11:18Z,ENTRY,6AEo9rgaB1eu5XsnYUyGJufXjkSS2kYXzJtWZJTzMc1b,FORGIE / SOL,0,5.28426119415e-06,100.0,control_no_momentum,,,512.7,score=0.00 momentum=-3%,control
+2026-11-28T20:12:47Z,EXIT,Gsmj9oYxEqtFtE98cKW5sLdzZZXgUkub6o1WV62iysiA,EAGLE / SOL,0,1.77528063626e-06,100.0,rug,-100.02,-100.02,512.7,exit_bar=2026-11-28T13:55:00Z,control
+2026-11-28T20:14:17Z,EXIT,47f5HzxcAzmTUULHpTFsPhCio2C8uruajVREctgr7zbj,XCAT / SPCX,0,7.0010422709e-06,100.0,sl,-37.78,-37.78,512.7,exit_bar=2026-11-28T13:03:00Z,control
+2026-11-28T20:15:40Z,EXIT,4WVNWupN99GJTZ4mtaR9NxCk39U3zQbPJQsUShL8qSGq,CLOVE / SOL,0,1.67831961682e-05,100.0,timeout,-6.5,-6.5,512.7,exit_bar=2026-11-28T14:03:00Z,control
+2026-11-28T20:17:17Z,FAILED,7DtMy9wTJeYLUGBfPWGKdNK94bJmpd6ePgucY5LgAt43,Zortoise / ZEC,0,1.14850183769e-05,0,tx_failed,-0.5,,512.7,"buy reverted, tip lost",control
+2026-11-28T20:18:40Z,FAILED,F8Z36ELdZ5AEQSxyM6NkGt1bb3oLN6eTkCKfA5fSxPBU,Artcat / SOL,0,2.35533475567e-05,0,tx_failed,-0.5,,512.7,"buy reverted, tip lost",mom
+2026-11-28T20:20:18Z,ENTRY,2qyVFqUtTqSzPxCrvCeH7oYswhGo5SFqzZ3qDnQiGenT,RECRUIT / SOL,0,2.55266115505e-05,100.0,control_no_momentum,,,512.7,score=0.00 momentum=2%,control
+2026-11-28T20:21:41Z,ENTRY,Ef6Yt1yiYiSJFSNXmXyyUcBBw5BpY6HrWWNFq7WubnNg,Datacat / SOL,0,1.42488175887e-05,100.0,research_failed,,,512.7,score=0.00 momentum=180%,mom
+2026-11-28T20:21:41Z,ENTRY,G68dm6ENgwEkap5MqrjEiBJHsFN6BVfd6QYcV4Wxrk8C,Movement / SOL,0,2.07829564082e-05,100.0,control_no_momentum,,,512.7,score=0.00 momentum=2%,control
