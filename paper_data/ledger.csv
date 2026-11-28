@@ -20071,3 +20071,10 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-11-28T22:26:26Z,EXIT,A2EqYaZo3A1GBp1zDR5UnkAUhTxV6w1uUjL1nvu2bjdE,COCOA / SOL,0,0.000999719247561,100.0,timeout,-3.03,-3.03,412.7,exit_bar=2026-11-28T22:24:00Z,control
 2026-11-28T22:27:56Z,ENTRY,B3auUcmrKDrPHhRLKS5i1JrDaUrCLXrsGSzwq5ebS733,Huss / SOL,0,1.07518463545e-05,100.0,research_failed,,,412.7,score=0.00 momentum=129%,mom
 2026-11-28T22:29:26Z,EXIT,AmoR1XDaRqNdNNwoL1rnE2SQREeidYd3yhV2w9Ndjbgc,Datacat / SOL,0,2.36886577704e-05,100.0,tp,-100.01,-100.01,412.7,exit_bar=2026-11-28T21:39:00Z,mom
+2026-11-28T22:31:02Z,FAILED,4WYpcZzesi1A9UyDFWnTLoWNKsRWuRa9FxNVcKBFdfdz,fresh / SOL,0,3.36799195212e-05,0,tx_failed,-0.5,,412.7,"buy reverted, tip lost",mom
+2026-11-28T22:33:19Z,ENTRY,DhDo6ErcGHxBiLZjtF5WB2Qk6QgP8hV8WZD47QjgQjKT,PUBG UC / USDC,0,1.32246054896e-05,100.0,control_no_momentum,,,412.7,score=0.00 momentum=0%,control
+2026-11-28T22:34:42Z,ENTRY,C9gnnBQvvkPivNpezvYnRrQCCxVZ5rW4AASj3oBpvAD8,BURN / SOL,0,1.4298237897e-05,100.0,control_no_momentum,,,412.7,score=0.00 momentum=-37%,control
+2026-11-28T22:37:42Z,ENTRY,3JcVb4UBou2VEpkUS2adgPby8GdXrh49e8vmKbrtFY52,beer / SOL,0,1.26056055754e-05,100.0,control_no_momentum,,,412.7,score=0.00 momentum=0%,control
+2026-11-28T22:39:19Z,EXIT,5aBx7iYreKMjvW7ZUbMbJg2xDPkpKjJE9s1nqnLUuqGC,Duckcat / SOL,0,3.93382887443e-05,100.0,tp,-100.01,-100.01,412.7,exit_bar=2026-11-28T22:04:00Z,mom
+2026-11-28T22:40:43Z,EXIT,4nKoP5NsvvJaChV2ZQLi49WutRpB8UBQSnhVhqhJvfh9,SATINU / USDC,0,6.84356028655e-06,100.0,timeout,-9.69,-9.69,412.7,exit_bar=2026-11-28T22:37:00Z,control
+2026-11-28T22:40:43Z,ENTRY,8foW1DTtwVyKFK7G47eufRYLBkhdfE2wkGWKcuUk6h7h,mrdog / SOL,0,1.59293822462e-05,100.0,control_no_momentum,,,412.7,score=0.00 momentum=-31%,control
