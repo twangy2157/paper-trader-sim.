@@ -20004,3 +20004,10 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-11-28T20:50:35Z,FAILED,2WCwWAcj4p56E6CLQzTm3uX5c1itYQrQkAnAxJyamrxu,KLM / SOL,0,0.000201894973072,0,tx_failed,-0.5,,512.7,"buy reverted, tip lost",mom
 2026-11-28T20:50:35Z,FAILED,4fDA98xBEWTwv5Sq6i85XnKHMJ6GGJ2dhNTof9UzPyaS,KLM / SOL,0,9.2664087413e-05,0,tx_failed,-0.5,,512.7,"buy reverted, tip lost",mom
 2026-11-28T20:53:36Z,ENTRY,CZC6bWsmaYMViCDtrVdWoccnnAkVjEARh72ACh36X4UH,BENJIEZ / SOL,0,1.96265325833e-05,100.0,research_failed,,,512.7,score=0.00 momentum=231%,mom
+2026-11-28T20:56:45Z,FAILED,6gwrXxHAfBwNRJrrh5pu8a2ukPfwre8hri9zYgxCgWYe,Piano / SOL,0,6.59915866093e-05,0,tx_failed,-0.5,,512.7,"buy reverted, tip lost",control
+2026-11-28T20:56:45Z,ENTRY,2jti1nukZdFcXsiu3YEs5yiJ433z8AUTR4dULbEz74L4,Snowball / SOL,0,2.19683135967e-05,100.0,research_failed,,,512.7,score=0.00 momentum=39%,mom
+2026-11-28T20:58:22Z,ENTRY,BVJoc87smNYXxpCuzx7uefxYCbmTbs5or1dmiHLQ8uWA,KLM / SOL,0,9.42546180081e-05,100.0,research_failed,,,512.7,score=0.00 momentum=82%,mom
+2026-11-28T20:59:44Z,ENTRY,Gpp1LZjXqBnR1GevnKqLjGBUnJ67ZsnPwSQHNZsKXKHV,NPC / TTWO,0,8.34312520181e-06,100.0,control_no_momentum,,,512.7,score=0.00 momentum=-21%,control
+2026-11-28T20:59:44Z,ENTRY,FV7zLvVqA6LUV55Pv7EC3MyiT8PjojKcusqyVYiB12QT,KLM / SOL,0,7.06866107944e-05,100.0,research_failed,,,512.7,score=0.00 momentum=17%,mom
+2026-11-28T21:01:23Z,EXIT,H3C2nrrsnbw9FBcweBpxd3dD2gMuWibTT6BGCAJ3abuA,MONEYT / SOL,0,1.94724908863e-05,100.0,timeout,-8.22,-8.22,512.7,exit_bar=2026-11-28T21:00:00Z,mom
+2026-11-28T21:02:46Z,EXIT,8SZqHPA9v4y8gC6t5A9Sd3CCeT399WByKPTHQh9Lddhk,Dojo. / SOL,0,2.21630388233e-05,100.0,rug,-4.81,-4.81,512.7,exit_bar=2026-11-28T21:00:00Z,control
