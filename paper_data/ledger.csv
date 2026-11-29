@@ -20218,3 +20218,12 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-11-29T07:33:38Z,ENTRY,CQjXf9M2VTDcK47PRueyYkxNnvCAzJXmbjVhULHHQc2S,OMG / SOL,0,1.08353405673e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=0%,control
 2026-11-29T07:33:38Z,ENTRY,7y4TbU9NKhCvX16sY7T2M7xTgES1mwvTemM6kPCtNWmh,FOW / SOL,0,1.29094223243e-05,100.0,research_failed,,,503.64,score=0.00 momentum=81%,mom
 2026-11-29T07:35:17Z,ENTRY,6Ag9ap5t8Z1m4wkJRh2KoaCBK5joEDMYHxgygv4Mdpud,MoonBoy / SOL,0,5.07673333356e-05,100.0,research_failed,,,503.64,score=0.00 momentum=68%,mom
+2026-11-29T07:38:17Z,ENTRY,G7Nk1esBxSBUKENbMpMLq7LF8qWMmRyyXHQe7fei9Z4c,Wisdom / SOL,0,1.25791725078e-05,100.0,research_failed,,,503.64,score=0.00 momentum=66%,mom
+2026-11-29T07:39:41Z,ENTRY,J8ycd8PrLgqWSkZ9GKRPFHFQUSPbq7ZJVSVz1kwuTb8d,ICE / SOL,0,1.61418916279e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=6%,control
+2026-11-29T07:42:43Z,ENTRY,9VTgFHr8pmnFh3CcCqBaTfjYFuodGXqxbvCezzCUuBfB,Ageis / SOL,0,1.31279978657e-05,100.0,research_failed,,,503.64,score=0.00 momentum=64%,mom
+2026-11-29T07:42:43Z,FAILED,7Uq5MFb3WzzzkTWjEdXJaAS4s3m9Be4fyS3LKANZpkY9,nelson / SOL,0,4.57793346901e-05,0,tx_failed,-0.5,,503.64,"buy reverted, tip lost",mom
+2026-11-29T07:42:43Z,ENTRY,8nS9bV4HNQXht6eE8aaks8LyFQeosMq7fASfRrBUBzoQ,SPACEX / SOL,0,2.16835322166e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=0%,control
+2026-11-29T07:44:21Z,ENTRY,4Hp2y4EjWVDL5qeg5YbUtRtUFMZC2xhVeiaygQkCxD2R,OKKZ / USDT,0,1.00713056337,100.0,control_no_momentum,,,503.64,score=0.00 momentum=0%,control
+2026-11-29T07:45:45Z,ENTRY,4MXAm9j5kFAS5jx27M1ezaEvZyAhgrZdFq9AFitcFc5V,SUN / SOL,0,2.17359929728e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=0%,control
+2026-11-29T07:45:45Z,ENTRY,DLLUnjfFxSsggXoyNjVU6PbyC1pe6tsabU7SRHvdPc9p,BI / SOL,0,2.07286240225e-05,100.0,research_failed,,,503.64,score=0.00 momentum=171%,mom
+2026-11-29T07:47:23Z,FAILED,ATZ9i1ZBKLCRN4KmLGmvbuvpYVhTU2D2S9wjQi9Bzmha,JENSEN / SOL,0,2.4750622652e-05,0,tx_failed,-0.5,,503.64,"buy reverted, tip lost",mom
