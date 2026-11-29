@@ -20496,3 +20496,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-11-29T20:45:27Z,FAILED,8F3ub4nnUisu75KvfjMmunk4GvF1oJDFBgru3nRPWnc2,Newari / SOL,0,2.93117711119e-05,0,tx_failed,-0.5,,503.64,"buy reverted, tip lost",mom
 2026-11-29T20:46:58Z,ENTRY,4kjb9ZJ8K1BCaHQTcsYsq3QD4FGzBV5FvFjPZjqLNRgU,pup / SOL,0,1.6770216228e-08,100.0,control_no_momentum,,,503.64,score=0.00 momentum=0%,control
 2026-11-29T20:46:58Z,ENTRY,53KNRBHFvtNhGo5rxvW4qTkwmDCGiL81MZ8kP9Z3J72Y,Newari / SOL,0,5.9332046691e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=1%,control
+2026-11-29T20:51:27Z,ENTRY,H26vr92EkgX4WLMGR7UNdv53mDdRNj6pepTzd4bYjbsh,SOLPEPE / SOL,0,1.63729311161e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=0%,control
+2026-11-29T20:52:58Z,ENTRY,7EmQWSVg5yWLX3UhUpk7SttxH8RseGc9xZbcLLVj5qT2,WEIRDCAT / SOL,0,6.7219021504e-06,100.0,control_no_momentum,,,503.64,score=0.00 momentum=0%,control
+2026-11-29T20:52:58Z,ENTRY,sZpcsj78pvDzcqLjpLbuiDxwkAQwzGGXVM5wbZYa9Kb,CAT / SOL,0,8.06819611769e-06,100.0,control_no_momentum,,,503.64,score=0.00 momentum=-15%,control
+2026-11-29T20:55:59Z,ENTRY,HAYVutTZ26ixqzXkqRQWEYcQ39PRrsemQtE2C4QzQvX3,SOLBRO / SOL,0,0.000197005206194,100.0,research_failed,,,503.64,score=0.00 momentum=113%,mom
+2026-11-29T20:57:29Z,ENTRY,5KozDWr6J4h32VhszTVNK9gRUBzbpFvaqX41qx9pTnVh,KarenBench / SOL,0,1.01479103247e-05,100.0,research_failed,,,503.64,score=0.00 momentum=39%,mom
