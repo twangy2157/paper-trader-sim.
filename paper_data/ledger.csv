@@ -20362,3 +20362,11 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-11-29T10:02:29Z,ENTRY,92Sn7CfBKVnUirfN7BuQ1hdStApprgWVY2fd9jwC7YiQ,SATINU / SOL,0,9.41105788305e-06,100.0,control_no_momentum,,,503.64,score=0.00 momentum=0%,control
 2026-11-29T10:04:01Z,EXIT,2TTtk7eAwsxvs2oQGCRk8qoio6DsDKmnMKBmGCExm48S,$CAT / SOL,0,6.94489412345e-06,100.0,timeout,-9.69,-9.69,503.64,exit_bar=2026-11-29T10:02:00Z,control
 2026-11-29T10:05:25Z,FAILED,DoA5Lk9kpzvssVaP2zNxsPKk9K9xwzcrvZXNdW3rbSXB,WISHFROG / SOL,0,1.94914010906e-05,0,tx_failed,-0.5,,503.64,"buy reverted, tip lost",mom
+2026-11-29T10:06:54Z,ENTRY,M8bipRbb45nX4YxEtvVHXgP5WfcCafnFo6J6LiJZwm7,TVMARE / SOL,0,5.67244732751e-05,100.0,research_failed,,,503.64,score=0.00 momentum=31%,mom
+2026-11-29T10:08:25Z,ENTRY,34JfKGLMzcxdxXLz99N7ddvD8jktrdEEBwYbTnxDsTwt,NI / SOL,0,1.53263326447e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=3%,control
+2026-11-29T10:09:49Z,FAILED,YchKPWng1tqrx3EdaBdWxhnmn66g1wePZ9njCNEhEDh,HAKIMI / SOL,0,2.65547840486e-05,0,tx_failed,-0.5,,503.64,"buy reverted, tip lost",mom
+2026-11-29T10:11:27Z,FAILED,DwT8JYYQShxi4bPMoRuTUuvkPvYASd5Goed5R9Z5zwp2,Bitcoin / SOL,0,2.18478664613e-05,0,tx_failed,-0.5,,503.64,"buy reverted, tip lost",mom
+2026-11-29T10:12:58Z,FAILED,BnDL3UdsqJSQ2SnWyPqxb1gzN5bJEreNpCpXCEBNwiZZ,ICE / SOL,0,2.0690436125e-05,0,tx_failed,-0.5,,503.64,"buy reverted, tip lost",mom
+2026-11-29T10:14:29Z,ENTRY,2KA7zuSBzPUYzkhy3MBpkmqcYT8YBpkBduJCQRzjGCgS,SHARK / SOL,0,2.1907164065e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=0%,control
+2026-11-29T10:14:29Z,ENTRY,3ASf7Ph5JAxc76Xo6guSDFt82sGAQNnpaEPAtmSfqkyL,MONTRA / SOL,0,1.74398448247e-05,100.0,research_failed,,,503.64,score=0.00 momentum=13%,mom
+2026-11-29T10:16:00Z,ENTRY,4VfVSQPde7yAEW4DbwkTYyT9giWjr4E2tX8oWkv3r5dM,XRPCOMMA / SOL,0,3.79344762593e-05,100.0,research_failed,,,503.64,score=0.00 momentum=15%,mom
