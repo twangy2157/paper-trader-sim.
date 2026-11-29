@@ -20501,3 +20501,13 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-11-29T20:52:58Z,ENTRY,sZpcsj78pvDzcqLjpLbuiDxwkAQwzGGXVM5wbZYa9Kb,CAT / SOL,0,8.06819611769e-06,100.0,control_no_momentum,,,503.64,score=0.00 momentum=-15%,control
 2026-11-29T20:55:59Z,ENTRY,HAYVutTZ26ixqzXkqRQWEYcQ39PRrsemQtE2C4QzQvX3,SOLBRO / SOL,0,0.000197005206194,100.0,research_failed,,,503.64,score=0.00 momentum=113%,mom
 2026-11-29T20:57:29Z,ENTRY,5KozDWr6J4h32VhszTVNK9gRUBzbpFvaqX41qx9pTnVh,KarenBench / SOL,0,1.01479103247e-05,100.0,research_failed,,,503.64,score=0.00 momentum=39%,mom
+2026-11-29T21:00:28Z,ENTRY,3EErrJaHYWSsU73v1yGQ3oiYteQ6d26fKYLy8y5mzFzM,SOLBRO / SOL,0,5.7300390749e-05,100.0,research_failed,,,503.64,score=0.00 momentum=236%,mom
+2026-11-29T21:01:59Z,ENTRY,ArSL7YaVgtYr4PdT36T1DN739uZUk4XPPPSLo6e69GoB,SOLBRO / SOL,0,4.47182000857e-06,100.0,control_no_momentum,,,503.64,score=0.00 momentum=6%,control
+2026-11-29T21:01:59Z,ENTRY,7e7NvX3ZDVCNgbVhDLGxAysESJoWssb7uRqCwTErzHgK,GROKTIMUS / SOL,0,1.29004004208e-05,100.0,research_failed,,,503.64,score=0.00 momentum=77%,mom
+2026-11-29T21:03:30Z,ENTRY,CU4X6faKVoGSDsKeVQS6PBHKgquRGHnKqhSK3AJ2GE8x,dogbaton / SOL,0,1.44141263366e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=0%,control
+2026-11-29T21:03:30Z,FAILED,AXj9gAXpKNtaATFjFAfUSYst49LJGmBD25iad6dEQaRH,SOLBRO / SOL,0,8.52030245277e-05,0,tx_failed,-0.5,,503.64,"buy reverted, tip lost",mom
+2026-11-29T21:05:00Z,FAILED,B7p9VXKXTfMEHLp6kf2de6TMostBYdgdqMPC5dnirTYh,SOLBRO / SOL,0,2.03527567593e-05,0,tx_failed,-0.5,,503.64,"buy reverted, tip lost",control
+2026-11-29T21:05:00Z,ENTRY,4FarMAvvAZ4DdESJYAXnswxQMc3YDVi5FMv2uAGynBgg,GROKTIMUS / SOL,0,2.69259381679e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=-0%,control
+2026-11-29T21:06:23Z,ENTRY,CcLYtATuzZDSoLfMXHy9Yt75dbpB6nDTHkETzsvZTK3z,SHARDS / SOL,0,1.99140128514e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=-0%,control
+2026-11-29T21:07:47Z,ENTRY,52ro61xkzaHxdqAMuAkpRr7UW1kBMKBgRgnYpMEaij76,$BWIZ / SOL,0,7.72713405857e-06,100.0,control_no_momentum,,,503.64,score=0.00 momentum=0%,control
+2026-11-29T21:09:17Z,ENTRY,3aP4zjhtLtut371u7GzMMd9dPWoeiKkmaCTfYqXhbgNk,JINGWA / SOL,0,9.24706847159e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=6%,control
