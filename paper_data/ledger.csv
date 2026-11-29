@@ -20235,3 +20235,16 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-11-29T07:55:04Z,ENTRY,6q69DcHb8Gyd6cZDBjk97XLdnPKsGz2TFnFFcZckCCmB,STEADY / SOL,0,1.2281826127e-05,100.0,research_failed,,,503.64,score=0.00 momentum=148%,mom
 2026-11-29T07:55:04Z,ENTRY,FcGsdUnNsAZBy1HtSu6XbAmp7FihbE34s4B5txtwQQ59,MoonBoy / SOL,0,2.827259553e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=-0%,control
 2026-11-29T07:57:58Z,ENTRY,8EGahrjQsH8FvRe2LzobRTs2z4tBz2C9uxZ5jKvGK993,Basketball / SOL,0,1.24145720262e-05,100.0,research_failed,,,503.64,score=0.00 momentum=90%,mom
+2026-11-29T07:59:35Z,EXIT,GLitG3WhiYbfqmTFe4ktcAPmEJVzZTmaCGjeeMEA7Gs,Falkoil / SOL,0,0.0319683364264,100.0,rug,-100.02,-100.02,503.64,exit_bar=2026-11-29T07:57:00Z,control
+2026-11-29T07:59:35Z,ENTRY,BUyGZxDbqZ6FB7BwVnPgMXYhbHUCKQyyE6LHnihpS5ff,MoonBoy / SOL,0,9.37036667584e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=5%,control
+2026-11-29T07:59:35Z,ENTRY,Gvn5rDjgHa4C7aU2NoMwTyGkG1rUSGLAaJ72JYRqZqWw,kittylick / SOL,0,1.65258267957e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=0%,control
+2026-11-29T08:01:13Z,EXIT,Fdd5hvs1TaqSgACecTRhJad69FAWgYiYoaqHYr354qiA,GIF / SOL,0,2.87236750194e-05,100.0,rug,-5.64,-5.64,503.64,exit_bar=2026-11-29T07:57:00Z,control
+2026-11-29T08:02:37Z,EXIT,8YVmzGASejobPUUPchpCseNNzhToTetKbMxFZ5rK57zp,ELONSERV / SOL,0,0.000412298791838,100.0,tp,94.93,94.93,503.64,exit_bar=2026-11-29T07:07:00Z,mom
+2026-11-29T08:02:37Z,ENTRY,GAov32Ewy86LyZKnsDC5FnZ8AU8UxUiZYdiV1xx1nHBt,FOW / SOL,0,1.83350914232e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=-55%,control
+2026-11-29T08:02:37Z,ENTRY,36SKhNFAzvr2aUfkPdhnNH3RsZ19jKWp82BGkctX1Pd4,SENT / USDC,0,0.0251777801585,100.0,control_no_momentum,,,503.64,score=0.00 momentum=0%,control
+2026-11-29T08:04:15Z,EXIT,EnkvRuCu1ASUHeVxFnwnJmot5dpKbZ97DyNVXmnLejR7,Rebirth / SOL,0,18.8695043364,100.0,timeout,-4.48,-4.48,503.64,exit_bar=2026-11-29T08:02:00Z,mom
+2026-11-29T08:04:15Z,ENTRY,2Qrbako7YS3PyG1FbkFve5HzRqcms3mcjbgHqSdePeou,SXSN / SOL,0,6.82306269605e-06,100.0,control_no_momentum,,,503.64,score=0.00 momentum=4%,control
+2026-11-29T08:05:39Z,ENTRY,AkktvojuNpnLNzUJz12XudtgYwHdDJvcS35dWGsyFUKw,POLICE / SOL,0,2.16122085868e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=0%,control
+2026-11-29T08:05:39Z,ENTRY,FBTq6HdsETustxQGzvEoiPQmNgkFgv4qRVtGPDsMEsgX,DUGE / SOL,0,9.27359343075e-05,100.0,research_failed,,,503.64,score=0.00 momentum=16%,mom
+2026-11-29T08:07:17Z,EXIT,G1L2qG8kFb1rNDidEZXXTwrdcbmaAJy75SNwwDSEHs1v,AIDINU / SOL,0,1.2811131993e-05,100.0,rug,-100.02,-100.02,503.64,exit_bar=2026-11-29T08:05:00Z,mom
+2026-11-29T08:08:34Z,ENTRY,CD7yNg8KFrwY9K9TVQak6qMfn9UwyAUnYiSxM2bBN7jM,DUGE / SOL,0,1.73631880861e-05,100.0,research_failed,,,503.64,score=0.00 momentum=39%,mom
