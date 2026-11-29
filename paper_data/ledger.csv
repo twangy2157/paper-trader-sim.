@@ -20406,3 +20406,10 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-11-29T10:56:25Z,ENTRY,7Vjobhs3iYUXhV9yFN7toJk9D9Pgh35aUTA49VpxX8dp,PIKA / SOL,0,7.91896521663e-06,100.0,control_no_momentum,,,503.64,score=0.00 momentum=0%,control
 2026-11-29T10:57:57Z,ENTRY,CkW9hD52dTeA8VGcpxVtRDQErVeVhnDiK529QXtMLFLJ,TeslaSI矿机 / SOL,0,9.96099160573e-05,100.0,research_failed,,,503.64,score=0.00 momentum=84%,mom
 2026-11-29T10:57:57Z,ENTRY,8MwRErCXc1DtY1s24TCMd2nEp2BQ243EWjgaLZUzvKes,CAT / SOL,0,1.72883738577e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=0%,control
+2026-11-29T11:01:11Z,EXIT,4b59mCjruzhAN5TeqEyhngGTGaBrHw1r16WPYHFNoEhZ,$KM504 / SOL,0,1.08394012554e-05,100.0,timeout,-10.05,-10.05,503.64,exit_bar=2026-11-29T11:00:00Z,control
+2026-11-29T11:02:28Z,ENTRY,3ecxwJJsto3eUPYaCp9uwnb7YuuBmvSyiwPdzsBE8yD2,UGOS / USDC,0,0.0580295453669,100.0,control_no_momentum,,,503.64,score=0.00 momentum=0%,control
+2026-11-29T11:03:59Z,FAILED,E6dJUkakzrJwR7A8CLvr8ySetUUAZJNuT1pE7rWNKdp4,NYX / SOL,0,2.72027424046e-05,0,tx_failed,-0.5,,503.64,"buy reverted, tip lost",control
+2026-11-29T11:05:30Z,EXIT,5b8X9euqA2VeGZabsiq3mnN8xxmY66CSc6Lp75qptyKX,PIKA / SOL,0,6.63816823174e-06,100.0,timeout,-9.93,-9.93,503.64,exit_bar=2026-11-29T11:03:00Z,control
+2026-11-29T11:05:30Z,ENTRY,GH64aDJzwN5WkeizabtnxVoLVNzLDXPdEmMurBj8Hzgq,$WRPENG / SOL,0,1.36032715118e-05,100.0,research_failed,,,503.64,score=0.00 momentum=37%,mom
+2026-11-29T11:07:09Z,EXIT,92Sn7CfBKVnUirfN7BuQ1hdStApprgWVY2fd9jwC7YiQ,SATINU / SOL,0,9.15466533764e-06,100.0,timeout,-8.19,-8.19,503.64,exit_bar=2026-11-29T11:03:00Z,control
+2026-11-29T11:08:33Z,EXIT,M8bipRbb45nX4YxEtvVHXgP5WfcCafnFo6J6LiJZwm7,TVMARE / SOL,0,1.09683175131e-05,100.0,sl,-82.5,-82.5,503.64,exit_bar=2026-11-29T10:11:00Z,mom
