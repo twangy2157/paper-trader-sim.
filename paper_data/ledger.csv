@@ -20596,3 +20596,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-11-29T22:43:39Z,EXIT,3eWi1gAZbXiWqYA8hrb1cmbyi2rVRaKv8yFFKmwJnp1n,Datacat / SOL,0,2.27771983171e-05,100.0,tp,-100.01,-100.01,403.64,exit_bar=2026-11-29T21:58:00Z,mom
 2026-11-29T22:43:39Z,ENTRY,EH5NwMyqeZTcpnryriZSSZeH6uXjmUW8HDv8tPGwKK2A,Fortnite2 / SOL,0,2.78562330677e-05,100.0,control_no_momentum,,,403.64,score=0.00 momentum=5%,control
 2026-11-29T22:43:39Z,ENTRY,DoDSkC41N3Ymba72XsoJqNchfQoYZ9SJvKh8R8fY2tum,TRALA / SOL,0,3.46257145026e-05,100.0,control_no_momentum,,,403.64,score=0.00 momentum=7%,control
+2026-11-29T22:45:22Z,EXIT,AZmeQdmjBTa9d4YnjnapccnPHmSe2W2SVSoBXJqQ2hEp,Solve / SOL,0,2.85560640932e-11,100.0,rug,-100.02,-100.02,403.64,exit_bar=2026-11-29T22:44:00Z,control
+2026-11-29T22:48:16Z,EXIT,6XFjxRf3vHVxtEPz5HcWPpUTi5P8NeYQuWg1CXxa4eNi,sm/SuXDoNcr0k / SOL,0,8.1039471783e-06,100.0,sl,-42.6,-42.6,403.64,exit_bar=2026-11-29T21:47:00Z,control
+2026-11-29T22:49:32Z,EXIT,5KygBdi3CRHfgnAsLZn2w5gNQtYZsBMMptTkxqYAgEXA,Malice / SOL,0,2.49055733053e-05,100.0,timeout,-3.85,-3.85,403.64,exit_bar=2026-11-29T22:47:00Z,mom
+2026-11-29T22:49:32Z,FAILED,9Pkwk9NjWa8cr9PWodGSy416eFBZt5qid9URKRY9C6zV,CATJAK / SOL,0,8.07600160199e-06,0,tx_failed,-0.5,,403.64,"buy reverted, tip lost",control
+2026-11-29T22:52:26Z,EXIT,6zytxqi2NtPnUq4FTHCXfZaSnTFxoiqVuJ6MW5Jocvuv,DOGGO / SOL,0,1.21162304439e-05,100.0,sl,-87.59,-87.59,403.64,exit_bar=2026-11-29T21:52:00Z,mom
+2026-11-29T22:53:57Z,FAILED,AUAiNxm4baNiqkmg2mvWowzgGSMyHt2r5wmrsTLGeZB,USEFUL / SOL,0,4.61864036833e-05,0,tx_failed,-0.5,,403.64,"buy reverted, tip lost",mom
