@@ -20142,3 +20142,12 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-11-29T00:16:17Z,ENTRY,DbNNE58NghVWw5K7kzGo8TqhvXuM6JTQLJBmm31W1mm9,GTAVI / USDC,0,8.61508426967e-06,100.0,control_no_momentum,,,503.64,score=0.00 momentum=0%,control
 2026-11-29T00:16:17Z,ENTRY,9zKpXHZjyh9HAC5ZTNZBGUsqUEjk2esGEqxudhirRZiG,SXSN / SOL,0,1.04471832281e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=0%,control
 2026-11-29T00:20:40Z,FAILED,DN5C7P55t3XcReSbxvdsBCvpBRwDS2R5FZKTBjatbBZW,Fortnite2 / SOL,0,5.42304481949e-07,0,tx_failed,-0.5,,503.64,"buy reverted, tip lost",control
+2026-11-29T00:22:23Z,ENTRY,GbxT9VqntH9Ugz6611KAWVfu5vQxJgmhfiZh3hCGqwrW,Artcoin / SOL,0,2.8597044587e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=-0%,control
+2026-11-29T00:22:23Z,ENTRY,9bpjuW3pt2MVCR7LHUcbPfa9hLvar7PyaeBLWWLuFUbp,Dog Think / SOL,0,1.0819220669e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=0%,control
+2026-11-29T00:23:46Z,EXIT,EMLXC7CVHtroXXNcyqnhGSPkVbnVtnYELfFcRHfsn7r,PARADE / SOL,0,2.12294040979e-05,100.0,timeout,-4.79,-4.79,503.64,exit_bar=2026-11-29T00:22:00Z,control
+2026-11-29T00:25:16Z,EXIT,7NrxW23trzGuDktUvXf81Umq9u7qg1VRrqY56F4mMhPz,DEG / SOL,0,4.87562282935e-05,100.0,timeout,-5.47,-5.47,503.64,exit_bar=2026-11-29T00:22:00Z,control
+2026-11-29T00:26:32Z,EXIT,Gx7CgNwnHZrZYK7FF9az7iRRoCTEmmg1ssSv45vVzVY7,RLEADER / SOL,0,2.0044985395e-05,100.0,timeout,-7.66,-7.66,503.64,exit_bar=2026-11-29T00:22:00Z,control
+2026-11-29T00:28:02Z,EXIT,CQsjbGZfmct8DEidinzsc68qsWFCGcn95oGP6MC8p569,DCTY / SOL,0,2.8925697639e-05,100.0,rug,-4.1,-4.1,503.64,exit_bar=2026-11-29T00:24:00Z,control
+2026-11-29T00:29:25Z,EXIT,jXMoF7kEJUcGGXuT83ax8vzvLKbEjZmAoAZj6gfZZGh,Cooke / SOL,0,4.1781551395e-05,100.0,timeout,27.04,27.04,503.64,exit_bar=2026-11-29T00:28:00Z,mom
+2026-11-29T00:29:25Z,FAILED,7ad7EW3tpGjGkhJs7YDnCxfF6ukBMJjqG82LvCYRQscz,GORP / SOL,0,6.46515582253e-05,0,tx_failed,-0.5,,503.64,"buy reverted, tip lost",proven
+2026-11-29T00:30:55Z,ENTRY,BiaFBUP6zi7ZhowbNf5TdSZwJxNKnWxTXETm7NCQvGtQ,SHARDS / SOL,0,2.54907891792e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=-0%,control
