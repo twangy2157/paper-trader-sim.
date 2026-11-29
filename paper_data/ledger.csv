@@ -20511,3 +20511,13 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-11-29T21:06:23Z,ENTRY,CcLYtATuzZDSoLfMXHy9Yt75dbpB6nDTHkETzsvZTK3z,SHARDS / SOL,0,1.99140128514e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=-0%,control
 2026-11-29T21:07:47Z,ENTRY,52ro61xkzaHxdqAMuAkpRr7UW1kBMKBgRgnYpMEaij76,$BWIZ / SOL,0,7.72713405857e-06,100.0,control_no_momentum,,,503.64,score=0.00 momentum=0%,control
 2026-11-29T21:09:17Z,ENTRY,3aP4zjhtLtut371u7GzMMd9dPWoeiKkmaCTfYqXhbgNk,JINGWA / SOL,0,9.24706847159e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=6%,control
+2026-11-29T21:10:38Z,ENTRY,5njX7Ms6T4bVGR2AeMVL4BWhTWmeH8CBYBkricaQuQMs,DS / SOL,0,7.58715698162e-06,100.0,control_no_momentum,,,503.64,score=0.00 momentum=-1%,control
+2026-11-29T21:10:38Z,FAILED,28Fenv2GqntGAfdzhpqUo3njqjL8tzZam4oRGaNEarx8,Solve / SOL,0,2.20658510233e-11,0,tx_failed,-0.5,,503.64,"buy reverted, tip lost",control
+2026-11-29T21:12:15Z,FAILED,CM1W3wZ1gRmJv6zxA1HwdovcXgnrhFwcWLEHDFf9VKep,PIGGYBANK / SOL,0,6.84927675974e-06,0,tx_failed,-0.5,,503.64,"buy reverted, tip lost",control
+2026-11-29T21:12:15Z,ENTRY,7C4qYe8Y5TbgtFLQWE5Qnsx8kgimAE21W5wmxHzZdDdX,SOLBRO / SOL,0,2.71442733471e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=-1%,control
+2026-11-29T21:13:39Z,ENTRY,HRDJyTPUJpqMP9hT5ugWVwUm5BKLFqvokpjX4wXbcsHd,TPTR / SOL,0,4.22057547499e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=0%,control
+2026-11-29T21:13:39Z,ENTRY,GeuZjwDXaN92N1bMskPvfQm2m8czea2PEtUR7aQ1uyks,SOLBRO / SOL,0,9.73196729889e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=-8%,control
+2026-11-29T21:15:16Z,ENTRY,62xx6xpxCmbKDVpKnrohnvxfPGFsfJzVATcZvPJyhCBD,1$ / SOL,0,1.5691566509e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=7%,control
+2026-11-29T21:16:32Z,ENTRY,HaqohjSrwqMzj3HacSYhst35sevBzAhTLpAfPfKTTZvD,PINKJAK / SOL,0,6.00519638499e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=-5%,control
+2026-11-29T21:16:32Z,ENTRY,Abmfjq88atfuQ7cUW82jJnvqUoo8dDLNW1rXDAMUmFcx,ABR / SOL,0,0.103498804758,100.0,control_no_momentum,,,503.64,score=0.00 momentum=1%,control
+2026-11-29T21:18:03Z,ENTRY,9RJvquCUnppFjJH7JHQcrvzA5xUu4apykNAXqALns2mD,DICE / SOL,0,9.24413319675e-06,100.0,control_no_momentum,,,503.64,score=0.00 momentum=0%,control
