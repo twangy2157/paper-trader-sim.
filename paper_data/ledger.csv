@@ -20521,3 +20521,15 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-11-29T21:16:32Z,ENTRY,HaqohjSrwqMzj3HacSYhst35sevBzAhTLpAfPfKTTZvD,PINKJAK / SOL,0,6.00519638499e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=-5%,control
 2026-11-29T21:16:32Z,ENTRY,Abmfjq88atfuQ7cUW82jJnvqUoo8dDLNW1rXDAMUmFcx,ABR / SOL,0,0.103498804758,100.0,control_no_momentum,,,503.64,score=0.00 momentum=1%,control
 2026-11-29T21:18:03Z,ENTRY,9RJvquCUnppFjJH7JHQcrvzA5xUu4apykNAXqALns2mD,DICE / SOL,0,9.24413319675e-06,100.0,control_no_momentum,,,503.64,score=0.00 momentum=0%,control
+2026-11-29T21:21:01Z,ENTRY,EAzp43adRHjHHcGMCze9UVmaojGg47ebKxnTcUzZX564,COOK / SOL,0,8.98192166549e-06,100.0,control_no_momentum,,,503.64,score=0.00 momentum=0%,control
+2026-11-29T21:21:01Z,FAILED,BMQv3Cm95yiEUGkNJmEmc4WnETDTHAcsUD68ikSneqnj,Btc / USDC,0,2.02116889477e-05,0,tx_failed,-0.5,,503.64,"buy reverted, tip lost",mom
+2026-11-29T21:22:25Z,FAILED,3ocMm9EUT2PQX3Rt1nuj6mu3iCwmPosJef3wy5ZFNcGJ,Fox / SOL,0,1.11115269382e-05,0,tx_failed,-0.5,,503.64,"buy reverted, tip lost",control
+2026-11-29T21:22:25Z,ENTRY,G1hWHwqjDJ52UVMCAFwD8vaNtu5hzq5q9YWy992xjgGY,SOLBRO / SOL,0,1.73580949227e-05,100.0,research_failed,,,503.64,score=0.00 momentum=55%,mom
+2026-11-29T21:23:48Z,ENTRY,3UsDfaDDn4fDZG7xjxzLz4PvFcdvhvMUdt1yriTn1Axc,SolSZN / RAY,0,1.62145249831e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=-2%,control
+2026-11-29T21:23:48Z,ENTRY,51pcnUr1GKdHYWbnEgQDFkPhJtWugYeALiJR6HGpAT1G,FINE / USD1,0,1.31774809409e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=-7%,control
+2026-11-29T21:23:48Z,ENTRY,7f8m7cBbpUNRLqyh5vS8VZoNzWNodFgWtr3wjvYcRvqD,BOTSHIFT / USDC,0,0.000581215736431,100.0,research_failed,,,503.64,score=0.00 momentum=43%,mom
+2026-11-29T21:25:26Z,EXIT,3GBbAxXizhzngGNd1muhnbFgyYjXatBZEF5aqyuYVZmb,Melyon / SOL,0,2.72690825865e-05,100.0,rug,0.93,0.93,503.64,exit_bar=2026-11-29T21:23:00Z,control
+2026-11-29T21:25:26Z,ENTRY,8AvouLtbEmB5uDz281JwY27vhYdVg28REwiBVT78gQgs,BOTSHIFT / SOL,0,0.000425480276187,100.0,research_failed,,,503.64,score=0.00 momentum=284%,mom
+2026-11-29T21:26:57Z,EXIT,D2Vy6JP5iQCjLwGBS5nXFUDcebUtdJUxsxCM1TUYqf4w,USOI / SOL,0,0.00762071553671,100.0,timeout,-3.85,-3.85,503.64,exit_bar=2026-11-29T21:25:00Z,control
+2026-11-29T21:28:28Z,EXIT,2xmwh2MjrQpXXtiNAZCrR4aWDstpNTJ7Qb55Y6xjkcXb,PEAK / SOL,0,2.32359226943e-08,100.0,rug,-100.83,-100.83,503.64,exit_bar=2026-11-29T20:34:00Z,mom
+2026-11-29T21:29:58Z,EXIT,AE1ZSNQZrPjkUZYhQuCvBcnD5DMxrinC2uQ1N6dqGHjR,MoonBoy / SOL,0,2.7199655533e-05,100.0,tp,-100.01,-100.01,503.64,exit_bar=2026-11-29T20:45:00Z,mom
