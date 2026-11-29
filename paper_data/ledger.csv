@@ -20376,3 +20376,13 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-11-29T10:21:48Z,ENTRY,3tkiZRwLJ56yfxrqNvEvqBJZpnhLaKi9pXLfrU7JuUji,噗噗 / SOL,0,2.17160698679e-05,100.0,research_failed,,,503.64,score=0.00 momentum=26%,mom
 2026-11-29T10:23:26Z,ENTRY,Gbn3tRbb2FHgS37rSnEnJp2Tv2XvjBETtcFtfSottkXu,GORP / SOL,0,2.68519665695e-05,100.0,research_failed,,,503.64,score=0.00 momentum=57%,mom
 2026-11-29T10:26:29Z,ENTRY,9SvjAVXJVyBSaxrmg8NVLgpEU2TdPgjNXh8E7dbevK76,HAKIMI / SOL,0,3.67612306193e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=0%,control
+2026-11-29T10:28:04Z,ENTRY,FWimwFcXFttm3WBqWoxa8BJ5tbgGobRFuNtoKKgqLVLJ,HappyU / SOL,0,2.28702164316e-05,100.0,research_failed,,,503.64,score=0.00 momentum=60%,mom
+2026-11-29T10:29:28Z,EXIT,9DzH2BdCJDTXsJwbNtkHn8J773ZpzwCyT6jt9zJ5GkRA,WISHFROG / SOL,0,2.6104866451e-07,100.0,rug,-100.46,-100.46,503.64,exit_bar=2026-11-29T09:49:00Z,mom
+2026-11-29T10:29:28Z,ENTRY,FjznvcYNJjKKUW6myzBj2B8Hvfab9YB6WSX2x8Hx6r7A,Rape pill / SOL,0,1.31945658111e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=0%,control
+2026-11-29T10:30:59Z,EXIT,3GttETTmdxJRFyDFaoevih3p43QoqJ6UqRuer1igQNgw,凌龙 / SOL,0,9.63165682549e-05,100.0,tp,-100.01,-100.01,503.64,exit_bar=2026-11-29T09:57:00Z,mom
+2026-11-29T10:32:23Z,EXIT,H4DpRUVtsAi79op3XSRTjcsDXDsJbEhdrzR4z4kxuZM7,DICE / SOL,0,1.17335820825e-05,100.0,timeout,-7.76,-7.76,503.64,exit_bar=2026-11-29T10:31:00Z,control
+2026-11-29T10:33:47Z,ENTRY,CVF84cWE9Zw85zZYd1j28GRhsk4FkDoZNGrWFG8a5ou3,TXC / SOL,0,2.74113121914e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=0%,control
+2026-11-29T10:33:47Z,ENTRY,4cb9dEJk21WJ7vCnnuhmERKkEzZbNsaX4gqj7HNfwrQE,凌龙 / SOL,0,0.00012567738316,100.0,research_failed,,,503.64,score=0.00 momentum=17%,mom
+2026-11-29T10:35:18Z,EXIT,3coSMjYW5mnSV33oFbF2QS8jA72XV8u14WvQav4zZ2bP,USZT / USDT,0,0.999522961166,100.0,timeout,-5.94,-5.94,503.64,exit_bar=2026-11-29T10:34:00Z,control
+2026-11-29T10:36:42Z,EXIT,68VKNgB59HsD1duxVJZAg8gcSuAtTrcYrDikHgDoPGJ,Moon / SOL,0,3.7955246966e-05,100.0,timeout,-5.08,-5.08,503.64,exit_bar=2026-11-29T10:34:00Z,control
+2026-11-29T10:36:42Z,ENTRY,3yRm6goLa76rbkBFWiRnhZEocu4kAg5jfTGgoLUPaMo1,BitDNS / SOL,0,1.20749533495e-05,100.0,research_failed,,,503.64,score=0.00 momentum=55%,mom
