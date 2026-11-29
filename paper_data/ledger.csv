@@ -20208,3 +20208,13 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-11-29T07:22:48Z,ENTRY,9khaZLatnhxycWXAB9Rf7BL5U2APhgsHBCpXqwbQYjNd,币安人生模拟 / SOL,0,0.000257990041418,100.0,research_failed,,,503.64,score=0.00 momentum=2505%,mom
 2026-11-29T07:24:27Z,ENTRY,DMtstY3pabuTLysaakP6ESPbMKjDeiUzZW3FvHFxvYmf,CHRISTMAS / SOL,0,6.80466713025e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=3%,control
 2026-11-29T07:25:58Z,ENTRY,FX52kJ2oKM8sGjQDNjrTGgD6pNygWVEYiB4YkmJAd3dy,CHUD / SOL,0,0.000166398931976,100.0,research_failed,,,503.64,score=0.00 momentum=233%,mom
+2026-11-29T07:27:34Z,ENTRY,5JfZe4bhwWUjSgLirPpYwjKdKZeKBeKEGfepcYWRCuRF,trader / SOL,0,1.12830372535e-05,100.0,research_failed,,,503.64,score=0.00 momentum=57%,mom
+2026-11-29T07:29:13Z,ENTRY,Cp6oXj8ZmaGRzo7BPZsxxqLTf81PT3dsfTCctLJcG4PB,EIDOS / SOL,0,2.50123784387e-05,100.0,research_failed,,,503.64,score=0.00 momentum=72%,mom
+2026-11-29T07:30:37Z,ENTRY,GCTWnx5YGUtrFdzGAdRWQXqWhck2z2y2WSXrfnVyRQZq,AI / SOL,0,2.93344863104e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=3%,control
+2026-11-29T07:30:37Z,ENTRY,6A3TLX6jTLJ8im7wWgohq7hPDErCmej2MXNeoQ1abBG7,FODF / SOL,0,0.0137295468322,100.0,control_no_momentum,,,503.64,score=0.00 momentum=1%,control
+2026-11-29T07:32:15Z,FAILED,5dmsi3EfjN4x6dNS79PugLARJpJ6zqoShn3sdY7kwdaE,INTERNET / SOL,0,8.10718400813e-05,0,tx_failed,-0.5,,503.64,"buy reverted, tip lost",control
+2026-11-29T07:33:38Z,ENTRY,GKBdRyENcDCNL7Bz9a3nvfoPjRL3DNE2Yp4i4bQJhHpc,OMG / SOL,0,1.17772186539e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=5%,control
+2026-11-29T07:33:38Z,FAILED,8BT5pQKuLZU5T9STDX6G89JJ67KHUJjiFUWcTuhgJJ6j,PUMP / SOL,0,9.32532499947e-06,0,tx_failed,-0.5,,503.64,"buy reverted, tip lost",control
+2026-11-29T07:33:38Z,ENTRY,CQjXf9M2VTDcK47PRueyYkxNnvCAzJXmbjVhULHHQc2S,OMG / SOL,0,1.08353405673e-05,100.0,control_no_momentum,,,503.64,score=0.00 momentum=0%,control
+2026-11-29T07:33:38Z,ENTRY,7y4TbU9NKhCvX16sY7T2M7xTgES1mwvTemM6kPCtNWmh,FOW / SOL,0,1.29094223243e-05,100.0,research_failed,,,503.64,score=0.00 momentum=81%,mom
+2026-11-29T07:35:17Z,ENTRY,6Ag9ap5t8Z1m4wkJRh2KoaCBK5joEDMYHxgygv4Mdpud,MoonBoy / SOL,0,5.07673333356e-05,100.0,research_failed,,,503.64,score=0.00 momentum=68%,mom
