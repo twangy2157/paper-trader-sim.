@@ -20615,3 +20615,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-11-29T23:16:23Z,EXIT,J8BQiGbUEz53wEGkzLjsGyYqqWGNhxLdyN5ny2JfUGmm,GROKTIMUS / SOL,0,2.76186306169e-05,100.0,rug,-0.44,-0.44,465.81,exit_bar=2026-11-29T23:14:00Z,control
 2026-11-29T23:19:16Z,EXIT,HXpUr1K5nBTkAe1zNknCtbBjaVfSRmrUYXU5a2HZGYLS,XTEN / SOL,0,3.86546591721e-06,100.0,timeout,10.33,10.33,465.81,exit_bar=2026-11-29T23:18:00Z,control
 2026-11-29T23:20:33Z,ENTRY,BKXJLVCUbSBbQCipFpy2GecwXK5TRtQv72628sW8BEix,USOI / SOL,0,2.22073514008e-05,100.0,research_failed,,,465.81,score=0.00 momentum=38%,mom
+2026-11-29T23:26:33Z,ENTRY,5w6bwvNeaQG7vio5ce42WajHoaGDLExAEJT7X2xwQyVi,RSA / SOL,1,0.00010974910888,100.0,research_passed,,,365.81,score=0.96 momentum=96%,mom
+2026-11-29T23:28:03Z,ENTRY,EaqbysXEqKLyp7Scj73NCzaVehXweh4ivNqCNoZs2Q1k,USD / SOL,0,4.9487448514e-07,100.0,control_no_momentum,,,365.81,score=0.00 momentum=10%,control
+2026-11-29T23:29:26Z,ENTRY,4B4d7bGvYUDiXRuoaU4xkGE8FQAMVEtRMo4g4Skmki9S,ELEMENT / SOL,0,3.26582074319e-05,100.0,research_failed,,,365.81,score=0.00 momentum=131%,mom
+2026-11-29T23:30:57Z,ENTRY,GNVMmcKBUyEu639sZdNT8F87jBNpFqSV1GFAqe7QY6dC,crackcoin / SOL,0,5.60593889264e-05,100.0,research_failed,,,365.81,score=0.00 momentum=105%,mom
+2026-11-29T23:33:58Z,FAILED,GKr16yBpSSLzvk7ABzhTFoWC1pnRdvGepFYoo5XGGKxd,MM / FRONTIER,0,9.18259990866e-06,0,tx_failed,-0.5,,365.81,"buy reverted, tip lost",control
+2026-11-29T23:35:28Z,FAILED,DKcTYXpqxqbFLY2Rzgsv6um7reYWgR3JbuXK7noYqiEf,KarenBench / SOL,0,1.11927786217e-05,0,tx_failed,-0.5,,365.81,"buy reverted, tip lost",mom
