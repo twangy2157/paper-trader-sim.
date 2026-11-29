@@ -20178,3 +20178,5 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-11-29T01:21:35Z,ENTRY,FTY2aReKqZGpkW2ccYW9r2qAybDje7vsZKUF9CpYdHGN,XRP / SOL,0,0.000352623497798,100.0,research_failed,,,503.64,score=0.00 momentum=243%,mom
 2026-11-29T01:24:35Z,EXIT,GbxT9VqntH9Ugz6611KAWVfu5vQxJgmhfiZh3hCGqwrW,Artcoin / SOL,0,2.86399739127e-05,100.0,rug,-3.53,-3.53,503.64,exit_bar=2026-11-29T01:23:00Z,control
 2026-11-29T01:24:35Z,ENTRY,GTKt23uUoFJG7bvght5aKWVFE8XLVtnF9hXtTWR42199,USDP / SOL,0,2.43550470076e-05,100.0,research_failed,,,503.64,score=0.00 momentum=26%,mom
+2026-11-29T01:26:19Z,EXIT,9bpjuW3pt2MVCR7LHUcbPfa9hLvar7PyaeBLWWLuFUbp,Dog Think / SOL,0,1.05645012084e-05,100.0,timeout,-7.5,-7.5,503.64,exit_bar=2026-11-29T01:23:00Z,control
+2026-11-29T01:27:42Z,ENTRY,CxbNnAsk8Fm1Pcy6nV4G3EKDhVmjrhYkb9HWxEwZnMyQ,crypto / SOL,0,9.393646058e-06,100.0,research_failed,,,503.64,score=0.00 momentum=41%,mom
