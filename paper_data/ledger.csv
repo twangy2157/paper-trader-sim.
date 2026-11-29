@@ -20162,3 +20162,5 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-11-29T00:42:46Z,ENTRY,FNpXpGutf9aWxFa7ZRsFKVAVF7bY1jtfBrHTekKvnbFT,NVIDIA CAT / SOL,0,2.00351019245e-05,100.0,research_failed,,,503.64,score=0.00 momentum=28%,mom
 2026-11-29T00:45:32Z,EXIT,7X1LW8ec7nwwFAdk8PAjx6UjjYJHa2jFZ1jDuhi9qMQD,MoonGirl / SOL,0,4.35871421901e-05,100.0,tp,-100.01,-100.01,503.64,exit_bar=2026-11-29T00:09:00Z,mom
 2026-11-29T00:47:02Z,ENTRY,H76vEBJzA6hEAWbhti2bnfRNmjGYnmG2upMeVeTVi3VR,Fortnite2 / SOL,0,8.30014693592e-05,100.0,research_failed,,,503.64,score=0.00 momentum=32%,mom
+2026-11-29T01:00:10Z,EXIT,6KtFKoavAcfMpbNTCUQstAGb7QeBdZjv9dL65vMHyFHN,QUANT / SOL,0,1.38924308966e-05,100.0,timeout,-5.79,-5.79,503.64,exit_bar=2026-11-29T00:51:00Z,mom
+2026-11-29T01:02:56Z,FAILED,5VBH4g5HhstX1ZxbvEZKkRh5eemHND4Tr2HRDbh1cv4R,SECP / SOL,0,8.61920895733e-06,0,tx_failed,-0.5,,503.64,"buy reverted, tip lost",control
