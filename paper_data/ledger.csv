@@ -20750,3 +20750,16 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-11-30T08:30:43Z,ENTRY,7Nk69cshQJmJ8DBJgXgVyQjFCEBcdFdYMGjVAeuJrAVY,OTC2.0 / SOL,0,2.89523946026e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=3%,control
 2026-11-30T08:33:45Z,FAILED,88c9DM4eTYZeMEbSuU1BxXTVtHQcXFbi3fQdUeGo2hwX,Christmas / SOL,0,2.97423387167e-05,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",mom
 2026-11-30T08:33:45Z,ENTRY,EsLooGjAZBPBhXrd1KvZddjoCgZk68GfZ6C4JuKXEgKa,Ego / SOL,0,2.99702042132e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-11-30T08:36:53Z,ENTRY,Bg4uzkBVxtEZqSz7wwiztHysQPS52f7xCyRHjoGEumaK,VENOM / SOL,0,1.76861063523e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-11-30T08:36:53Z,ENTRY,B1XbXT8eZyLyyqgoAwG5kvcczYNGPEz1u86ZvnMrkVQM,calldog2 / SOL,0,1.41751208076e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-0%,control
+2026-11-30T08:38:24Z,ENTRY,EZpF7mhZ94k4YjZUM41h9FjjGmUkbKUWXEAR6pedv5K5,Coin / SOL,0,1.29993292319e-05,100.0,research_failed,,,422.42,score=0.00 momentum=110%,mom
+2026-11-30T08:39:48Z,ENTRY,HqRvQMGdDAMi3QChdKWoMQdcMqEWq9dyztEULyMd6p8P,Haku / SOL,0,2.96311088892e-05,100.0,research_failed,,,422.42,score=0.00 momentum=78%,mom
+2026-11-30T08:41:19Z,ENTRY,Cj1gQjHu947VvvGFM5FGCuZvL7bLSvmh2y5nEvne9f7m,$AURA / SOL,0,2.03364156038e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-11-30T08:41:19Z,ENTRY,DbGpVCrUPKKAk6GLnm7qKxPwXs3GpnXK8gMUPUajjgb5,OKKZ / USDT,0,1.01457557977,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-11-30T08:41:19Z,ENTRY,FJavL2zWpo1RAbw4vxdVRnwnBMNA9yidoE3uWqE34jb5,KarenBench / SOL,0,3.01930511681e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-11-30T08:42:43Z,ENTRY,Ho4zBToUTU7RtobC87AvSiauQ7PacuXCk1huA1H7hW6N,$BJ / SOL,0,1.14855004404e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-11-30T08:42:43Z,ENTRY,Gtc8r1tKA66X2YzehKKoRyfyTNEUFqB8NZnkiWQ8jBve,PEPE / SOL,0,8.68389141116e-06,100.0,research_failed,,,422.42,score=0.00 momentum=24%,mom
+2026-11-30T08:42:43Z,ENTRY,ArRzCjnujdXbad5M99wDgUsZMarugnYJ76NP5NrvLkKv,B1CH / SOL,0,1.89594985908e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-0%,control
+2026-11-30T08:44:21Z,ENTRY,5kkRUciwQhbJEinKQmdvPBkHmBqjH15i4n1dEa7asTRy,JENSEN / SOL,0,5.99230865701e-05,100.0,research_failed,,,422.42,score=0.00 momentum=71%,mom
+2026-11-30T08:45:46Z,ENTRY,5GYfLoA8h7482hdEPwjvpbZ4Y1srViEGq6zYKujjNhEG,KarenBench / SOL,0,5.71628623475e-07,100.0,control_no_momentum,,,422.42,score=0.00 momentum=8%,control
+2026-11-30T08:45:46Z,ENTRY,8mpRKdGayYWDNHpDhESZVEcX9pbHCRn6mYSUYHQFBDvG,TESLA / SOL,0,4.56539229083e-05,100.0,research_failed,,,422.42,score=0.00 momentum=29%,mom
