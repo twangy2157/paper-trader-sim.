@@ -20878,3 +20878,6 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-11-30T11:32:57Z,FAILED,GiaDDk3GvjJVmfpoxViFfxenACULaDw5najdzKVMChzZ,PUMPGASM / SOL,0,6.32931625334e-05,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",mom
 2026-11-30T11:34:28Z,ENTRY,FX6Q5eysfAEJNfCATmJfmQZ7NG5WKSV75bgnzdu4APJK,BOUNCE / SOL,0,7.71475973512e-06,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-27%,control
 2026-11-30T11:34:28Z,FAILED,DC5c4yHkf89vEaobrLEFLFfxANAicz7AekEtJYNSEmFz,ABTC / WBTC,0,8.74319288743e-06,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",control
+2026-11-30T11:37:36Z,ENTRY,7wDBUt6G96vadA2F7i1vnx2G3JUQkxqsWEGudXoawwC6,PUMPGASM / SOL,0,5.14137727722e-05,100.0,research_failed,,,422.42,score=0.00 momentum=46%,mom
+2026-11-30T11:40:38Z,EXIT,AdjGFVufNH2fer1mVe6GWgQv4xMH71gfmRMQwXpC4LAa,SPACEXLIFE / SOL,0,1.8705420104e-05,100.0,sl,-100.03,-100.03,422.42,exit_bar=2026-11-30T10:58:00Z,mom
+2026-11-30T11:42:16Z,ENTRY,45xqRPYPtgTSqsrjQaHUUPCxi6hYnyWHJvRm4MzaJRP4,HIJACK / SOL,0,8.69229083535e-06,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
