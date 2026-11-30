@@ -20658,3 +20658,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-11-30T00:23:29Z,ENTRY,WiEZpTZJT3NqYCmifHv5aGfbN169DTQgNRg7nebvnkD,SOLPEPE / SOL,0,1.4143213327e-05,100.0,control_no_momentum,,,365.81,score=0.00 momentum=-1%,control
 2026-11-30T00:24:59Z,ENTRY,3LkXcixbdjmPkE7XhW5jebVoEkMkBjKzBQiZQhHGshj8,Squirtel / SOL,0,9.8816298892e-06,100.0,control_no_momentum,,,365.81,score=0.00 momentum=0%,control
 2026-11-30T00:28:08Z,EXIT,5w6bwvNeaQG7vio5ce42WajHoaGDLExAEJT7X2xwQyVi,RSA / SOL,1,7.00928352335e-05,100.0,sl,-43.39,-43.39,422.42,exit_bar=2026-11-29T23:35:00Z,mom
+2026-11-30T00:31:14Z,EXIT,EaqbysXEqKLyp7Scj73NCzaVehXweh4ivNqCNoZs2Q1k,USD / SOL,0,9.29760428753e-10,100.0,rug,-100.84,-100.84,422.42,exit_bar=2026-11-29T23:38:00Z,control
+2026-11-30T00:32:37Z,EXIT,4B4d7bGvYUDiXRuoaU4xkGE8FQAMVEtRMo4g4Skmki9S,ELEMENT / SOL,0,6.53164148639e-05,100.0,tp,-100.01,-100.01,422.42,exit_bar=2026-11-29T23:46:00Z,mom
+2026-11-30T00:34:15Z,EXIT,GNVMmcKBUyEu639sZdNT8F87jBNpFqSV1GFAqe7QY6dC,crackcoin / SOL,0,3.92415722485e-05,100.0,sl,-35.06,-35.06,422.42,exit_bar=2026-11-29T23:35:00Z,mom
+2026-11-30T00:35:39Z,ENTRY,GXsvZFV2E5Yz4Zb7c3oUL1ppynanaZkst3bm2QtQffqW,panda / SOL,0,1.00174554807e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
