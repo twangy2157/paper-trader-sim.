@@ -47164,3 +47164,8 @@ J7znZSqy7CMn5sTQFY7B4Ds58iSwdPUb7ihLw3TyC7iq,mom,0,no_stop_tp100,tp,92.68
 7phP1YZDRhk3Vbpgsrh89R8JwNcW2JAKnQFaPq4j4ZmC,control,0,sl30_tp50,honeypot,-101.0
 7phP1YZDRhk3Vbpgsrh89R8JwNcW2JAKnQFaPq4j4ZmC,control,0,sl50_tp50,honeypot,-101.0
 7phP1YZDRhk3Vbpgsrh89R8JwNcW2JAKnQFaPq4j4ZmC,control,0,no_stop_tp100,honeypot,-101.0
+5gw5ZqqCoRDUy4nYV91HFP8kJFyHC7Ptj5HheuEeou9F,mom,0,base_sl30_tp100,timeout,-7.03
+5gw5ZqqCoRDUy4nYV91HFP8kJFyHC7Ptj5HheuEeou9F,mom,0,wide_sl50_tp100,timeout,-7.03
+5gw5ZqqCoRDUy4nYV91HFP8kJFyHC7Ptj5HheuEeou9F,mom,0,sl30_tp50,timeout,-7.03
+5gw5ZqqCoRDUy4nYV91HFP8kJFyHC7Ptj5HheuEeou9F,mom,0,sl50_tp50,timeout,-7.03
+5gw5ZqqCoRDUy4nYV91HFP8kJFyHC7Ptj5HheuEeou9F,mom,0,no_stop_tp100,timeout,-7.03
