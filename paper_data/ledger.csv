@@ -20889,3 +20889,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-11-30T11:53:48Z,ENTRY,8enWyvhpJRxk6fyVvrxN248Nfts7RDg4g6Rs7SNY5xy3,Gelato / SOL,0,1.73673208201e-05,100.0,research_failed,,,422.42,score=0.00 momentum=135%,mom
 2026-11-30T11:55:26Z,ENTRY,FeRZUzbwkANuFV2svXJoXkG9tsWgFaRFYo9kDeWvHAF,NVIDIA / SOL,0,3.38912888361e-05,100.0,research_failed,,,422.42,score=0.00 momentum=144%,mom
 2026-11-30T11:56:58Z,ENTRY,Gv1dGgSZFZQoZZoPwt9G5CmMU5FPNKQNmbMCmHQPkTCa,PEPO / SOL,0,7.59569908258e-05,100.0,research_failed,,,422.42,score=0.00 momentum=188%,mom
+2026-11-30T11:58:35Z,ENTRY,GCTUhaYyK4cRAc3Maooh3LSA2h6dUKogMPZsUKkVt6qV,STENKS / SOL,0,7.15182140355e-06,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-2%,control
+2026-11-30T12:01:37Z,EXIT,98XE2JWdvoxXhiLvZezM2oMabJN2Ne6vCewzQTZSToGa,Npc / SOL,0,3.46633370958e-05,100.0,timeout,-4.57,-4.57,422.42,exit_bar=2026-11-30T12:00:00Z,control
+2026-11-30T12:03:15Z,EXIT,9D6tXoDapyt6qknw1HQ49XVqVc8mEG3fSHe1BqTdziz9,HIJACK / SOL,0,1.10669898865e-05,100.0,timeout,-7.71,-7.71,422.42,exit_bar=2026-11-30T12:02:00Z,control
+2026-11-30T12:04:39Z,ENTRY,387aEcWaea3zmhZHzWayxjHtUhgf8vstXUCzn7y6cqyq,tremps / SOL,0,3.0419422086e-05,100.0,research_failed,,,422.42,score=0.00 momentum=91%,mom
+2026-11-30T12:04:39Z,ENTRY,2NdDD5Ks8yPWi6DSpu2pnPT9qrVuXt2kUKbiV87VBa6P,Gelato / SOL,0,2.1890865359e-05,100.0,research_failed,,,422.42,score=0.00 momentum=39%,mom
+2026-11-30T12:07:41Z,EXIT,8PnsXrqttP4KwtDYP7G8iz891ShkEwJJXAzN751cvpCG,riku / SOL,0,1.63034145576e-05,100.0,timeout,-6.48,-6.48,422.42,exit_bar=2026-11-30T12:06:00Z,mom
