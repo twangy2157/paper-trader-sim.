@@ -20693,3 +20693,10 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-11-30T01:24:27Z,ENTRY,6yvEtVW214MWwF2mDp51LBryssacMMsg6t5CaefJDmrg,KIDMAS / SOL,0,0.000130830007897,100.0,research_failed,,,422.42,score=0.00 momentum=216%,mom
 2026-11-30T01:25:58Z,EXIT,WiEZpTZJT3NqYCmifHv5aGfbN169DTQgNRg7nebvnkD,SOLPEPE / SOL,0,1.38864063418e-05,100.0,timeout,-6.48,-6.48,422.42,exit_bar=2026-11-30T01:24:00Z,control
 2026-11-30T01:27:29Z,EXIT,3LkXcixbdjmPkE7XhW5jebVoEkMkBjKzBQiZQhHGshj8,Squirtel / SOL,0,9.32255421463e-06,100.0,timeout,-10.99,-10.99,422.42,exit_bar=2026-11-30T01:25:00Z,control
+2026-11-30T01:33:29Z,ENTRY,8ZBJZyFrKtHS27mkMTotDQuAQgsXYfX55xmnmTyMtJQK,BOOK2 / SOL,0,1.8723191866e-05,100.0,research_failed,,,422.42,score=0.00 momentum=42%,mom
+2026-11-30T01:33:29Z,ENTRY,CSvkumwuxKqh3aVJXFJfQZ2fDAk7yhni3WQDpfMR4rrM,EXEN / SOL,0,0.103095266269,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-1%,control
+2026-11-30T01:35:00Z,ENTRY,6PxGV9vhRMXGxddFTp2qyM3k15aotaRbgUukNuZ7eQT6,Miles / QNT,0,3.39117527235e-05,100.0,research_failed,,,422.42,score=0.00 momentum=129%,mom
+2026-11-30T01:36:23Z,FAILED,CnygnikWFyqbmekS8kKXv3HiKshwAQNR8BAqMmrMjNgf,Kibo / SOL,0,1.05854411032e-05,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",mom
+2026-11-30T01:37:47Z,EXIT,GXsvZFV2E5Yz4Zb7c3oUL1ppynanaZkst3bm2QtQffqW,panda / SOL,0,9.7605145996e-06,100.0,timeout,-7.89,-7.89,422.42,exit_bar=2026-11-30T01:36:00Z,control
+2026-11-30T01:39:18Z,ENTRY,JD3pvRJNvNX5zXd7FtEbRqXE75zM4mUMpYhtppGrjB5J,GrenCAT / SOL,0,9.49206616793e-06,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-11-30T01:40:41Z,ENTRY,5JYEHPhmzo8X1ZojgNhSUWoK4mrrK8Z1xcdmFFAuvzRy,CEO / SOL,0,0.0992793304531,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
