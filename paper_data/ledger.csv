@@ -21155,3 +21155,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-01T07:10:00Z,EXIT,7Tq4dJ4vbS6V2N4RoZWMkUw6rbHB2UbpcE2bAr8xHxwx,KRUSTY / SOL,0,5.56515270734e-06,100.0,rug,-100.02,-100.02,422.42,exit_bar=2026-12-01T07:09:00Z,control
 2026-12-01T07:11:25Z,EXIT,5eMJFok1W8ENwfEL4FrZZiP9BXhTBEHrFAgFCAWhwq2s,PEGE / SOL,0,0.00129078509413,100.0,timeout,13.8,13.8,422.42,exit_bar=2026-12-01T07:10:00Z,proven
 2026-12-01T07:11:25Z,FAILED,EJ1rUFPmZkZeFtjZs5qbLgAFBYnHQyTW2j2yvbJDQSmV,PORKI / SOL,0,1.0957992534e-05,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",control
+2026-12-01T07:14:35Z,ENTRY,AWLBMCnQpiofUwJvCCULEberYmBDqy2496gdxNP1CkWF,Greed / SOL,0,0.000124087089536,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-0%,control
+2026-12-01T07:14:35Z,ENTRY,3uV5iM9yAoYoMcCHbmiwMbP2Z8HnNCVcvxopbaZ9PBgG,Mirumi / SOL,0,1.43376698869e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-46%,control
+2026-12-01T07:17:38Z,FAILED,2oB69Tr97fvsfG1vwPrys1tZhidDg1rDmrVKMqCd9a8u,PUMPFUN / SOL,0,3.32722682159e-05,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",mom
+2026-12-01T07:19:17Z,EXIT,2f8Pxb7BuuL5a6FgnKJvSouxraFWvjbQratfxqoyAZKX,MONERO / SOL,0,398.189047248,100.0,timeout,-2.99,-2.99,422.42,exit_bar=2026-12-01T07:17:00Z,control
+2026-12-01T07:20:42Z,EXIT,pT32zjv9WSFYao9eWsEybepN58JvnmuzqWiXsQsEbrm,GROKTIMUS / SOL,0,4.77470191821e-05,100.0,tp,-97.87,-97.87,422.42,exit_bar=2026-12-01T06:39:00Z,mom
+2026-12-01T07:20:42Z,ENTRY,B8imEkgTEW15angacEwwvVyQM9HVfoTYNbEpg3XKK5BE,DELTA / SOL,0,2.23121748717e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
