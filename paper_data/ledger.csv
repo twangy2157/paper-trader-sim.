@@ -20991,3 +20991,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-01T02:43:59Z,ENTRY,7U3ok9ErXYZqbXrzYKV3d4hyXSGt3a4HCvpHRsWU176N,FAMOUS / SOL,0,2.24819252435e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
 2026-12-01T02:45:31Z,ENTRY,BJ95wP5e4RmLJVcGd1KCG2L8k4tsSCQuik9DhBTGaGwv,ABR / SOL,0,0.00103487614461,100.0,control_no_momentum,,,422.42,score=0.00 momentum=5%,control
 2026-12-01T02:45:31Z,ENTRY,3JxMoyx6g9dUko6JLo4XePgh16rZ7BUetMskhJN79qDa,LMSM / SOL,0,5.25899092942e-07,100.0,research_failed,,,422.42,score=0.00 momentum=11%,mom
+2026-12-01T02:47:16Z,EXIT,tcMPxcUY5NQdvLkzzHT4bA9tu7UUArt6uZiM3AT5hQF,HAPPY / SOL,0,2.67804217014e-05,100.0,timeout,-7.91,-7.91,422.42,exit_bar=2026-12-01T02:46:00Z,control
+2026-12-01T02:47:16Z,ENTRY,ALn7NxrvXsBdbMNbssSJ624EwrY4KK8G4SEwk1wfqdgC,Advent / SOL,0,1.45782536225e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-2%,control
+2026-12-01T02:48:41Z,ENTRY,DwEBv5mWkrztkP4dnHKYCdwjoPW4o1G47hXDE8G6293M,CAGEPURSE / SOL,0,0.000433716150492,100.0,research_failed,,,422.42,score=0.00 momentum=240%,mom
+2026-12-01T02:50:20Z,EXIT,DwJyvs6Cu9GnWnH9qap573USKm5hDroHSqHJJgDHJW2W,SLDX / SOL,0,1.44726144233e-05,100.0,timeout,-5.73,-5.73,422.42,exit_bar=2026-12-01T02:48:00Z,control
+2026-12-01T02:53:25Z,EXIT,CvSP9whXvyYVw1cbfa8ChJSiUPUVx59b1cgKZEtwBsjc,CATE / SOL,0,2.11186100411e-05,100.0,tp,92.44,92.44,422.42,exit_bar=2026-12-01T02:18:00Z,mom
+2026-12-01T02:53:25Z,ENTRY,ByVRnWCVjHkKk4rFtKe8UDbgu1jX7GxU3zqhYbhjjskb,Fartball / SOL,0,1.46066424987e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-5%,control
