@@ -21092,3 +21092,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-01T05:35:02Z,ENTRY,8XYkyms8y9u37MS4VyA9sMQ3KjsegAniCVXux1fQwbtb,MoonBoy / SOL,0,0.000116938710371,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-1%,control
 2026-12-01T05:36:27Z,ENTRY,AMYLkvEADKgWactF2gSipEpLfWh6J1ER8DjcZK8ikjQp,KRUSTY / SOL,0,1.76748249833e-05,100.0,research_failed,,,422.42,score=0.00 momentum=88%,mom
 2026-12-01T05:36:27Z,ENTRY,BaTPhZUgz737rMsv3Uj96SH9XFf4oJ6VKRynL1XsReSk,KRUSTY / SOL,0,2.01742212934e-05,100.0,research_failed,,,422.42,score=0.00 momentum=37%,mom
+2026-12-01T05:38:04Z,EXIT,9YRQncTjiHXAWCAAMjhsXHwKWVL6NmxxXWC1yWjgNxDK,you / SOL,0,1.4843189397e-05,100.0,timeout,-6.23,-6.23,422.42,exit_bar=2026-12-01T05:36:00Z,control
+2026-12-01T05:41:01Z,ENTRY,FKey4HNcWGdjQCyBYgCEpkbmjQb8DttX6Xvn3jxwe9YH,OTTER / SOL,0,8.60473857062e-06,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-0%,control
+2026-12-01T05:43:57Z,EXIT,4dv24j5KkBzrLb62ize9EaHqEdSiPSagjLh73mbgUTno,FAIR / USDC,0,2.08238936083e-05,100.0,timeout,-7.62,-7.62,422.42,exit_bar=2026-12-01T05:42:00Z,control
+2026-12-01T05:45:29Z,ENTRY,3FTgySk5gB4NbSrBo6c37Y6RuBXUAarm7wneqRMxhe2u,frinkcoin / SOL,0,1.35084577666e-05,100.0,research_failed,,,422.42,score=0.00 momentum=69%,mom
