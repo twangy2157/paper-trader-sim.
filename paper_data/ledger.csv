@@ -21088,3 +21088,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-01T05:23:03Z,EXIT,ErFWfGpuGzzhpXGoeUHP5K6FJsrouwermTyYLn9k9V1V,FIGHT / SOL,0,3.06185093152e-05,100.0,sl,-38.47,-38.47,422.42,exit_bar=2026-12-01T04:22:00Z,mom
 2026-12-01T05:23:03Z,ENTRY,6aN8qB2J7rHUJF9kPEdVve36pX69g8CMzLXSYZNMH6qu,FOLD / SOL,0,2.0942423643e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=4%,control
 2026-12-01T05:26:00Z,FAILED,2gs4azpk25vQ2reefVaPe7h6CTWBAHswQHpz68GgFT8H,황비 / SOL,0,0.000308821545881,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",mom
+2026-12-01T05:30:27Z,ENTRY,AeSC8bX83FEG6JLTsAhCDF3RCuM1rYafTxbYU7JSHHy9,wanted / SOL,0,2.7274925448e-05,100.0,research_failed,,,422.42,score=0.00 momentum=43%,mom
+2026-12-01T05:35:02Z,ENTRY,8XYkyms8y9u37MS4VyA9sMQ3KjsegAniCVXux1fQwbtb,MoonBoy / SOL,0,0.000116938710371,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-1%,control
+2026-12-01T05:36:27Z,ENTRY,AMYLkvEADKgWactF2gSipEpLfWh6J1ER8DjcZK8ikjQp,KRUSTY / SOL,0,1.76748249833e-05,100.0,research_failed,,,422.42,score=0.00 momentum=88%,mom
+2026-12-01T05:36:27Z,ENTRY,BaTPhZUgz737rMsv3Uj96SH9XFf4oJ6VKRynL1XsReSk,KRUSTY / SOL,0,2.01742212934e-05,100.0,research_failed,,,422.42,score=0.00 momentum=37%,mom
