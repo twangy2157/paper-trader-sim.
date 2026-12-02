@@ -21211,3 +21211,14 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-02T02:55:20Z,ENTRY,8nmCFveBSqgJ2CmgUPjCL28uLKoxQyxysk9Xn8npb8tT,BUFFETT / SOL,0,8.32147591977e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=5%,control
 2026-12-02T02:56:44Z,ENTRY,F4FcCujNawkXXotvTfLYjZskPWMz9WqpPoadn8R89crf,股神巴菲特 / SOL,0,0.0149294731529,100.0,research_failed,,,422.42,score=0.00 momentum=378%,mom
 2026-12-02T02:58:23Z,FAILED,BenPmPMTYapsjBi88hszeZCWQbsnTKZ37xyVHJ5GaUCq,UGOS / SOL,0,0.000342932903555,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",mom
+2026-12-02T02:59:53Z,ENTRY,FiufABZ2qKXzGRSKkAkGppcyAsMUHm2dSnFAvRu6hv93,Warren / SOL,0,0.000221884656018,100.0,research_failed,,,422.42,score=0.00 momentum=169%,mom
+2026-12-02T03:01:24Z,EXIT,2EeQ2vJhsKebprTJHPZwidJ8tnHfWmKhQtcysjVC6nH9,BUFFETT / SOL,0,0.000191071576671,100.0,rug,-100.02,-100.02,422.42,exit_bar=2026-12-02T02:59:00Z,mom
+2026-12-02T03:01:24Z,ENTRY,3SkR1jURe6RaazoZQDWNoMhdAz6RdNo41Xpnhtg6MzjJ,FORTFINITE / SOL,0,1.34302892024e-05,100.0,research_failed,,,422.42,score=0.00 momentum=109%,mom
+2026-12-02T03:03:03Z,EXIT,39F9V2yAC4gkwwPz1JKSiysodfUvxNqu6N15zjEvkhST,GROKIA / SOL,0,2.90689393843e-05,100.0,rug,-4.9,-4.9,422.42,exit_bar=2026-12-02T03:01:00Z,control
+2026-12-02T03:03:03Z,ENTRY,6XkKNve62LgzRiHQdsHBevCuWan6tzPcLErtK7WuNUzg,Warren / SOL,0,5.24962771316e-07,100.0,control_no_momentum,,,422.42,score=0.00 momentum=8%,control
+2026-12-02T03:04:28Z,FAILED,53yhsSmJUvHNnQN8DAK8gthX6TTbZUBZfQoE62mDE4x8,GIGACAT / SOL,0,7.8361026429e-06,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",control
+2026-12-02T03:04:28Z,FAILED,oKLZRdVf3WGkQqD6fgcuYUjPKLPXheUtqwVzQYLY8ci,巴菲特 / SOL,0,4.08164649157e-05,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",mom
+2026-12-02T03:05:59Z,EXIT,HtZnspj3mpshMyxRc31nrjXGocsheBZ3kU7WzSz5qZ6N,WARREN / SOL,0,0.000199492410612,100.0,sl,-32.4,-32.4,422.42,exit_bar=2026-12-02T02:06:00Z,mom
+2026-12-02T03:07:30Z,ENTRY,BcrYsq6EB3eVCu6WUHA54YzXYzgqWC4LF9wKAidowgFY,LUCKYDOG / SOL,0,6.36478363412e-05,100.0,research_failed,,,422.42,score=0.00 momentum=17%,mom
+2026-12-02T03:07:30Z,ENTRY,3YsTdbAoc3AajDpf3wETtE9oNnCYsprZSMyZLn53STMK,Warren / SOL,0,0.000152229487636,100.0,research_failed,,,422.42,score=0.00 momentum=25%,mom
+2026-12-02T03:09:09Z,FAILED,Ee5fqzW7a8evEVGRkJwquWVN4pHwe9JCEtWiTWYMCviu,Inu / SOL,0,4.54079032353e-05,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",mom
