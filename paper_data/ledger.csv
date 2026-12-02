@@ -21308,3 +21308,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-02T05:03:04Z,ENTRY,7WUYAsJ4GTeTe4JgEB8bTGkwBqc34a6jofUyQj3HoquQ,boofet / SOL,0,6.51844951294e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=7%,control
 2026-12-02T05:04:28Z,ENTRY,8XypR6bcpwVPWYCvc6Z1KwuphbLLHECZNxC71Qu7iKTC,SI / Bonk,0,8.18726402709e-06,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-58%,control
 2026-12-02T05:05:59Z,FAILED,DsQgqHLqFDYuz4j49fG6vREZdXg6PF1iF7zV4cauNzpm,WARREN / SOL,0,5.56496075339e-05,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",control
+2026-12-02T05:09:14Z,ENTRY,2xszwZ1h6sKV3Tfickh44RVfab6YdXezqa7DiuVeahNw,xia / SOL,0,1.9085767609e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-47%,control
+2026-12-02T05:10:38Z,EXIT,4fSoKhPF8FMnLHE9aaDMWuYqiFkWeobWZ6hQD4xsE2VA,Warren / SOL,0,0.000279593631728,100.0,tp,-100.01,-100.01,422.42,exit_bar=2026-12-02T04:23:00Z,mom
+2026-12-02T05:13:34Z,ENTRY,A16TNtWGmmLJP3Dg4PxGGLksA3fWDpnch3fvN8o5uSXu,ZOTH / SOL,0,3.66208682681e-06,100.0,control_no_momentum,,,422.42,score=0.00 momentum=6%,control
+2026-12-02T05:15:12Z,ENTRY,6zUyJa2DZB3pRabPH5Svq2pXummSfGoz4ugYCaMYkpUe,XIA / SOL,0,1.72128013857e-05,100.0,research_failed,,,422.42,score=0.00 momentum=93%,mom
+2026-12-02T05:16:37Z,EXIT,GYP6aSvv3CJGwTz83DnzyPqHGSfLD8HEM1YpJYtv7ewz,BUFFETT / SOL,0,0.00015257398308,100.0,tp,-100.01,-100.01,422.42,exit_bar=2026-12-02T04:21:00Z,mom
