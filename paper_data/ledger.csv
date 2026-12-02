@@ -21198,3 +21198,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-02T02:33:45Z,FAILED,GZd6M548VJRx4Ri4Xb2SvZgGTmPyVki8uGLoMg3u78BK,Buffett / SOL,0,2.64128339885e-05,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",mom
 2026-12-02T02:33:45Z,ENTRY,HXgNne9WGzWahFVvQptCCkXAAXJxzKmPBjQ4tjfWuXSn,ABRCOIN / SOL,0,0.000423766014487,100.0,research_failed,,,422.42,score=0.00 momentum=321%,mom
 2026-12-02T02:36:47Z,ENTRY,3GMaGE3cCJ3Tue3GeydCLkFgaBoH3umRHyfSYb5zgk5W,BUFFETT / SOL,0,0.000197534093514,100.0,research_failed,,,422.42,score=0.00 momentum=47%,mom
+2026-12-02T02:38:24Z,ENTRY,51AvWjWwrPfobiunxpMiMvx9Y4XqqqbzABiJnUeaZshv,GIGACAT / SOL,0,8.06319143546e-06,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-12-02T02:39:48Z,ENTRY,2M4W6YaWWxVswMm1hDQRQnwvVyt7n7RLSfuiZ18ELba6,Kibo / SOL,0,1.24102068522e-05,100.0,research_failed,,,422.42,score=0.00 momentum=96%,mom
+2026-12-02T02:41:26Z,FAILED,ASgCPmMMio3gDEsYBaoVyJiMjxRMHcLi7qkuKYt25apY,Gold / SOL,0,1.28844035905e-05,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",mom
+2026-12-02T02:44:29Z,ENTRY,6t5fciQ2KWbVaMyR1H987TVcGJgc4U3kfk7BfCMiRrJR,XVIDEOS / USDC,0,3.200653775e-05,100.0,research_failed,,,422.42,score=0.00 momentum=533%,mom
+2026-12-02T02:46:07Z,FAILED,EX9aLj524v1ff8o5RrrPhtfEx99NqR3ByoLHJ3x3WKAc,DELIA / USDC,0,5.01157411925e-06,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",control
