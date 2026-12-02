@@ -21313,3 +21313,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-02T05:13:34Z,ENTRY,A16TNtWGmmLJP3Dg4PxGGLksA3fWDpnch3fvN8o5uSXu,ZOTH / SOL,0,3.66208682681e-06,100.0,control_no_momentum,,,422.42,score=0.00 momentum=6%,control
 2026-12-02T05:15:12Z,ENTRY,6zUyJa2DZB3pRabPH5Svq2pXummSfGoz4ugYCaMYkpUe,XIA / SOL,0,1.72128013857e-05,100.0,research_failed,,,422.42,score=0.00 momentum=93%,mom
 2026-12-02T05:16:37Z,EXIT,GYP6aSvv3CJGwTz83DnzyPqHGSfLD8HEM1YpJYtv7ewz,BUFFETT / SOL,0,0.00015257398308,100.0,tp,-100.01,-100.01,422.42,exit_bar=2026-12-02T04:21:00Z,mom
+2026-12-02T05:19:45Z,ENTRY,G5ZaBPnpBY3e6PrviJL2Mo5JjtWMCWraNTfWBEk7DaK,SXSN / SOL,0,8.49477223572e-06,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-12-02T05:19:45Z,ENTRY,ABtWBxbM8rVTeKemtZYf8XtnE2TVYA9Fn7e8mdcLkXay,BaoBao / SOL,0,0.000405931339164,100.0,research_failed,,,422.42,score=0.00 momentum=209%,mom
+2026-12-02T05:22:47Z,ENTRY,X3uP3ixTvsbXBHm2bSFjJDuBBWo22PU78W3DvavDAFC,GROKTIMUS / SOL,0,1.7001673137e-05,100.0,research_failed,,,422.42,score=0.00 momentum=132%,mom
+2026-12-02T05:24:19Z,ENTRY,QtWs2w67r19dt4mXje5FL1nvKWcLaM7jUUyTV1w3wGH,BUFFETTCOIN / USDC,0,0.000649902185339,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-12-02T05:25:43Z,ENTRY,8kWHJZe9y1J9TpeX3YmRkwzaGLbb1D81NfpEYrsFD2J9,EVIL / SOL,0,9.55726038444e-06,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-12-02T05:27:21Z,ENTRY,EjLiQ3CwFVDUMXpB1DxQUw8VeBo13HxLeLssP6de7AyF,KNOB / SOL,0,0.000430312383316,100.0,research_failed,,,422.42,score=0.00 momentum=305%,mom
