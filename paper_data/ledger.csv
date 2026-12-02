@@ -21351,3 +21351,13 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-02T06:06:48Z,ENTRY,GiuBq6PsfZNvLvGXXNMp8Z1NM5SBPv82ZqQ8XiReFg6s,巴菲特 / SOL,0,5.27552483228e-07,100.0,control_no_momentum,,,422.42,score=0.00 momentum=8%,control
 2026-12-02T06:09:58Z,ENTRY,69XXFohRrQ7tPn5HGKTMEJ6RdXXSvZSGsPUrT2RbaE8s,RIP.BUFFETT / SOL,0,5.60058620903e-05,100.0,research_failed,,,422.42,score=0.00 momentum=70%,mom
 2026-12-02T06:09:58Z,ENTRY,Eg86eXTMZ6ahJDZyNsnwVKaH3MjPQvktkadVUkeRnqbA,GLV / SOL,0,8.16419728608e-06,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-0%,control
+2026-12-02T06:11:35Z,EXIT,2xszwZ1h6sKV3Tfickh44RVfab6YdXezqa7DiuVeahNw,xia / SOL,0,1.29262621317e-05,100.0,sl,-35.67,-35.67,422.42,exit_bar=2026-12-02T05:10:00Z,control
+2026-12-02T06:11:35Z,ENTRY,AMg13LK5SzyKE6sbXbHjN5xw27ek3hMc3T8Tm5u3QJRL,巴菲特 / SOL,0,8.46136814939e-06,100.0,research_failed,,,422.42,score=0.00 momentum=80%,mom
+2026-12-02T06:13:14Z,ENTRY,5r2J9ecEQGGZhaeBKA79JucUVQ87BoXzBdNvrpHvv3Ne,HOLD / SOL,0,8.49698962935e-06,100.0,control_no_momentum,,,422.42,score=0.00 momentum=7%,control
+2026-12-02T06:13:14Z,FAILED,4fPNnMoCL6oFYhseuPGfEc2rqwsxajFqoujsQaFnudUD,MINION / SOL,0,2.82860846364e-05,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",control
+2026-12-02T06:14:38Z,ENTRY,9DgqTXEEczDnA7XRYggqHwHVavcZy31EEVm3WquVJcp8,GIGACAT / SOL,0,8.25236078419e-06,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-12-02T06:16:16Z,EXIT,A16TNtWGmmLJP3Dg4PxGGLksA3fWDpnch3fvN8o5uSXu,ZOTH / SOL,0,4.07062269042e-06,100.0,timeout,7.78,7.78,422.42,exit_bar=2026-12-02T06:14:00Z,control
+2026-12-02T06:17:41Z,EXIT,6zUyJa2DZB3pRabPH5Svq2pXummSfGoz4ugYCaMYkpUe,XIA / SOL,0,1.204896097e-05,100.0,sl,-100.02,-100.02,422.42,exit_bar=2026-12-02T05:22:00Z,mom
+2026-12-02T06:17:41Z,ENTRY,AoSh8BuQtetWYXWSuZJQ8hvrGfQ2QDtB1UwqhborRwZK,NEAR / USDC,0,3.10029185265,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-0%,control
+2026-12-02T06:19:19Z,ENTRY,6s6K7QAV1w9ywATxNrEtgS1VG5LJ4Mb7u5pF9dkxAYMm,巴菲特 / SOL,0,2.40634502871e-05,100.0,research_failed,,,422.42,score=0.00 momentum=142%,mom
+2026-12-02T06:20:43Z,ENTRY,CAgx2po48TDjP2fykyzEUwzxVd4bbktj7ppekB8jL5Bo,PIMP / PLTRx,0,1.98020298108e-05,100.0,research_failed,,,422.42,score=0.00 momentum=135%,mom
