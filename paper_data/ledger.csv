@@ -21392,3 +21392,12 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-02T06:51:37Z,EXIT,9kcsEY4HdqRcDR43XWVtt8dApn3SAH1iE8mugPBshhxB,NESSUS / SOL,0,2.84856294885e-05,100.0,timeout,-3.94,-3.94,422.42,exit_bar=2026-12-02T06:49:00Z,mom
 2026-12-02T06:51:37Z,ENTRY,9Uxu1rVZT3LuorP2nMWF8Ka4AkZkt9GbfH2hvwcWvgM8,flyyyy / USDC,0,1.07239263038e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
 2026-12-02T06:53:15Z,EXIT,2rZejitHrSHcnPFvP5eQJYWaCyFTbRLqEb2urT5PV17D,Warren / SOL,0,0.000162754470996,100.0,sl,-99.55,-99.55,422.42,exit_bar=2026-12-02T06:02:00Z,mom
+2026-12-02T06:54:46Z,EXIT,C7VrteHB3rDdsbVEmA17C8upTfdUfTMzc3Nsm6SQ2jCX,HOLD / SOL,0,2.75506828226e-05,100.0,rug,17.83,17.83,422.42,exit_bar=2026-12-02T06:52:00Z,mom
+2026-12-02T06:56:17Z,EXIT,FYZXcmB2Y7nHF2Ctac1dh56HFu5ey5WTo5qqzoFu4DMr,HOLD / SOL,0,6.72548947699e-05,100.0,timeout,-5.02,-5.02,422.42,exit_bar=2026-12-02T06:52:00Z,control
+2026-12-02T06:57:42Z,ENTRY,7qfCgnY9ke3D5UzkjVCTRiNCcxCirjYdqAwLz3FmfUfe,HOLD / SOL,0,2.83965906706e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=1%,control
+2026-12-02T06:59:20Z,ENTRY,4mPZu21vsaW7QpArUFDYUsE8ztGKT2GGgtcqrrYKKQCk,HOLD / SOL,0,1.44808701511e-05,100.0,research_failed,,,422.42,score=0.00 momentum=68%,mom
+2026-12-02T07:00:44Z,ENTRY,BusU19KtGPzVx6UyLQv3s6b2y929duAjZLjmbooDbeTA,GOON / SOL,0,8.12253991757e-06,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-12-02T07:00:44Z,ENTRY,DKpXuxSjRKsR8QnKeXS5qKVDdgXBDJhJghrw27pQSxvc,巴菲特 / SOL,0,2.10451556534e-05,100.0,research_failed,,,422.42,score=0.00 momentum=31%,mom
+2026-12-02T07:02:22Z,EXIT,2Fezpbqb7swvBH9LZoyMr3eo5F6dHMvgvZZSHEDTobJP,巴菲特 / SOL,0,1.25824631775e-07,100.0,rug,-100.62,-100.62,422.42,exit_bar=2026-12-02T06:03:00Z,mom
+2026-12-02T07:03:47Z,ENTRY,HAnDMuAApKFYLFd5Afh1ViSt4Ba74KZMAAiNY4oNANXq,Warren / SOL,0,5.27398173362e-08,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-99%,control
+2026-12-02T07:03:47Z,ENTRY,A58xTp4iVAZnekYNG2SiofGzr8wnEg5LL8jjekW2Bxy4,yellbag / SOL,0,9.69230811413e-06,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
