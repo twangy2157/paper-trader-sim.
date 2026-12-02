@@ -21182,3 +21182,12 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-02T02:12:30Z,EXIT,6fLYdkjetwT9kLKKFmoVpSN44BzfM556EBqHqUmBMTqo,NEX Ai / SOL,0,1.57676570559e-07,100.0,rug,-100.63,-100.63,422.42,exit_bar=2026-12-01T07:10:00Z,mom
 2026-12-02T02:14:08Z,EXIT,AWLBMCnQpiofUwJvCCULEberYmBDqy2496gdxNP1CkWF,Greed / SOL,0,0.000123822780622,100.0,timeout,-3.41,-3.41,422.42,exit_bar=2026-12-01T08:15:00Z,control
 2026-12-02T02:15:32Z,EXIT,3uV5iM9yAoYoMcCHbmiwMbP2Z8HnNCVcvxopbaZ9PBgG,Mirumi / SOL,0,8.28189719279e-06,100.0,sl,-45.12,-45.12,422.42,exit_bar=2026-12-01T07:16:00Z,control
+2026-12-02T02:17:10Z,EXIT,B8imEkgTEW15angacEwwvVyQM9HVfoTYNbEpg3XKK5BE,DELTA / SOL,0,2.21140580175e-05,100.0,timeout,-4.72,-4.72,422.42,exit_bar=2026-12-01T08:21:00Z,control
+2026-12-02T02:18:34Z,ENTRY,8dc6xTqusdfQkqN69D8MiT6xKaSn1cz9ZgJcDGzdYYCX,Christmas / SOL,0,2.48774830745e-05,100.0,research_failed,,,422.42,score=0.00 momentum=51%,mom
+2026-12-02T02:20:12Z,ENTRY,9xtLBtaarW4SZzw4ELeYfCkron5aUCxAmrg7CJ8EuKnN,巴菲特 / SOL,0,0.00230617959182,100.0,research_failed,,,422.42,score=0.00 momentum=287%,mom
+2026-12-02T02:20:12Z,ENTRY,6pkVBFtZo1AjKT4yWxMdKKZ19svS6MQsaoqWzAFv9vzv,巴菲特 / SOL,0,4.58932101496e-06,100.0,control_no_momentum,,,422.42,score=0.00 momentum=6%,control
+2026-12-02T02:21:36Z,FAILED,8VePqHYzHeqcZBt5bJhrxh5rojdrGwGgAFhB1AQoKS2o,RIPBUFFETT / SOL,0,0.000389905535315,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",mom
+2026-12-02T02:21:36Z,ENTRY,8BYm1BSwneZghv5kMybhFxkWkzjukAPeiA8B4qkGsubW,PAID / SOL,0,1.66688655358e-05,100.0,research_failed,,,422.42,score=0.00 momentum=180%,mom
+2026-12-02T02:23:15Z,ENTRY,85J83QW5EFJ8y1JqmqLveNEdUrorHqKkc37oMWn4RGf2,CLAUDIA / SOL,0,2.8835377469e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-12-02T02:23:15Z,ENTRY,GdtdtEpU6nZJg9yXDXynnxCDHGnD8xzzt3JHKqojv7tN,PWC42 / SOL,0,2.67433263683e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-24%,control
+2026-12-02T02:26:17Z,ENTRY,DFEnSEAmpXLjFvon6pzC83Aaz1rGe7vpciXwMejygRwu,SOLBRO / SOL,0,1.49588150154e-05,100.0,research_failed,,,422.42,score=0.00 momentum=162%,mom
