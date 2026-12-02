@@ -21203,3 +21203,11 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-02T02:41:26Z,FAILED,ASgCPmMMio3gDEsYBaoVyJiMjxRMHcLi7qkuKYt25apY,Gold / SOL,0,1.28844035905e-05,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",mom
 2026-12-02T02:44:29Z,ENTRY,6t5fciQ2KWbVaMyR1H987TVcGJgc4U3kfk7BfCMiRrJR,XVIDEOS / USDC,0,3.200653775e-05,100.0,research_failed,,,422.42,score=0.00 momentum=533%,mom
 2026-12-02T02:46:07Z,FAILED,EX9aLj524v1ff8o5RrrPhtfEx99NqR3ByoLHJ3x3WKAc,DELIA / USDC,0,5.01157411925e-06,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",control
+2026-12-02T02:49:15Z,ENTRY,4cXn5ggVY59TNfog6JcWCqV6ov9H975dYMjwafQNTEfG,GOTF / SOL,0,0.000422003545825,100.0,research_failed,,,422.42,score=0.00 momentum=366%,mom
+2026-12-02T02:50:39Z,ENTRY,Cfmrq1Vk96dTyBSa6BmGGUp29K93be32QMYCZNqnhcJJ,LUCKYDOG / Bonk,0,2.53583846977e-05,100.0,research_failed,,,422.42,score=0.00 momentum=113%,mom
+2026-12-02T02:52:18Z,ENTRY,GmpW77iYPxoqJV4mvJsKuGBA6yNioadnuzEfE7Q4d4fW,CLAUDIA / SOL,0,1.14650423454e-05,100.0,research_failed,,,422.42,score=0.00 momentum=57%,mom
+2026-12-02T02:53:42Z,ENTRY,6Q3fLav5LHdtxTdbDYtoUZSn9xtCNByTwn5TSTTZH16J,beer / SOL,0,9.21833608973e-06,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-12-02T02:53:42Z,ENTRY,2Mdm1tkrVAbhxhQireoysGv5BG1u1mveSKq3anFK9Ktq,MILLYCAT / SOL,0,1.56048480178e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-12%,control
+2026-12-02T02:55:20Z,ENTRY,8nmCFveBSqgJ2CmgUPjCL28uLKoxQyxysk9Xn8npb8tT,BUFFETT / SOL,0,8.32147591977e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=5%,control
+2026-12-02T02:56:44Z,ENTRY,F4FcCujNawkXXotvTfLYjZskPWMz9WqpPoadn8R89crf,股神巴菲特 / SOL,0,0.0149294731529,100.0,research_failed,,,422.42,score=0.00 momentum=378%,mom
+2026-12-02T02:58:23Z,FAILED,BenPmPMTYapsjBi88hszeZCWQbsnTKZ37xyVHJ5GaUCq,UGOS / SOL,0,0.000342932903555,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",mom
