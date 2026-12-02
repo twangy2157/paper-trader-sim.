@@ -21319,3 +21319,14 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-02T05:24:19Z,ENTRY,QtWs2w67r19dt4mXje5FL1nvKWcLaM7jUUyTV1w3wGH,BUFFETTCOIN / USDC,0,0.000649902185339,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
 2026-12-02T05:25:43Z,ENTRY,8kWHJZe9y1J9TpeX3YmRkwzaGLbb1D81NfpEYrsFD2J9,EVIL / SOL,0,9.55726038444e-06,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
 2026-12-02T05:27:21Z,ENTRY,EjLiQ3CwFVDUMXpB1DxQUw8VeBo13HxLeLssP6de7AyF,KNOB / SOL,0,0.000430312383316,100.0,research_failed,,,422.42,score=0.00 momentum=305%,mom
+2026-12-02T05:28:51Z,ENTRY,4UsTnFrfFY4LQT8Bg4jQ384WqCoA26QCokeG5NXSc47x,沃伦·巴菲特 / SOL,0,8.00487055456e-05,100.0,research_failed,,,422.42,score=0.00 momentum=204%,mom
+2026-12-02T05:32:01Z,EXIT,39ZGf9NKnMWf3rfvcidrBXFNXxiFtuthKbKoDHwosXzL,NEX Ai / SOL,0,5.40390734943e-05,100.0,tp,-100.01,-100.01,422.42,exit_bar=2026-12-02T05:01:00Z,mom
+2026-12-02T05:33:25Z,ENTRY,5wcDbS5NoBpKgMiNFNumNzPBwJjiPMsLCZsbXNs9zniR,BUFFETT / SOL,0,8.22257320519e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=6%,control
+2026-12-02T05:34:49Z,EXIT,JPPzLsNjLL2vMzQUqRdsqdYCHWqZMnZEfieATLj51j8,Warren / SOL,0,3.5299419698e-05,100.0,tp,-100.01,-100.01,422.42,exit_bar=2026-12-02T04:54:00Z,mom
+2026-12-02T05:34:49Z,FAILED,8yr8vLYsKXS3XpzvqiztTK9JEsfK8eCw4JSE1bKZPtMx,WARREN / SOL,0,1.89926072231e-05,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",mom
+2026-12-02T05:34:49Z,ENTRY,FSm7HfvYZbPNWRoQ2Xtt1Mp8cy2RJodCvxE4fojYLiND,Lone / SOL,0,9.96793622063e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-12-02T05:36:27Z,EXIT,ATvxL6h314pchUwHsnxaFfSAidM6jki5VGn5jfh6a2r8,LAURA / SOL,0,2.42709213345e-05,100.0,rug,2.33,2.33,422.42,exit_bar=2026-12-02T05:35:00Z,mom
+2026-12-02T05:36:27Z,ENTRY,HKrHDdoeo6tKgD9sayQtnHVFrKR8Mg4xec8sQGpVCBcj,BIBBLOOP / SOL,0,2.9468940309e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-0%,control
+2026-12-02T05:36:27Z,ENTRY,9aGRQh4J5SjB4YeqTGiZ6Ysm8c5bKp5t2dWmba5fePQN,$Queen / SOL,0,1.20929523708e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-12-02T05:37:59Z,ENTRY,2umuXBZrjNSRg9TJCivgGULEQPLbRWfPxwtZvqA8qud4,NVDA / SOL,0,0.000147733111706,100.0,research_failed,,,422.42,score=0.00 momentum=189%,mom
+2026-12-02T05:37:59Z,ENTRY,2h8j6S1NdEyinEHsdE5HezbEascAweGVczVSFs48PMoY,CLAUDIA / SOL,0,2.90230693613e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
