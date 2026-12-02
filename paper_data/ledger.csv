@@ -21330,3 +21330,10 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-02T05:36:27Z,ENTRY,9aGRQh4J5SjB4YeqTGiZ6Ysm8c5bKp5t2dWmba5fePQN,$Queen / SOL,0,1.20929523708e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
 2026-12-02T05:37:59Z,ENTRY,2umuXBZrjNSRg9TJCivgGULEQPLbRWfPxwtZvqA8qud4,NVDA / SOL,0,0.000147733111706,100.0,research_failed,,,422.42,score=0.00 momentum=189%,mom
 2026-12-02T05:37:59Z,ENTRY,2h8j6S1NdEyinEHsdE5HezbEascAweGVczVSFs48PMoY,CLAUDIA / SOL,0,2.90230693613e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-12-02T05:39:35Z,ENTRY,DRsNg2Vhzs73jk8gvQ1DK1TFgxQR6RcpRVSJ2Pkkgru6,CATE / SOL,0,9.97273741827e-06,100.0,research_failed,,,422.42,score=0.00 momentum=61%,mom
+2026-12-02T05:42:38Z,EXIT,G4R3KiDWtAdJBDCUHENje5Z4CFEoFcefVivAtT8bSvUr,GTA / SOL,0,0.0152730529815,100.0,timeout,-2.91,-2.91,422.42,exit_bar=2026-12-02T05:41:00Z,control
+2026-12-02T05:44:16Z,EXIT,4Tq4Y6g2QdAhfL7qnNfMM28uwwfWC9uxY4KhsDbAUVFP,巴菲特 / SOL,0,0.000334785240867,100.0,rug,-100.02,-100.02,422.42,exit_bar=2026-12-02T05:42:00Z,mom
+2026-12-02T05:45:40Z,ENTRY,gG3cZef3i9pykXveJYGVoHeEtL2tzshVyQ163TbzFPJ,Appix0 / SOL,0,7.46177923889e-05,100.0,research_failed,,,422.42,score=0.00 momentum=124%,mom
+2026-12-02T05:45:40Z,ENTRY,HyEj4LXFm2dSbLpjet3AzDSTmXcXLybXPt7VRbbATP6Q,Buffett / SOL,0,2.4232010911e-05,100.0,research_failed,,,422.42,score=0.00 momentum=48%,mom
+2026-12-02T05:48:43Z,ENTRY,DUXJWRuqL3arTgTti26JAAXNthEYG6CjLH3xKTrDuCbq,AI菜市场 / SOL,0,2.85643105475e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-12-02T05:48:43Z,ENTRY,9kcsEY4HdqRcDR43XWVtt8dApn3SAH1iE8mugPBshhxB,NESSUS / SOL,0,2.86243600042e-05,100.0,research_failed,,,422.42,score=0.00 momentum=51%,mom
