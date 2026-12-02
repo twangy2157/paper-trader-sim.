@@ -21337,3 +21337,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-02T05:45:40Z,ENTRY,HyEj4LXFm2dSbLpjet3AzDSTmXcXLybXPt7VRbbATP6Q,Buffett / SOL,0,2.4232010911e-05,100.0,research_failed,,,422.42,score=0.00 momentum=48%,mom
 2026-12-02T05:48:43Z,ENTRY,DUXJWRuqL3arTgTti26JAAXNthEYG6CjLH3xKTrDuCbq,AI菜市场 / SOL,0,2.85643105475e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
 2026-12-02T05:48:43Z,ENTRY,9kcsEY4HdqRcDR43XWVtt8dApn3SAH1iE8mugPBshhxB,NESSUS / SOL,0,2.86243600042e-05,100.0,research_failed,,,422.42,score=0.00 momentum=51%,mom
+2026-12-02T05:50:27Z,ENTRY,2rZejitHrSHcnPFvP5eQJYWaCyFTbRLqEb2urT5PV17D,Warren / SOL,0,0.000232506387137,100.0,research_failed,,,422.42,score=0.00 momentum=34%,mom
+2026-12-02T05:51:58Z,ENTRY,C7VrteHB3rDdsbVEmA17C8upTfdUfTMzc3Nsm6SQ2jCX,HOLD / SOL,0,2.17954248871e-05,100.0,research_failed,,,422.42,score=0.00 momentum=96%,mom
+2026-12-02T05:51:58Z,ENTRY,FYZXcmB2Y7nHF2Ctac1dh56HFu5ey5WTo5qqzoFu4DMr,HOLD / SOL,0,6.79648997242e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=5%,control
+2026-12-02T05:55:08Z,EXIT,ASm2fyxZvqi6XNV18hfs2jhwfbmpLnJr8XDC13Ua8xrD,TOAD / SOL,0,2.46964501432e-05,100.0,timeout,-7.74,-7.74,422.42,exit_bar=2026-12-02T05:53:00Z,control
+2026-12-02T05:56:32Z,ENTRY,7ubHeKYycMAPennvz9HQwjrNxzcQr8Khz3SxHdih5G1X,BUFFET / SOL,0,0.000107761005284,100.0,proven_pool,,,422.42,age=121min,proven
+2026-12-02T05:59:27Z,ENTRY,2Fezpbqb7swvBH9LZoyMr3eo5F6dHMvgvZZSHEDTobJP,巴菲特 / SOL,0,3.2034143994e-05,100.0,research_failed,,,422.42,score=0.00 momentum=113%,mom
