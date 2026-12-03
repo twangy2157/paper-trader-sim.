@@ -21644,3 +21644,11 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-03T11:05:58Z,EXIT,7KK3WjxhiYAooTZxwheT3oV23an3LNcNGA2wLFr9pvAM,STONK / SOL,0,2.6218256951e-05,100.0,rug,-3.2,-3.2,422.42,exit_bar=2026-12-03T11:04:00Z,control
 2026-12-03T11:07:30Z,EXIT,3hAsStRQ9avFqrB9ZthxMFnmDekDrkBkFNZ3rEZDTQnA,JYPA / USDT,0,0.299935865616,100.0,timeout,-6.7,-6.7,422.42,exit_bar=2026-12-03T11:05:00Z,control
 2026-12-03T11:09:08Z,ENTRY,H1JHFQFz79CJ4uW1fbfNW1nBF1Po734TRHkAuX4yYhiP,BUFFETT / SOL,0,8.70634773756e-05,100.0,proven_pool,,,422.42,age=123min,proven
+2026-12-03T11:10:39Z,FAILED,9Q8Rjiu5FkrBzkq7dztsSxX6e8Miwg1ptYFfxPF8Ukfy,Luckd🍀 / SOL,0,2.12792861176e-05,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",control
+2026-12-03T11:12:18Z,ENTRY,B8g1Ypbjeeieb9axWj8jijAXFCzr7EVYQEvDXVjT1E2y,EPEP / SOL,0,3.68340605568e-05,100.0,research_failed,,,422.42,score=0.00 momentum=35%,mom
+2026-12-03T11:13:42Z,ENTRY,FjNUnMF3htSvNiwAexFGpLx4T7RshTi9okgzKRrfQDCR,QUANT / ANT,0,8.28313724239e-06,100.0,research_failed,,,422.42,score=0.00 momentum=33%,mom
+2026-12-03T11:15:21Z,EXIT,93L5MBRQsurjoj3uhia9MTJXtExoxCXniaYsaaFVCkQV,Jellykit / SOL,0,9.45073806817e-05,100.0,timeout,17.69,17.69,422.42,exit_bar=2026-12-03T11:13:00Z,control
+2026-12-03T11:16:45Z,ENTRY,9hK9bZFjxXTEtxeXLLNBKixAtdLHFF8ypXS4DxJwCyDV,CLAUDIA / SOL,0,1.22422391679e-05,100.0,research_failed,,,422.42,score=0.00 momentum=115%,mom
+2026-12-03T11:16:45Z,FAILED,6UwGyqZ3dVmjpdgHHdkxAqKh1fXzyrxEpSACf5bh3t6N,MARS / SOL,0,1.23214196759e-05,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",mom
+2026-12-03T11:19:49Z,ENTRY,2UiErsus1UziYJmoNRRDfaUu3K98gufQSnAvYzHUKJCL,SATINU / SOL,0,9.67681453773e-06,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-12-03T11:19:49Z,ENTRY,GhoNkekwSPTsqi8p3frX6Pa2pTUJJaeN7XnUYywdKVML,Quantitty / SOL,0,1.11395775411e-05,100.0,research_failed,,,422.42,score=0.00 momentum=51%,mom
