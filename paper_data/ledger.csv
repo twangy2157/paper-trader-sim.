@@ -21460,3 +21460,12 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-03T07:22:30Z,EXIT,9jGEd9ps9CvZs9jZV7YPNUyf4YcpnGxKuPSBfVYFM3xb,Warren / SOL,0,6.85567210773e-05,100.0,tp,50.72,50.72,422.42,exit_bar=2026-12-02T07:47:00Z,control
 2026-12-03T07:22:30Z,FAILED,8qKFNcar4YKg7bNNHmciX7EsCE9JXxfosSnzSfGhgEqC,SFC / WBTC,0,0.000396270265482,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",mom
 2026-12-03T07:24:09Z,EXIT,6nwW8BN1MqHcFTYWpiUSzmNkoXeTf3s3oQigVnaw3SvW,JASON / USDC,0,6.86898698719e-06,100.0,timeout,-9.92,-9.92,422.42,exit_bar=2026-12-02T08:30:00Z,control
+2026-12-03T07:25:40Z,EXIT,FZib9Fjpjpnv3JLvRHBfk2Lnqq4w19Si2dCeui1gTGz7,REALJASON / SOL,0,1.76364476329e-05,100.0,timeout,7.49,7.49,422.42,exit_bar=2026-12-02T08:33:00Z,mom
+2026-12-03T07:27:19Z,EXIT,4NTx98XVSoAPSVNSmP4CTWrHCYaicSgdgLCjRup1vc5e,Buffett / SOL,0,2.20958016879e-05,100.0,tp,-100.01,-100.01,422.42,exit_bar=2026-12-02T08:01:00Z,mom
+2026-12-03T07:27:19Z,ENTRY,4RDpkpAixahV3MVdsB6zscF9vj32D6mw5siCkWtowsi4,CRACK / SOL,0,4.36599873855e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=2%,control
+2026-12-03T07:28:44Z,EXIT,9qzVhwYa4arjukpnQQGeENeUtYjk2o2sbdEiZey7wcWw,Warren / SOL,0,0.0017617051064,100.0,sl,-49.26,-49.26,422.42,exit_bar=2026-12-02T07:36:00Z,control
+2026-12-03T07:28:44Z,ENTRY,Hu8YpRCg1xgokSH5CLBJyydVycUB5K9wN2adzeY92m9Z,巴菲特 / SOL,0,1.30017886885e-05,100.0,research_failed,,,422.42,score=0.00 momentum=40%,mom
+2026-12-03T07:30:23Z,ENTRY,GckVXWURkfxgcLLuqrjTRctaxwmBrEuMRdz4z66ZfEqi,BCH / USDT,0,205.289600151,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-0%,control
+2026-12-03T07:33:18Z,ENTRY,BdNL8BQ7skr3y97FBh7ZrJ93ZUXm95aCMcmHQNtVCfvt,COGE / SOL,0,1.89133313169e-05,100.0,research_failed,,,422.42,score=0.00 momentum=109%,mom
+2026-12-03T07:34:43Z,ENTRY,ERgjx1CokEAJo3GjvjqjhvTaLNdfMxc3wDZianEcy3QP,Buffett / SOL,0,8.56316064342e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=6%,control
+2026-12-03T07:34:43Z,FAILED,8VRdkANMBT64bRfraHzoQ9Ef8iYCSVYRBApwnB9sVjVK,Warren / SOL,0,4.96144612542e-05,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",mom
