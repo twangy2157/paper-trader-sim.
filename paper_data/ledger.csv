@@ -21612,3 +21612,13 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-03T10:23:24Z,EXIT,rog4fCsZ8g2dQdhwcsmuJJsC9uqnN58pHXnTJcfVqZp,HERMES / SOL,0,7.61706865604e-05,100.0,tp,48.54,48.54,422.42,exit_bar=2026-12-03T09:48:00Z,mom
 2026-12-03T10:24:49Z,FAILED,HgAugcYtzxCY4cgz2gNy9rFUwLrHsahZV8XqipdPpzC9,quacktum / USDC,0,8.8258770796e-06,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",control
 2026-12-03T10:26:27Z,EXIT,DkfEft8s5vPoiEqfngvd4eSxRqAZ4fuLEc5VRo7ctivG,QTC / USDC,0,69.4599603505,100.0,timeout,3.78,3.78,422.42,exit_bar=2026-12-03T10:24:00Z,control
+2026-12-03T10:28:06Z,ENTRY,EH3hJbdz8iBj7YC2cfae1J4AstSRqWJ3D6UQXfaGqqaW,Warren / SOL,0,1.05679695035e-05,100.0,research_failed,,,422.42,score=0.00 momentum=83%,mom
+2026-12-03T10:29:30Z,ENTRY,BKuByyMq4dwsgiaVqfU9wn7rczS4rGyVPCyDWGtk7NBw,q/acc / SOL,0,4.93324911936e-05,100.0,research_failed,,,422.42,score=0.00 momentum=22%,mom
+2026-12-03T10:29:30Z,ENTRY,NZ9X5RcqNuFoDgaC1sVadFd5kHLvPkpeHooRZrPnPVc,PENDINK / SOL,0,2.74667080363e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-12-03T10:29:30Z,ENTRY,4HqYFqhqFf2ByczbegBwpHz2zSVTn6FnMhLBW1Xesj5m,q/acc / SOL,0,1.18432439746e-05,100.0,research_failed,,,422.42,score=0.00 momentum=103%,mom
+2026-12-03T10:31:09Z,ENTRY,E7P8F1NiD4zzwMDVaDx58QRWeSMsBWWmsHjxd6DERi8e,PqSC / PUMP,0,5.93521485321e-05,100.0,research_failed,,,422.42,score=0.00 momentum=16%,mom
+2026-12-03T10:32:34Z,ENTRY,4gtYu7HdBtv6Tm3iAZZXpFdsmwvBvkiqrgpbfurkRNbm,$SUSDUCK / SOL,0,2.59628405445e-05,100.0,research_failed,,,422.42,score=0.00 momentum=49%,mom
+2026-12-03T10:34:12Z,EXIT,6JCJuiqsKgnWuEdns2V5x8NvbFFeoNQB2tDbuisEHxTS,QCAT / QTC,0,3.74477472897e-06,100.0,sl,-55.29,-55.29,422.42,exit_bar=2026-12-03T09:39:00Z,mom
+2026-12-03T10:35:37Z,ENTRY,2D4ZJYYFY4oMND2tnqhketn6UAcbSYYguobzL4QBqDem,ACR / SOL,0,7.66243579813e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=6%,control
+2026-12-03T10:35:37Z,ENTRY,9Ji5EH3rRXZoM6yr2aQfjQtt7BcVs8ZMagdcY2ikz9oq,ECDSA / SOL,0,2.0887266669e-05,100.0,research_failed,,,422.42,score=0.00 momentum=32%,mom
+2026-12-03T10:37:16Z,EXIT,8hywtdSDr2SbteHPHCEDpU2PfkMuJvyNwxsftvkx8JAn,JENSEN / SOL,0,1.8198291027e-05,100.0,sl,-51.1,-51.1,422.42,exit_bar=2026-12-03T10:03:00Z,mom
