@@ -21503,3 +21503,14 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-03T08:14:31Z,EXIT,D6bSRLpEbeUNq2ad4mdiePVxuYNFETsfRtG1TzHfugKD,BUFFETT / SOL,0,9.09655495803e-05,100.0,tp,49.83,49.83,422.42,exit_bar=2026-12-03T07:24:00Z,mom
 2026-12-03T08:16:02Z,EXIT,5i4Dtyt1Hpj4GpW2XiXvCa5Vyw8JFhf8GicLqQwjHu8Z,forma / SOL,0,2.71777083861e-05,100.0,rug,-4.09,-4.09,422.42,exit_bar=2026-12-03T08:15:00Z,control
 2026-12-03T08:16:02Z,ENTRY,DBBxoZChtkeStmV56QjEu4H2eqfWvW7UjV93fxh3yrKs,PEAK / SOL,0,5.30374740098e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=7%,control
+2026-12-03T08:19:04Z,EXIT,5pCAE8UdNN9LsqsQYZ6D6V84qatiu6ZLzdN1c7vCwXm7,MARS / SOL,0,3.98421781158e-05,100.0,tp,-100.01,-100.01,422.42,exit_bar=2026-12-03T07:32:00Z,mom
+2026-12-03T08:20:29Z,ENTRY,3eyMvowF5P4rbrBTsXTiskytJm9bGnJ9q3uNP5uHMwPm,小蚂蚁 / SOL,0,2.67658958522e-05,100.0,research_failed,,,422.42,score=0.00 momentum=111%,mom
+2026-12-03T08:22:00Z,ENTRY,5M7pwK2GYSYzyxvm1Yf46rPPSCbfjbdG4g193cMqvMhQ,QOOMER / SOL,0,7.06766729858e-05,100.0,research_failed,,,422.42,score=0.00 momentum=50%,mom
+2026-12-03T08:22:00Z,ENTRY,5mGBS5MbiXkdodXUG5L1GK4gWW8gjYURFfHRnwrbfWzk,q/acc / SOL,0,7.54203009221e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=4%,control
+2026-12-03T08:23:25Z,ENTRY,7PgvfYxpy73pjCLuHapVG8iu8rQDRDr7r5EAXUBb4tKY,PQC / SOL,0,0.000310513467982,100.0,research_failed,,,422.42,score=0.00 momentum=233%,mom
+2026-12-03T08:24:49Z,ENTRY,E4Ghbwq4kY6ycPMNxF2Ppr92gdru3Wn5saF94h7wNGfX,STONOR / SOL,0,8.90174913135e-06,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-12-03T08:24:49Z,ENTRY,EVg6pNReDoUYDoTyYKeNyCqYz3Yub83N3zkwLeJXWvnD,CRAG / SOL,0,1.68432899352e-05,100.0,research_failed,,,422.42,score=0.00 momentum=67%,mom
+2026-12-03T08:24:49Z,ENTRY,vBxRNd2ZhgS93R7YaCFzygVgQw1fWgJCcRZ6AtN8vZs,Coin / SOL,0,8.98560974133e-06,100.0,research_failed,,,422.42,score=0.00 momentum=48%,mom
+2026-12-03T08:27:59Z,FAILED,EpFRp9XVyra5Cj88mC2mRNDDqipNQMors6wLrgnjS54p,DS / SOL,0,7.96686375553e-06,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",control
+2026-12-03T08:27:59Z,ENTRY,9cbBeE7cNJr6DuHjqf4k6CYyQuEAqJ9K9RaYmzbhug7L,Buffett / SOL,0,9.23608297183e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=4%,control
+2026-12-03T08:27:59Z,ENTRY,473ogd9CJas4QouhKWkh8KNmThrz8zH4zLtkCoeuFsLL,Omni / SOL,0,1.79648838046e-05,100.0,research_failed,,,422.42,score=0.00 momentum=18%,mom
