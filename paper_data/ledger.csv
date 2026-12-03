@@ -21622,3 +21622,13 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-03T10:35:37Z,ENTRY,2D4ZJYYFY4oMND2tnqhketn6UAcbSYYguobzL4QBqDem,ACR / SOL,0,7.66243579813e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=6%,control
 2026-12-03T10:35:37Z,ENTRY,9Ji5EH3rRXZoM6yr2aQfjQtt7BcVs8ZMagdcY2ikz9oq,ECDSA / SOL,0,2.0887266669e-05,100.0,research_failed,,,422.42,score=0.00 momentum=32%,mom
 2026-12-03T10:37:16Z,EXIT,8hywtdSDr2SbteHPHCEDpU2PfkMuJvyNwxsftvkx8JAn,JENSEN / SOL,0,1.8198291027e-05,100.0,sl,-51.1,-51.1,422.42,exit_bar=2026-12-03T10:03:00Z,mom
+2026-12-03T10:38:47Z,ENTRY,ETKHQMSUn2ChSGPiLdk5BKhKTZBxUS5VtPNuaeL93vmv,EPEP / SOL,0,2.64835043958e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-0%,control
+2026-12-03T10:38:47Z,ENTRY,8uD1h33Fp5fF2k1cjafMb7Di1mAB2Ja4gYRiCQJtKB9V,q/acc / SOL,0,0.000133536760714,100.0,research_failed,,,422.42,score=0.00 momentum=42%,mom
+2026-12-03T10:40:19Z,EXIT,J3Q2SQzW6SZD5qjsWHD46a9kRJtoBs67dTLzDHnaXQao,jobcat / SOL,0,7.9654405803e-05,100.0,sl,-100.03,-100.03,422.42,exit_bar=2026-12-03T09:47:00Z,mom
+2026-12-03T10:41:43Z,ENTRY,FXcDFzHbTioovDA49NtwP3jKvQD1mR3fa9czvPMBFqdN,CLAUDIA / SOL,0,9.42765401353e-06,100.0,research_failed,,,422.42,score=0.00 momentum=69%,mom
+2026-12-03T10:41:43Z,ENTRY,D1AyDugLugrdFrwf62u6g4ubKRrgUBiRh6LzW3euE35z,MWGA / SOL,0,8.99080333001e-06,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-12-03T10:43:22Z,EXIT,CpcPRTQQ7sCCN7ZEFMFebnitdAHJBHGvaEEYdy7w4hCZ,CLAUDIA / SOL,0,1.60553677218e-08,100.0,rug,-100.85,-100.85,422.42,exit_bar=2026-12-03T09:58:00Z,mom
+2026-12-03T10:44:46Z,ENTRY,GNHmQvvf2L5ePvCMdhzkjC22oMDEXfoV325rMyF5UPiH,LIGHTNING / SOL,0,1.33875310471e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-12-03T10:44:46Z,ENTRY,FHBxQXUEmwNRuSsL2x6VHtJKxpSjykvtU1KhzkZvBpuP,DIVE / SOL,0,1.33532436798e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-0%,control
+2026-12-03T10:46:17Z,ENTRY,2ZZKgT3Bkxjzp9wZnhrqYUTg7FnYre3esGdfJn2iKfof,Musk / SOL,0,2.09272789983e-05,100.0,research_failed,,,422.42,score=0.00 momentum=40%,mom
+2026-12-03T10:46:17Z,ENTRY,GWJiPRNDqu1zKKSbjRSpZbL7kf1NAjHmvHZ6y6Sc312f,pain / SOL,0,1.83430176393e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
