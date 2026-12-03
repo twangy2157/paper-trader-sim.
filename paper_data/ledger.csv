@@ -21545,3 +21545,12 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-03T08:58:43Z,ENTRY,D6tEJSdSobLvQ464FMme4eVYKZHFw5ssLEQitBy4cejT,THREAT / USDC,0,5.41597254231e-06,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
 2026-12-03T08:58:43Z,ENTRY,31oKub2uYshob94K2TdvXQZmEkP4RgR1Xw7ukJGp1Uyi,英伟达 / SOL,0,2.19137388488e-05,100.0,research_failed,,,422.42,score=0.00 momentum=56%,mom
 2026-12-03T09:00:21Z,EXIT,J5RBkew3EjjnhH8rJVqtSHccAsTzDHqSEFgNV6Nzogj7,HORSE / SOL,0,8.58203778165e-06,100.0,rug,-100.02,-100.02,422.42,exit_bar=2026-12-03T08:58:00Z,mom
+2026-12-03T09:01:54Z,ENTRY,8r6MNvP87VV7Yiwv21s34Pcf2bgLwAScA5obL7W2JQu3,q/acc / SOL,0,1.29081696728e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-12-03T09:04:49Z,ENTRY,2gyTHQHcs3GHskqigw7mP6cief8nWayrk1Bzj2WNdbeE,PQB / WBTC,0,1.47109207128e-05,100.0,research_failed,,,422.42,score=0.00 momentum=11%,mom
+2026-12-03T09:04:49Z,ENTRY,9dFcZc7UNDG5ozHeUxMwU6wVV2352wjj5BXTXcHF9w7j,USYC / USDT,0,1.0383840763,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-12-03T09:06:27Z,EXIT,HHdtsrzpxUXcWnRShqZcHCGwiHq2k1XTnuhHjo6rnfTS,QI / SOL,0,4.33687499186e-05,100.0,sl,-100.04,-100.04,422.42,exit_bar=2026-12-03T08:05:00Z,mom
+2026-12-03T09:07:59Z,ENTRY,E1FR3QJu1bnAw8dHhJvtwPgDFkFge6L5Pz987Z65pJmR,q/acc / SOL,0,5.21703933915e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-12-03T09:07:59Z,ENTRY,87NrzvRYG7o2VxEQS4jKgtz8j993sJb1KYk4ri28kXm,VIDACOIN / SOL,0,0.00039837863015,100.0,research_failed,,,422.42,score=0.00 momentum=241%,mom
+2026-12-03T09:09:31Z,ENTRY,Gv9JrfTrg4HtsgnmeYjPdhZuzJrk6ieVimA3KxR68tUe,OKDT / USDT,0,0.994146751369,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-0%,control
+2026-12-03T09:09:31Z,ENTRY,B7dwWy72yxu6Lv2vyk4SqChdbSdeD9AkASYrbkH68ujK,WETP$¥ / SOL,0,6.72269401231e-06,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-12-03T09:11:02Z,EXIT,2jiGdUTXX1RBAFi45M2QyXy9KiLDqCzqryedphMZbxXb,Coin / SOL,0,2.50370809242e-10,100.0,rug,-101.0,-101.0,422.42,exit_bar=2026-12-03T08:14:00Z,mom
