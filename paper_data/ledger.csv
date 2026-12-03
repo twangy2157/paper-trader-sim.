@@ -21485,3 +21485,12 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-03T07:53:12Z,FAILED,2EMkvytHzY1ixK3A2WFqzpQQjPVz9CV8EwbpixoYADiW,q/acc / SOL,0,9.83676529417e-06,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",control
 2026-12-03T07:54:28Z,FAILED,C2zzQYUqSQfTxM8YwF2eN3S2Tm8Yzn74r4rwCkZXt52K,HORSE / SOL,0,2.35925353825e-05,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",control
 2026-12-03T07:55:59Z,ENTRY,HXLrFwmu5FYzJXnsRaBEYH4bow2yvvqpxsuvji5avMKk,green cat / SOL,0,1.55359131867e-05,100.0,research_failed,,,422.42,score=0.00 momentum=14%,mom
+2026-12-03T07:57:37Z,EXIT,C6iSXe8kq1B69pFaNoBmQMmnffFtx2KnufgnXNxNPQKM,INUF / SOL,0,2.7444920736e-05,100.0,rug,-5.96,-5.96,422.42,exit_bar=2026-12-03T07:56:00Z,control
+2026-12-03T07:57:37Z,ENTRY,J5RBkew3EjjnhH8rJVqtSHccAsTzDHqSEFgNV6Nzogj7,HORSE / SOL,0,8.7040065163e-06,100.0,research_failed,,,422.42,score=0.00 momentum=29%,mom
+2026-12-03T07:59:16Z,EXIT,5W4Z21C43UoQKiwm9RTxaESJN2SfL8V5cNBenXv8s2CL,mmrich / SOL,0,1.62846686329e-05,100.0,timeout,-8.71,-8.71,422.42,exit_bar=2026-12-03T07:58:00Z,mom
+2026-12-03T08:00:41Z,EXIT,7EzwsJtaww7HNyNFWg3w5Nj9a4FWRASMvNsnSqGPR13g,英伟达 / SOL,0,3.26118829499e-05,100.0,tp,93.72,93.72,422.42,exit_bar=2026-12-03T07:33:00Z,control
+2026-12-03T08:00:41Z,FAILED,AYX6bxT9c76TwNSmXLkdtNFEgWwokAdVzdse8zmM618u,q/acc / SOL,0,2.58877427424e-05,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",mom
+2026-12-03T08:02:19Z,FAILED,BzSseLgiaqhBpaWbj4cx3shTpDQBEZNxHktziDBG7UFQ,QFART / SOL,0,1.44244529891e-05,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",control
+2026-12-03T08:03:44Z,ENTRY,HHdtsrzpxUXcWnRShqZcHCGwiHq2k1XTnuhHjo6rnfTS,QI / SOL,0,0.000134373254025,100.0,research_failed,,,422.42,score=0.00 momentum=175%,mom
+2026-12-03T08:05:23Z,EXIT,CnAjzscwMehSsdkLZvrij4yiwWdYeQkm4urKVU9keX5M,Rublood / SOL,0,6.44412896227e-05,100.0,rug,-100.02,-100.02,422.42,exit_bar=2026-12-03T08:04:00Z,mom
+2026-12-03T08:06:47Z,FAILED,CnuX1CFgqp5RrCPK4hYdYtr4QxDMgKqK26hmBNUfEJUp,VOI / SOL,0,7.65187889613e-06,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",control
