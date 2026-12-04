@@ -21881,3 +21881,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-04T11:54:45Z,ENTRY,7HSef6hKqydsC4fXsJNht6KgZ3FXraUsdttMnMUYbWfh,COTUS / SOL,0,0.000145738431619,100.0,research_failed,,,422.42,score=0.00 momentum=133%,mom
 2026-12-04T11:57:44Z,ENTRY,5ikeAG2rNnkXp3KVNbA4ThJCNM8axKyxHve1gV61Unuz,GTAVI / SOL,0,5.74524031338e-05,100.0,research_failed,,,422.42,score=0.00 momentum=14%,mom
 2026-12-04T12:02:21Z,EXIT,AduJzs1MvfVssMitZn8d2bq52nkm31Zs3MAXkTXxpwtB,MUSK / SOL,0,0.000120488533731,100.0,tp,-100.01,-100.01,422.42,exit_bar=2026-12-04T11:01:00Z,mom
+2026-12-04T12:05:26Z,ENTRY,HipTZr25ki3PS1TtnQsoU59hFNcuWBzXXAFPy2x3ctt,Suzy / SOL,0,2.32558986369e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-24%,control
+2026-12-04T12:08:26Z,EXIT,3c2jLR8xhzncJL5MuQ137g5bwPD2aSf6dPoX4VtfTM51,Buffett / SOL,0,3.03863614986e-05,100.0,tp,92.63,92.63,422.42,exit_bar=2026-12-04T11:35:00Z,mom
+2026-12-04T12:09:55Z,FAILED,GniQTCoro3yqdNhZwU95vmbNyM3ruUr4L4aoGzxVsKys,QI / SOL,0,1.12999255902e-05,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",mom
+2026-12-04T12:11:25Z,EXIT,9QiGzEQh9YJ86jsppZnK2qjVUZUfyLWZaoiXZX1ExAbv,MUSK / SOL,0,0.000138224558795,100.0,sl,-100.03,-100.03,422.42,exit_bar=2026-12-04T11:09:00Z,mom
