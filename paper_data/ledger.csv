@@ -21912,3 +21912,12 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-04T12:50:21Z,EXIT,Gn3nD1XHhM7H6HUnG6V9wdjxvfmofmwPSYNo7UDCNoVC,NO cash / SOL,0,8.98399644773e-05,100.0,sl,-100.03,-100.03,422.42,exit_bar=2026-12-04T09:52:00Z,proven
 2026-12-04T12:51:44Z,ENTRY,5wEEXP5LfgdcpvUVyWANUGq68zj9L5zQuoLpxSVhZcYG,pruple / SOL,0,3.47274264916e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
 2026-12-04T12:54:44Z,ENTRY,9n1YbjXoegTF4VbfxkDptm5111ufTkjx92vuTm9Fx9yb,DIDDY / SOL,0,7.28971463629e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=4%,control
+2026-12-04T12:56:27Z,EXIT,7HSef6hKqydsC4fXsJNht6KgZ3FXraUsdttMnMUYbWfh,COTUS / SOL,0,0.000102016902133,100.0,sl,-100.02,-100.02,422.42,exit_bar=2026-12-04T11:59:00Z,mom
+2026-12-04T12:57:57Z,ENTRY,6YiZJteKr819oBUTaq6S9arS9Gw84PTwxYPeEcoabVrW,Mushi / SOL,0,1.94522210524e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=1%,control
+2026-12-04T12:59:26Z,EXIT,5ikeAG2rNnkXp3KVNbA4ThJCNM8axKyxHve1gV61Unuz,GTAVI / SOL,0,5.88493154941e-05,100.0,rug,-100.02,-100.02,422.42,exit_bar=2026-12-04T12:58:00Z,mom
+2026-12-04T13:00:56Z,ENTRY,7wNhkhMt6vG28u1NS5zACVUJyUau94to5ZfnKMktQfEC,MANDIOSA / SOL,0,1.09632464514e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-12-04T13:02:26Z,ENTRY,8ybk9VgvumpMgtXw6xutF6tfekDv7iprVmEJEbmsheaq,Suzy / SOL,0,5.79835929061e-05,100.0,research_failed,,,422.42,score=0.00 momentum=15%,mom
+2026-12-04T13:02:26Z,ENTRY,FiTuQCCoGViH6toJoerKQmDCRrsAoQRTYBPN1wPfEg2M,G0TF / SOL,0,0.000854220259653,100.0,control_no_momentum,,,422.42,score=0.00 momentum=4%,control
+2026-12-04T13:03:56Z,ENTRY,GD75AHCjQmnJ24i8f68CnyAybSESdvQPKcxq7tekJpGP,OKKZ / USDT,0,1.00829229184,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-12-04T13:03:56Z,ENTRY,4NKDn9kxqs9NBK5ArtxB349MCXdAoif9KF1XHb34BWFY,黄仁勋 / SOL,0,2.10831935541e-05,100.0,research_failed,,,422.42,score=0.00 momentum=35%,mom
+2026-12-04T13:05:26Z,ENTRY,Bnb4fV1aXY7UGhwNXFSyUknGEsP8mVkSKT8xMVMWApnc,STRK / SOL,0,3.20067479273e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=2%,control
