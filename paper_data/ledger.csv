@@ -21860,3 +21860,14 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-04T11:29:31Z,ENTRY,Frnsd31j5goTbnhAnMHRmPQkbPFScQL8jiKUKXnoT27u,ICE / SOL,0,1.83976816983e-05,100.0,research_failed,,,422.42,score=0.00 momentum=27%,mom
 2026-12-04T11:29:31Z,ENTRY,HGXvM9dg3RxRLcUrGnXwSp2jSkCw6TPmof2kZkhck1rf,QRL / SOL,0,6.72171907154e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=9%,control
 2026-12-04T11:31:01Z,EXIT,CpiCAZAgmW3t591kgnsrvWeWs6BdKv45sbk9od7VhkUA,Santa dog / SOL,0,0.000120908453055,100.0,timeout,-4.6,-4.6,422.42,exit_bar=2026-12-04T11:30:00Z,control
+2026-12-04T11:32:23Z,ENTRY,6WupsGMWcqMa575uRFPEq4kix98vvtpmbKQux9nqDckH,SULLYCOIN / SOL,0,2.0259459047e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-12-04T11:32:23Z,ENTRY,6jAsYMWZsZKg4p67jsuiATk7J4Qkr22dEkfiG7xNtBSS,K20 / SOL,0,3.17288108672e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-0%,control
+2026-12-04T11:33:45Z,EXIT,Gfow18RdH3Edpp5de6XDw45gDvKvEq2v6eoTRwDVg8Cv,UPCAT / SOL,0,1.1028969952e-05,100.0,timeout,-9.07,-9.07,422.42,exit_bar=2026-12-04T11:32:00Z,control
+2026-12-04T11:33:45Z,ENTRY,HHRLyCeKzKSt41rAWrHqiPnhaN6ekiPE5mxuBw59o5V3,MUSK / SOL,0,3.93108939664e-05,100.0,research_failed,,,422.42,score=0.00 momentum=49%,mom
+2026-12-04T11:33:45Z,FAILED,28KRrtJ3GbmRY4pXJgQPKggJXzyLpzfmHcvpFD3Ecb34,BABYRIZZ / SOL,0,2.60933034666e-05,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",control
+2026-12-04T11:35:22Z,ENTRY,9NNfbitm6b98Ed4X394mBntcBqjTYq8xguwXxxqXgC2n,K21 / SOL,0,3.17543272325e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-0%,control
+2026-12-04T11:36:45Z,EXIT,H4SN9AfJXauqBeoE31teUSoL8eALwuNYWXk3BGi2EacV,PU / SOL,0,1.10476800116e-05,100.0,timeout,-6.37,-6.37,422.42,exit_bar=2026-12-04T11:35:00Z,control
+2026-12-04T11:36:45Z,ENTRY,9fy95xp6bHbGbGgGgtaNYFsL4stYmDDgiKBCtZSWbDXC,BRN / SOL,0,1.37669685681e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-12-04T11:38:22Z,EXIT,CfCKncTkRLG4MD7W67cw5ps7Pozof9NjN5oLw4q3Spvp,Buffett / SOL,0,5.06932781826e-05,100.0,tp,-100.01,-100.01,422.42,exit_bar=2026-12-04T11:07:00Z,mom
+2026-12-04T11:39:44Z,EXIT,6YzQBRtnep4cWkQM5Vzd8pYSZzm257RE59uYKi5fZat9,BLINDBENCH / SOL,0,3.12169250057e-05,100.0,tp,-98.91,-98.91,422.42,exit_bar=2026-12-04T10:40:00Z,control
+2026-12-04T11:41:21Z,EXIT,Gtf3TmHNpKjUb4dz4r3BQu2Feth6GBgiqbCRMQb1NxB2,K691 / SOL,0,3.17184980812e-05,100.0,timeout,-4.85,-4.85,422.42,exit_bar=2026-12-04T11:40:00Z,control
