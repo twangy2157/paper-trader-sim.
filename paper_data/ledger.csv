@@ -21715,3 +21715,12 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-04T08:00:42Z,ENTRY,5xtshAbXaCRHPyXt5aKMQfRJ7CooFZZ2HWTpfodyHtKW,RSG / SOL,0,2.14808071162e-05,100.0,research_failed,,,422.42,score=0.00 momentum=44%,mom
 2026-12-04T08:03:41Z,ENTRY,APYVGAezDd2AMra5oEXPpZhn7WKEPELYydAPW9if2hLi,Pois / SOL,0,0.000133169258695,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
 2026-12-04T08:03:41Z,ENTRY,5DtF9THGe5Js8tuLBh9rtRe9vwQBqmrhdArw8zthecd2,Schrödinger / SOL,0,1.7549231687e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-46%,control
+2026-12-04T08:05:23Z,ENTRY,BQEBiUCNK1C6JNR3v3Cg9rdfYZ5fWbUr6N7QCbQkR9R7,Quantum AI / SOL,0,2.34663267163e-05,100.0,research_failed,,,422.42,score=0.00 momentum=69%,mom
+2026-12-04T08:06:46Z,ENTRY,FP5uJ3ppjsr77WAVA59gvCNLbQ9JouQKVDqAjeMswqMH,Schrödinger / SOL,0,0.000204472998594,100.0,research_failed,,,422.42,score=0.00 momentum=170%,mom
+2026-12-04T08:08:16Z,ENTRY,7mT59qS3L2daiH2LF7uyE7K6ngR6mUTF1U5xby36jRHQ,STC / SOL,0,2.63384956384e-05,100.0,research_failed,,,422.42,score=0.00 momentum=181%,mom
+2026-12-04T08:09:31Z,ENTRY,7mh7CCVjNziQcNW1zsZKcc4dX6LwC6YbDV8nibzN6LE9,WARNMEMO / USDC,0,0.000506789682975,100.0,research_failed,,,422.42,score=0.00 momentum=24%,mom
+2026-12-04T08:09:31Z,ENTRY,6wgjv4QMwz5BNV2xAyhvYqNZPyTgHw3KAhe1eR3mJRpB,GORP / SOL,0,2.34512916939e-05,100.0,research_failed,,,422.42,score=0.00 momentum=59%,mom
+2026-12-04T08:11:08Z,FAILED,2BrBmc9AuSej5EtLKK3mhMwqRQFX8Z4zDRd1jrtQ9nkY,STC / SOL,0,3.23260374524e-05,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",mom
+2026-12-04T08:12:31Z,ENTRY,Ap1tUgFoUXaHqgyVFoPxEytehSskKZ5ZbWzD7tuJXwbv,Peter / GLDx,0,2.58994844323e-05,100.0,research_failed,,,422.42,score=0.00 momentum=13%,mom
+2026-12-04T08:14:01Z,ENTRY,7EEL8X8ikJMRRZKjuE6nxqDAzCVAVocJMirrEGvLVYrT,Peter / SOL,0,3.01104226872e-05,100.0,research_failed,,,422.42,score=0.00 momentum=53%,mom
+2026-12-04T08:15:16Z,ENTRY,BaDGDLTnqZb18m2q2baeieQ3UMNwWojg4pKGX6sQjEiQ,FSD / SOL,0,5.75917528559e-05,100.0,research_failed,,,422.42,score=0.00 momentum=10%,mom
