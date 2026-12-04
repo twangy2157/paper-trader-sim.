@@ -21971,3 +21971,6 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-04T21:17:40Z,FAILED,Egikv2tJqnXD3qsbkgMxtf2XxEcMsb9xx1t7pptcqKKG,JONESY / SOL,0,8.87085498881e-05,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",mom
 2026-12-04T21:17:40Z,ENTRY,Fm96Pp8iP7pvWb6iqunbKJEvTgRR7wDGeUxhSvNim5MP,밈코인 / SOL,0,2.72381056294e-05,100.0,research_failed,,,422.42,score=0.00 momentum=84%,mom
 2026-12-04T21:19:19Z,ENTRY,BpdpV5ZSZoAUHvWcdjN8G7HBHA61n6aR83vGdw25QrCw,WAGIES / SOL,0,4.16910259077e-05,100.0,dip_after_drop,,,422.42,score=0.00 momentum=-26%,dip
+2026-12-04T21:22:28Z,ENTRY,Cfo3EQX4zMtXvLgYTDwpub5gXqqWXFm681aKuaPPCiG5,ALON / SOL,0,6.21537153533e-08,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-100%,control
+2026-12-04T21:25:30Z,FAILED,CLKu6He1qRy2kuTzAmyCVENX4h6t3EA61wvj2HoMvWYn,MQIM / SOL,0,2.99505034132e-05,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",mom
+2026-12-04T21:31:29Z,ENTRY,Cmny7nJbWkUhwFZrd1HxKeDVNuk8XvMSrtD3YNzx4opg,GoldInu / SOL,0,8.67361642854e-06,100.0,control_no_momentum,,,422.42,score=0.00 momentum=1%,control
