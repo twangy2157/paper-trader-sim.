@@ -21988,3 +21988,11 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-04T21:46:33Z,ENTRY,85jF4suVqjDvUwy3RouFG84mb2DknWo7kdh1uwWX95Zz,Suzy / SOL,0,1.82689545956e-05,100.0,research_failed,,,422.42,score=0.00 momentum=36%,mom
 2026-12-04T21:48:11Z,ENTRY,AxfRANfzh6Hx1bMLXkpGajoNWFBcz5yfp47RrkPcktGZ,HALH / SOL,0,6.90026582049e-06,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
 2026-12-04T21:51:00Z,EXIT,EczBjyUhsHXmHBeTpHksxh66sjbJa2mmyY1o9Z6QwFtN,LUTI / SOL,0,4.99630722355e-05,100.0,tp,-100.01,-100.01,422.42,exit_bar=2026-12-04T21:03:00Z,control
+2026-12-04T21:53:57Z,ENTRY,6WXmXWSB5AdtaDwHs8FCaU6z3bNodAwYUXLJAeZq95ci,qCAT / SOL,0,1.75180013737e-05,100.0,research_failed,,,422.42,score=0.00 momentum=55%,mom
+2026-12-04T21:55:29Z,EXIT,5iRpYRLyFza8Xb6sDgEDQDCQxLpBVYkiNDh5spKNyXvc,HANUKKOIN / SOL,0,2.47769881596e-05,100.0,rug,-1.73,-1.73,422.42,exit_bar=2026-12-04T21:54:00Z,control
+2026-12-04T21:57:00Z,ENTRY,D3BEnNbquXWKF8tUg5qE6qDjgYbtjp1RsVY9MneNfZpf,FUSY / SOL,0,1.22013599825e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-12-04T21:58:24Z,ENTRY,HViSQ57Kk3yRixznuUFZma27zHK9DELZChLDSxuo8qt7,QCAT / SOL,0,8.01470504878e-05,100.0,research_failed,,,422.42,score=0.00 momentum=97%,mom
+2026-12-04T21:59:49Z,ENTRY,9zEmuNg7FbfDrYuwu5bNCwogLEbPXFiDuQJNS2tyQnRZ,STENKS / USDC,0,4.71221713423e-05,100.0,research_failed,,,422.42,score=0.00 momentum=54%,mom
+2026-12-04T22:01:27Z,ENTRY,AogTaLWqVLHgQ6hVwE3ggeYyg5yM3TYBfY8ZTSjFQmpT,Twoapples / SOL,0,2.04222149482e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-12-04T22:02:59Z,FAILED,76tA93sixuPSCneDcFWP9AHY2qNE9ejMswHXtXKvX1ut,qCAT / SOL,0,2.00236937772e-05,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",mom
+2026-12-04T22:02:59Z,ENTRY,Bk2bJGdcQKqaHtDkPzGoTh1GZbcJ7TCakyWefUaDFP9U,$Aureus / GLDx,0,1.78343109644e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-60%,control
