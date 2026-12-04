@@ -50284,3 +50284,13 @@ Cfo3EQX4zMtXvLgYTDwpub5gXqqWXFm681aKuaPPCiG5,control,0,wide_sl50_tp100,tp,-100.0
 Cfo3EQX4zMtXvLgYTDwpub5gXqqWXFm681aKuaPPCiG5,control,0,sl30_tp50,tp,-100.02
 Cfo3EQX4zMtXvLgYTDwpub5gXqqWXFm681aKuaPPCiG5,control,0,sl50_tp50,tp,-100.02
 Cfo3EQX4zMtXvLgYTDwpub5gXqqWXFm681aKuaPPCiG5,control,0,no_stop_tp100,tp,-100.01
+Cmny7nJbWkUhwFZrd1HxKeDVNuk8XvMSrtD3YNzx4opg,control,0,base_sl30_tp100,timeout,-11.66
+Cmny7nJbWkUhwFZrd1HxKeDVNuk8XvMSrtD3YNzx4opg,control,0,wide_sl50_tp100,timeout,-11.66
+Cmny7nJbWkUhwFZrd1HxKeDVNuk8XvMSrtD3YNzx4opg,control,0,sl30_tp50,timeout,-11.66
+Cmny7nJbWkUhwFZrd1HxKeDVNuk8XvMSrtD3YNzx4opg,control,0,sl50_tp50,timeout,-11.66
+Cmny7nJbWkUhwFZrd1HxKeDVNuk8XvMSrtD3YNzx4opg,control,0,no_stop_tp100,timeout,-11.66
+A323TojgWnWSdDVXMmEbQykYR9pNxr9rU1bKeKokhwPD,mom,0,base_sl30_tp100,timeout,64.69
+A323TojgWnWSdDVXMmEbQykYR9pNxr9rU1bKeKokhwPD,mom,0,wide_sl50_tp100,timeout,64.69
+A323TojgWnWSdDVXMmEbQykYR9pNxr9rU1bKeKokhwPD,mom,0,sl30_tp50,tp,45.67
+A323TojgWnWSdDVXMmEbQykYR9pNxr9rU1bKeKokhwPD,mom,0,sl50_tp50,tp,45.67
+A323TojgWnWSdDVXMmEbQykYR9pNxr9rU1bKeKokhwPD,mom,0,no_stop_tp100,timeout,64.69
