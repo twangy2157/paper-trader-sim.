@@ -21926,3 +21926,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-04T13:12:31Z,FAILED,AyQKnTvPvQSLYZN2KNvH8qMzEXM2HVvxwgVLWWdCpwyD,MetaMask / SOL,0,3.98306573185e-05,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",mom
 2026-12-04T13:12:31Z,ENTRY,H4P7QemvPwRWWNLPvh5CDyuko2e7abyPk8mXujh4Zyvr,JUMP / SOL,0,1.4667107659e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
 2026-12-04T13:15:30Z,ENTRY,5MZBCKNYEyD9TofCtHWfUE4QEkXnjCQifAuExcudwjBE,BetOnBlak / SOL,0,1.37475923072e-05,100.0,research_failed,,,422.42,score=0.00 momentum=474%,mom
+2026-12-04T13:18:36Z,ENTRY,4r7J1HSa9FDktwLLzBeWMQ4g8TWeNrU5FFyVT48L6QVD,mmrich / SOL,0,8.84899261136e-06,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-12-04T13:18:36Z,ENTRY,taPUxy7AbLj6n33VAtopc9mRMXivX9cGBjj4xxzdbUg,Pois / SOL,0,2.39633778215e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-12-04T13:20:13Z,EXIT,53UcRiCbDbdznc3EHviesgymxQGBY1bUWm2hBtudJDYZ,SOLQUEEN / SOL,0,8.91362541062e-06,100.0,timeout,-12.38,-12.38,422.42,exit_bar=2026-12-04T13:19:00Z,mom
+2026-12-04T13:21:36Z,ENTRY,CWfbMikJv9oNNEu5kGZTfD74ids2JhyMDM17bmfDByKu,ORIGIN / SOL,0,2.45222724734e-05,100.0,research_failed,,,422.42,score=0.00 momentum=57%,mom
