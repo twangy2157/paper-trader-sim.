@@ -22561,3 +22561,10 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-05T23:38:30Z,ENTRY,6RFB6XZj7V9s25rWujuTPozwEg4AoELgPjhAB8ZutrDg,INU / SOL,0,0.000296312992339,100.0,research_failed,,,422.42,score=0.00 momentum=197%,mom
 2026-12-05T23:40:07Z,EXIT,syXrKWR5MudZUhjqLdLA6GNUR1DcYrcVd7dQCgqWsFJ,WARTIME / SOL,0,0.000105598995364,100.0,rug,-100.02,-100.02,422.42,exit_bar=2026-12-05T23:39:00Z,mom
 2026-12-05T23:41:30Z,ENTRY,DdyAKoB17bcyZ1KiWcbQmuPeNKmLnGutFNqap8RuT5zU,MOON / USDC,0,6.48185071139e-06,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-67%,control
+2026-12-05T23:43:05Z,ENTRY,5QsdBCJhbxu3egFUykSPvAk5FxsvM5zAHtdRjQQqWrno,P=NIS / SOL,0,1.09697152337e-05,100.0,research_failed,,,422.42,score=0.00 momentum=37%,mom
+2026-12-05T23:45:58Z,ENTRY,2D95Y9gh2KpFBnPV5xb6yAKxnxqzpbHiGGf29FR5NSru,EET / SOL,0,2.30925763098e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=2%,control
+2026-12-05T23:47:27Z,ENTRY,B5MYoxrdpPKLC38CjnFbyAK6jwdSNvsmsmk6pF5VcLuw,小鼠航天员 / SOL,0,5.51511592845e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-19%,control
+2026-12-05T23:47:27Z,ENTRY,HygsrUsBkff3HfKb7RaDZcXivzLyDtBSivVvDywy1hQY,DODO / SOL,0,2.28855657119e-05,100.0,research_failed,,,422.42,score=0.00 momentum=32%,mom
+2026-12-05T23:48:56Z,ENTRY,BMiFRDhKSdZHGaD9FF26kzLs3RMt7kWyvPvuRLUaJF3d,milky / SOL,1,3.10534777301e-05,100.0,research_passed,,,322.42,score=0.86 momentum=19%,mom
+2026-12-05T23:50:26Z,EXIT,gV6QNfRPH2ySykW7JevHzMzdxMJoDGZ9SLcMiGMeBf9,dogbaton / SOL,0,7.82418337003e-06,100.0,timeout,-9.04,-9.04,322.42,exit_bar=2026-12-05T23:48:00Z,control
+2026-12-05T23:51:56Z,EXIT,3kzEz9M4M6JLbvnwaAFt42jW9VFYFQxCpWq9jgFufmcB,worth / WBTC,0,2.53425689514e-05,100.0,sl,-34.69,-34.69,322.42,exit_bar=2026-12-05T22:48:00Z,mom
