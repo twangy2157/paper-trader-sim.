@@ -22078,3 +22078,11 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-04T23:56:00Z,ENTRY,EFfmrxZMs8wMHV87m1wfimEZcb4jZM1mcxd1uf8ueRB2,SHKRELI / SOL,0,0.000118202362732,100.0,research_failed,,,422.42,score=0.00 momentum=329%,mom
 2026-12-04T23:58:48Z,FAILED,4Z4iFHgxLfERaVvtSRwoDRa3GSFtWyHu8gLwqnXDEuAA,DEC4TH / SOL,0,1.06662637653e-05,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",control
 2026-12-05T00:00:27Z,FAILED,Fz8Y3XYxKqzcXPbDwtfgCcpPXVH5ubcpoXQL1i1ynR2C,BTC / WBTC,0,1.05050883775e-05,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",control
+2026-12-05T00:02:04Z,ENTRY,DWk5bkNjd996Eb1wkGfjGJA7Gus4vK4trzJHXTboSJqj,Jesus / SOL,0,0.000586281930932,100.0,research_failed,,,422.42,score=0.00 momentum=204%,mom
+2026-12-05T00:03:29Z,ENTRY,CPPJcWScXeLNZhULpX6LmQrpP24DzyyH2QGaZPxfhkaZ,MURTIN / SOL,0,7.98038736386e-06,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-86%,control
+2026-12-05T00:05:00Z,ENTRY,8h6GqXuR22jtpvtsVKZmeCEgXZQP2afUC75PuVc3ep1j,Kfloating / SOL,0,1.17498645999e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-2%,control
+2026-12-05T00:05:00Z,ENTRY,HvrvusEWsMJRom2YMjohHWQZWmufnhSMV7vKt2MNpXfU,floating / SOL,0,1.15062607048e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-2%,control
+2026-12-05T00:06:24Z,ENTRY,DhV8hFo2mBEmND9V9uspqLEMtaVHVEqa1Ab2VFLGTooA,trumpinu / SOL,0,7.56181884198e-06,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-12-05T00:07:48Z,EXIT,43pQkHyH4Ys42ctRktnypFhjgFwWBnNtjDU9YB5GwRb8,Tom / SOL,0,4.34459055907e-06,100.0,timeout,16.67,16.67,422.42,exit_bar=2026-12-05T00:06:00Z,control
+2026-12-05T00:09:27Z,ENTRY,H98kgeSSNzcqxLh8ERsVA3EWXEjwkw9swhp8dS4kHniX,beer / SOL,0,1.39425624946e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-19%,control
+2026-12-05T00:10:59Z,EXIT,6jJVnLnDbVTWkpmzRqZohewVEVL3QvG5E9FA537XDtUL,Quantum AI / SOL,0,8.87480077441e-09,100.0,rug,-100.02,-100.02,422.42,exit_bar=2026-12-05T00:09:00Z,control
