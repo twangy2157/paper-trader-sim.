@@ -1,6 +1,6 @@
 coin,rule,entry_time_utc,return_pct_after_costs
-BONK,momentum,2026-11-04 07:00,-6.39
 PEPE,momentum,2026-11-04 09:00,-7.95
+BONK,momentum,2026-11-04 09:00,-8.83
 DOGE,momentum,2026-11-04 15:00,-10.33
 SHIB,momentum,2026-11-04 16:00,-11.71
 PEPE,trend,2026-11-04 16:00,-6.68
@@ -56,4 +56,6 @@ BONK,dip,2026-12-04 23:00,-8.28
 WIF,dip,2026-12-04 23:00,-8.28
 FLOKI,dip,2026-12-04 23:00,-8.28
 DOGE,dip,2026-12-05 00:00,-8.28
+PEPE,dip,2026-12-05 00:00,7.68
 WIF,dip,2026-12-05 00:00,-8.28
+WIF,dip,2026-12-05 13:00,7.68
