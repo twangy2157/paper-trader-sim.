@@ -22531,3 +22531,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-05T22:46:14Z,EXIT,rwF4tTknq1Nxu18zFS9fsybffGwePXUvFejML8scqsz,Dog Think / SOL,0,7.6896310296e-06,100.0,timeout,-9.84,-9.84,422.42,exit_bar=2026-12-05T22:45:00Z,control
 2026-12-05T22:47:37Z,ENTRY,gV6QNfRPH2ySykW7JevHzMzdxMJoDGZ9SLcMiGMeBf9,dogbaton / SOL,0,8.08013968333e-06,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
 2026-12-05T22:47:37Z,ENTRY,3kzEz9M4M6JLbvnwaAFt42jW9VFYFQxCpWq9jgFufmcB,worth / WBTC,0,3.68496715742e-05,100.0,research_failed,,,422.42,score=0.00 momentum=108%,mom
+2026-12-05T22:52:19Z,FAILED,HP5dHdEPQeqXPV4Ruds4WDbcudo4sLf1MfMykdPpq1V7,SpaceX / SOL,0,4.05646152568e-05,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",mom
+2026-12-05T22:53:42Z,ENTRY,CKmDmaHQizGodbGcK2pcoqnMzWXByeXc6CuCSDppSaT5,TOXIC / SOL,0,7.442595226e-06,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-30%,control
+2026-12-05T22:55:19Z,ENTRY,8umZ3ynMiey1wxiaWXLdvDS1KKgHVfHHxzhgNXB161dQ,UNKN / SOL,0,1.3962649211e-05,100.0,research_failed,,,422.42,score=0.00 momentum=19%,mom
+2026-12-05T22:56:41Z,ENTRY,C7irXYLGxDaErJf3vbueYuLUtR5CmDHVq2YhCS69x5BJ,OTTO / SOL,0,0.000135558450553,100.0,research_failed,,,422.42,score=0.00 momentum=121%,mom
+2026-12-05T22:56:41Z,ENTRY,CqsTpcfMW3u26oVwfVav5BXSJ7srGXYcmmJRai5taqdD,Otto / SOL,0,8.29572881021e-05,100.0,research_failed,,,422.42,score=0.00 momentum=190%,mom
