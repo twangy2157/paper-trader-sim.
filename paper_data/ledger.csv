@@ -22204,3 +22204,14 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-05T08:02:13Z,FAILED,2eaPpy7k6K2NtR2oaufLWV1Qwz2rYJ1oREDG7okbyTM8,P=NIS / SOL,0,1.90443445231e-05,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",mom
 2026-12-05T08:06:40Z,ENTRY,GGft9CSXo8v4MbaL69x6Ss3LY5JeWQQS9pgfD3aizrJD,BURN / SOL,0,3.09870902154e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=6%,control
 2026-12-05T08:06:40Z,ENTRY,4eXFViNnVTQKjpt8rCdgnSDJ63dnthjAf4pRkvAKwz82,Planck / SOL,0,5.46660044581e-05,100.0,research_failed,,,422.42,score=0.00 momentum=45%,mom
+2026-12-05T08:08:25Z,FAILED,DEhqpMc2PpTEk8bSzLoyam41ieotm2EGjAzBXyRXdmF6,P=U55Y / SOL,0,3.37491094265e-05,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",mom
+2026-12-05T08:09:49Z,ENTRY,9hwTxeRoZi5K6ZX5mnwx6TpzLFd2At8L8EnLELeXZrP5,Planck / SOL,0,2.01144943244e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-12-05T08:09:49Z,FAILED,7CwmUoyapxpkoDkK8T4TEQdYCrBhwMXrtAff6t8naHMq,mihao / SOL,0,1.48136183356e-05,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",mom
+2026-12-05T08:11:27Z,ENTRY,EVFTEXQy6PXwQaC4VTHoTKrA4QJ6tgpbSQE3vYMisdDz,Garfield / SOL,0,2.17622347465e-05,100.0,research_failed,,,422.42,score=0.00 momentum=63%,mom
+2026-12-05T08:11:27Z,ENTRY,EBg3CTBasnHGvy1yojnRLJmV9N3JiLMgLVdEvFTkb7zs,KINDELIA / SOL,0,1.84490757259e-05,100.0,research_failed,,,422.42,score=0.00 momentum=46%,mom
+2026-12-05T08:12:59Z,ENTRY,3CPBemLe36QoLjxadMs9PhN9tgxumfxur1Tw2SpxQmNe,SATOSHI / SOL,0,9.53233803696e-06,100.0,research_failed,,,422.42,score=0.00 momentum=24%,mom
+2026-12-05T08:12:59Z,FAILED,CueBmvjsGRv813ZfUofEyXi5WAbw96zjRFqjtW9sAeh8,FAQ / SOL,0,2.11458094068e-05,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",control
+2026-12-05T08:14:30Z,ENTRY,5hpuAV9fYBRq3ukZpDpWeadF7G9WF7nxbcChX2QDJgQb,P=U55Y / SOL,0,4.76310257247e-07,100.0,research_failed,,,422.42,score=0.00 momentum=15%,mom
+2026-12-05T08:14:30Z,ENTRY,AMg9j35SHtDJdAocwURb8M31VTgVwtc1cAH14JxmaXE5,GCC / SOL,0,9.85472735884e-06,100.0,research_failed,,,422.42,score=0.00 momentum=34%,mom
+2026-12-05T08:16:09Z,ENTRY,2uSJ7fuEz2xRzo359LGQaYpH4wvVXa52CHVuo1wzphdN,Christmas / SOL,0,1.88544852755e-05,100.0,research_failed,,,422.42,score=0.00 momentum=33%,mom
+2026-12-05T08:17:33Z,ENTRY,HCWW3FcTisnapGoLsXp4FXJmFEiqiKtipXymhYTsC6QT,QPANIC / SOL,0,4.45894531217e-05,100.0,research_failed,,,422.42,score=0.00 momentum=23%,mom
