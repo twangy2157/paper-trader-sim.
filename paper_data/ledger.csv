@@ -22323,3 +22323,14 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-05T10:41:27Z,EXIT,Do95ExiBjd1R9TEfHsFMrJbxrZdjpE6cJsXKxn7Kkhxn,Satoshi / SOL,0,1.47543664004e-05,100.0,sl,-100.03,-100.03,422.42,exit_bar=2026-12-05T09:39:00Z,mom
 2026-12-05T10:46:00Z,ENTRY,7R1aSx5WgAdPSkE2rPpvnH7dE3fWem4MU31o9ZAJpmLj,miao / SOL,0,1.89954949207e-05,100.0,research_failed,,,422.42,score=0.00 momentum=65%,mom
 2026-12-05T10:47:24Z,ENTRY,EaJDRbXDAnGRTfJfWTnA8kiGk9htcFX76fttZscHjjCg,PQC / SOL,0,1.11326379762e-05,100.0,research_failed,,,422.42,score=0.00 momentum=36%,mom
+2026-12-05T10:48:55Z,ENTRY,5ydVgfxF448BeUsFqe1ziCr8XDqDk6uUCPttvJZgb2nB,PATOSHI / WBTC,0,5.07673063879e-06,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-57%,control
+2026-12-05T10:48:55Z,ENTRY,Au4VWi7sqDwEDkHniq53uwovp3ximH47Z7bTMYCGbzMU,Satoshi / SOL,0,0.312521004741,100.0,research_failed,,,422.42,score=0.00 momentum=1703529%,mom
+2026-12-05T10:50:26Z,FAILED,4nZ9rNZW5owBkbmVqXKzCH32JQGuKZf2D8GRUaQP2d5g,PATOSHI / WBTC,0,3.63554435486e-05,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",control
+2026-12-05T10:51:57Z,ENTRY,B9fQ5RNLss3u8o4yDt89ag85684wUW4rxWWhW4oJPAq7,PATOSHI / SOL,0,1.01603148579e-05,100.0,research_failed,,,422.42,score=0.00 momentum=19%,mom
+2026-12-05T10:53:28Z,ENTRY,CCHtt9SUkK8qgvk7NhForS6iGs7sExoLupNKTHJMxJZX,MEMEPLOYED / SOL,0,2.4542714434e-05,100.0,research_failed,,,422.42,score=0.00 momentum=113%,mom
+2026-12-05T10:53:28Z,ENTRY,3StM5AcBN4G9zPXoQ46fAKpzAimiTnnBwy85CM7MCZMi,TROLLF5 / SOL,0,2.78025650543e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=4%,control
+2026-12-05T10:53:28Z,FAILED,8PJFo4MrykXKtUeBqKFvGccf5JvTmKBja4yskqEn5LeG,QC / SOL,0,7.11593201018e-05,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",control
+2026-12-05T10:55:00Z,EXIT,KnF2XTi4eyhbkmxmKvxv3hNZqpWsXbUoNgUJUHmtoDa,quant / SOL,0,85.9782293379,100.0,timeout,-3.29,-3.29,422.42,exit_bar=2026-12-05T10:53:00Z,control
+2026-12-05T10:55:00Z,ENTRY,DVB7nZjcLZj1n7RCpezAvza1mPz5JpLPuKqhJykYHSm2,TROLLF5 / SOL,0,2.78072732987e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=4%,control
+2026-12-05T10:56:24Z,EXIT,Ad8w1ZnomD7fiZFPXQWebmZQgAP4eei4cLNe2W1WtiHL,DOOYET / SOL,0,3.55706431597e-05,100.0,timeout,-4.25,-4.25,422.42,exit_bar=2026-12-05T10:54:00Z,control
+2026-12-05T10:57:48Z,EXIT,DspNSGWEmosq1zkYAV6jx8G1Ao4yaLQcJ4nEvgVVnX18,BFC / SOL,0,2.30161961587e-05,100.0,rug,0.71,0.71,422.42,exit_bar=2026-12-05T10:54:00Z,control
