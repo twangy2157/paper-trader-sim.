@@ -22320,3 +22320,6 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-05T10:30:42Z,ENTRY,FuMHtc1PxPTooPYrfbiBJB6xbMH2W96bAForyCeoDhTs,pls / SOL,0,2.0912988e-05,100.0,research_failed,,,422.42,score=0.00 momentum=54%,mom
 2026-12-05T10:33:44Z,FAILED,ALNisDT9u66jS2wXW8t868JdGTr5DQm6LMoNhQtBLv22,USRD / USDT,0,1.0012222051,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",control
 2026-12-05T10:35:23Z,ENTRY,8kRmSYX9CNej2jTcbNBiej8vsqAo86ycNF4gBY4bYtQx,USMS / SOL,0,9.91360669449e-05,100.0,research_failed,,,422.42,score=0.00 momentum=287%,mom
+2026-12-05T10:41:27Z,EXIT,Do95ExiBjd1R9TEfHsFMrJbxrZdjpE6cJsXKxn7Kkhxn,Satoshi / SOL,0,1.47543664004e-05,100.0,sl,-100.03,-100.03,422.42,exit_bar=2026-12-05T09:39:00Z,mom
+2026-12-05T10:46:00Z,ENTRY,7R1aSx5WgAdPSkE2rPpvnH7dE3fWem4MU31o9ZAJpmLj,miao / SOL,0,1.89954949207e-05,100.0,research_failed,,,422.42,score=0.00 momentum=65%,mom
+2026-12-05T10:47:24Z,ENTRY,EaJDRbXDAnGRTfJfWTnA8kiGk9htcFX76fttZscHjjCg,PQC / SOL,0,1.11326379762e-05,100.0,research_failed,,,422.42,score=0.00 momentum=36%,mom
