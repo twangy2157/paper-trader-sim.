@@ -22551,3 +22551,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-05T23:18:28Z,ENTRY,CxZ4NoJMyDJkvhCWMGJiqFyXLL4jWZPeZCg3tPZnTMwQ,Blep / SOL,0,9.44077077507e-06,100.0,control_no_momentum,,,422.42,score=0.00 momentum=9%,control
 2026-12-05T23:19:58Z,ENTRY,FGwjBQYi7BA54c5j6UWUz5pJwwWiVQG7CbtAu3zcAp7A,dodo / SOL,0,5.5528428732e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=-3%,control
 2026-12-05T23:19:58Z,FAILED,6kkpWumvpx4bP6tPEKXfeHJyzNSLPXH34p8h9mhHwhkH,ACR / SOL,0,4.07410925016e-07,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",control
+2026-12-05T23:21:33Z,ENTRY,DENtiGybww9YUC7vi9w9VEys29gF9euBPcUtANNncTTk,JEET / SOL,0,1.50690886275e-05,100.0,dip_after_drop,,,422.42,score=0.00 momentum=-30%,dip
+2026-12-05T23:28:32Z,ENTRY,8kqftMVoHctyB917DXmrXX9q2wqjXyVKSbPFK6zH1wz4,worth / SOL,0,5.67035449913e-05,100.0,dip_after_drop,,,422.42,score=0.00 momentum=-52%,dip
+2026-12-05T23:30:02Z,EXIT,4UGgPFt6NNymDaCRLXnT3aF7TNofRMh1FgPMs7f6dK9i,LEET / SOL,0,5.92847208529e-05,100.0,sl,-100.03,-100.03,422.42,exit_bar=2026-12-05T22:50:00Z,mom
+2026-12-05T23:31:25Z,ENTRY,3b8NJWV2wNXUXyui1Tquzzbo1pPn7uziLo6kL7gu2sft,TUCK / USDC,0,5.25400413156e-06,100.0,control_no_momentum,,,422.42,score=0.00 momentum=1%,control
