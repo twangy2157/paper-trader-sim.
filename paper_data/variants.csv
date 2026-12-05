@@ -51349,3 +51349,8 @@ BotPSG1A4j66sXg5MBD9YCMBqDrMjUAbNqsMWsWz8M4Q,mom,0,no_stop_tp100,tp,-100.01
 3EpGwhMaTvUfp2143JCMTHs4fdXmeDvpnsoy4utDK1Ai,mom,0,sl30_tp50,rug,-100.82
 3EpGwhMaTvUfp2143JCMTHs4fdXmeDvpnsoy4utDK1Ai,mom,0,sl50_tp50,rug,-100.82
 3EpGwhMaTvUfp2143JCMTHs4fdXmeDvpnsoy4utDK1Ai,mom,0,no_stop_tp100,rug,-100.82
+BDZtjkxZmqVYGWQWChrsCYGmCFPvJceLKK9qRCYyyUUu,control,0,base_sl30_tp100,timeout,-7.69
+BDZtjkxZmqVYGWQWChrsCYGmCFPvJceLKK9qRCYyyUUu,control,0,wide_sl50_tp100,timeout,-7.69
+BDZtjkxZmqVYGWQWChrsCYGmCFPvJceLKK9qRCYyyUUu,control,0,sl30_tp50,timeout,-7.69
+BDZtjkxZmqVYGWQWChrsCYGmCFPvJceLKK9qRCYyyUUu,control,0,sl50_tp50,timeout,-7.69
+BDZtjkxZmqVYGWQWChrsCYGmCFPvJceLKK9qRCYyyUUu,control,0,no_stop_tp100,timeout,-7.69
