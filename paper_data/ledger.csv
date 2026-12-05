@@ -22407,3 +22407,11 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-05T12:31:23Z,EXIT,FtUAWUEVCd8GHQgyM3TEraFc7GNZjbUEK1WTbKuRMd4T,1 / SOL,0,1.06246247322e-06,100.0,rug,-97.98,-97.98,422.42,exit_bar=2026-12-05T11:53:00Z,mom
 2026-12-05T12:32:47Z,ENTRY,CMMWhW8xBBfoiDxzzyVL9aXyriKqu3jjt3EswVXvhKJ4,Barron / SOL,0,1.02618672275e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
 2026-12-05T12:34:19Z,ENTRY,FoemYHeFGaQUriwS8PeC5PUS2opMGeXxrG1yoBEC2VFF,STONKS / SOL,0,7.66960382912e-06,100.0,control_no_momentum,,,422.42,score=0.00 momentum=0%,control
+2026-12-05T12:35:49Z,ENTRY,GvLLNNysxdLxox5bXhLsjTtdnWxp9YA2pBqeEdn2VfCv,DIAMOND / SOL,0,1.12772222441e-05,100.0,research_failed,,,422.42,score=0.00 momentum=43%,mom
+2026-12-05T12:35:49Z,ENTRY,7hLMP82Hec3W8fANyShbSiqscn1oF9WUBP5cLhpZdRM8,Sitoshi / SOL,0,2.79448733768e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=6%,control
+2026-12-05T12:37:27Z,EXIT,F7fbZ9JLEcmUduiNTRCqgPz3pCJTrtbAoNY4TKgpQsiJ,Jesus / SOL,0,3.00309177241e-05,100.0,tp,92.65,92.65,422.42,exit_bar=2026-12-05T12:02:00Z,mom
+2026-12-05T12:37:27Z,ENTRY,2dg9P8kMrCJVVCBBvXVSEfuchd8xLKwfX1WqqVVJYaGq,miao / SOL,0,1.32622929247e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=9%,control
+2026-12-05T12:40:30Z,ENTRY,8yGV8Bi4tnni98nxhfXnT2w4vbcDtaq9YZpgEAPRZEU6,ACR / SOL,0,5.03191444696e-05,100.0,control_no_momentum,,,422.42,score=0.00 momentum=4%,control
+2026-12-05T12:42:01Z,EXIT,JC2gsnVbfHzk6PfrSsGVEMEvfmiLbhwhad5T6W63Squi,BELLA / USDC,0,7.45510633714e-06,100.0,timeout,-4.98,-4.98,422.42,exit_bar=2026-12-05T12:41:00Z,control
+2026-12-05T12:43:25Z,FAILED,4x46AWZEvTz9SvQoE1utqoSoxNHLUUXRsYiPgMxbwByP,BOBO / SOL,0,1.75451344011e-05,0,tx_failed,-0.5,,422.42,"buy reverted, tip lost",control
+2026-12-05T12:44:56Z,EXIT,2P3Rh9YZPss7aNhQdNspD7QEfMjaDK24ui8aZt4zGAxF,P=NIS / SOL,0,2.32216225812e-05,100.0,rug,-100.24,-100.24,422.42,exit_bar=2026-12-05T12:41:00Z,mom
