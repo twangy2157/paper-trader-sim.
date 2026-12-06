@@ -22911,3 +22911,10 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-06T12:20:26Z,EXIT,7Yj9nXGKFBdXF5fhE2FJw17dYYvg8yPpTZ5iowcDynqv,Anthropic / SOL,0,2.14424970411e-07,100.0,timeout,-4.29,-4.29,380.48,exit_bar=2026-12-06T12:19:00Z,control
 2026-12-06T12:21:57Z,ENTRY,2N9e4VrCXvRyMXPRREEv8nNp1yMms7qLCUePzZjsjatb,MOTES / SOL,0,0.000137094736435,100.0,proven_pool,,,380.48,age=124min,proven
 2026-12-06T12:21:57Z,ENTRY,5Hts3PEWqQ5CkA3v6qvGoHzUxFr4mo2LzzTgmSmU92UX,Kaonashi / SOL,0,3.77794457253e-05,100.0,research_failed,,,380.48,score=0.00 momentum=273%,mom
+2026-12-06T12:26:35Z,ENTRY,He3um3nwZTJmCkZ4r6rZ2jZSzr8AwYHFsNVFrfbsTPXq,Oscar / SOL,0,2.58878824382e-05,100.0,research_failed,,,380.48,score=0.00 momentum=20%,mom
+2026-12-06T12:26:35Z,ENTRY,FifuUJ8Q2N5LZmmFfsz6FwirEtTU7wfpznSVygwqtqSb,Kaonashi / SOL,0,1.01282265057e-05,100.0,control_no_momentum,,,380.48,score=0.00 momentum=0%,control
+2026-12-06T12:28:13Z,EXIT,2wSq4Z6PXAUf5hzaxy4kCuaNLoppPz6dNmJSh7rogtrj,OKKZ / USDT,0,1.00708617517,100.0,timeout,-5.91,-5.91,380.48,exit_bar=2026-12-06T12:27:00Z,control
+2026-12-06T12:29:37Z,ENTRY,134fZHCKQjcMAMFVRSyUtY8DjdrBmjdCuRJLXFLqZggX,LMAO / SOL,0,1.66695905183e-05,100.0,research_failed,,,380.48,score=0.00 momentum=21%,mom
+2026-12-06T12:31:15Z,EXIT,LLBUp4TAEYNZumJgP5oUVQMYPsqt4snC6zruqJTSZQs,SAH / SOL,0,5.70461172195e-05,100.0,honeypot,-101.0,-101.0,380.48,exit_bar=2026-12-06T12:30:00Z,control
+2026-12-06T12:32:38Z,ENTRY,9vVfGbrAwqPzWxJTcmKpL46imjcKZ7AYoZown7zvyiF,QRL / SOL,0,1.78650000284e-05,100.0,research_failed,,,380.48,score=0.00 momentum=16%,mom
+2026-12-06T12:35:32Z,EXIT,Ea9nuwPGxf5XbUUvvcLdiom8tPLimpVVTmdcyCFtj9bi,김워잭 / SOL,0,2.4268030298e-05,100.0,rug,-4.63,-4.63,380.48,exit_bar=2026-12-06T12:34:00Z,control
