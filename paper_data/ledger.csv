@@ -23037,3 +23037,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-06T22:48:59Z,EXIT,3tFYrrzaRi8XVj7cFLvFgrUQomoguKZhCnsWm3nmbzds,microsoft / SOL,0,2.61129552257e-05,100.0,tp,-100.01,-100.01,346.72,exit_bar=2026-12-06T22:09:00Z,control
 2026-12-06T22:52:09Z,FAILED,5wrEeai9x7X9eCY1twCzLcNipigtRwJFkLNp1BcFMteX,PIKA / SOL,0,9.37808351904e-06,0,tx_failed,-0.5,,346.72,"buy reverted, tip lost",mom
 2026-12-06T22:55:12Z,FAILED,2nDKov9qbodx6p3fxaTzWBvLN5RaSP6BdD2VRYoHk9fE,GOLD / SOL,0,6.34532347758e-06,0,tx_failed,-0.5,,346.72,"buy reverted, tip lost",control
+2026-12-06T22:56:43Z,ENTRY,BnZvzFBPFvjtQVxwoD5udEzRPx4MzrTP78eYV887FjhL,MONERO / SOL,0,0.000366499484433,100.0,research_failed,,,346.72,score=0.00 momentum=333%,mom
+2026-12-06T22:58:22Z,EXIT,EezQvPEjpofwFCbbT68noe7BoeGkXH7zhKLHPYFJ1M6t,LATTICE / SOL,0,1.14388609953e-05,100.0,sl,-100.03,-100.03,346.72,exit_bar=2026-12-06T22:10:00Z,mom
+2026-12-06T23:01:18Z,ENTRY,D97anWAafm8HDKrtTvMBY8cnm2nz2nvh4Y4ZAHoX1Fh6,QRL / SOL,0,2.26151515031e-05,100.0,research_failed,,,346.72,score=0.00 momentum=79%,mom
+2026-12-06T23:02:42Z,ENTRY,DCgP74AFBeKecVb4sMeXjoth3nsj6e6NDED7zkkqpLqS,ECSTASY / PUMP,0,2.95115022812e-05,100.0,control_no_momentum,,,346.72,score=0.00 momentum=-4%,control
+2026-12-06T23:04:21Z,EXIT,An2NHfGoSVdwoFYvH5ar4hNVS55rWtDBYNGn7wMp9gfp,SI / SOL,0,1.74044117678e-06,100.0,rug,-92.75,-92.75,346.72,exit_bar=2026-12-06T22:02:00Z,control
