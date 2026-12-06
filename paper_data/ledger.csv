@@ -22717,3 +22717,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-06T08:10:19Z,ENTRY,BCTDpcNdFgidGbzZrEDoj1ypKwe21XxPnm14RV3FPTwc,QUAGBOB / SOL,0,2.45175226839e-05,100.0,research_failed,,,380.48,score=0.00 momentum=181%,mom
 2026-12-06T08:11:43Z,ENTRY,8ntqV35HpNY8Z65AmFzskt8ZxPuYviQQMXKTUhWw7GZB,wifmas / SOL,0,2.91882889775e-05,100.0,control_no_momentum,,,380.48,score=0.00 momentum=6%,control
 2026-12-06T08:11:43Z,ENTRY,HLTLQPaaG9eWELWkcBkuVBvaHFzJCitGaBnBYmofMRLM,SCUM / SOL,0,1.81716012509e-05,100.0,research_failed,,,380.48,score=0.00 momentum=132%,mom
+2026-12-06T08:13:27Z,EXIT,EK8EQCWJtfoiPfi2WKzr63rsZpWZxsNevtkTA6mRcazD,Quantum AI / SOL,0,3.39861945346e-07,100.0,rug,-100.36,-100.36,380.48,exit_bar=2026-12-06T07:19:00Z,mom
+2026-12-06T08:14:58Z,ENTRY,EZy2LpM4YPsCMQcKCZMrLKtNV5EuSq1o7EYqzkkeL5YV,Jesus / SOL,0,1.6053409135e-05,100.0,research_failed,,,380.48,score=0.00 momentum=201%,mom
+2026-12-06T08:16:29Z,EXIT,Bywcccq9PohFwXKhneHQWydiTQ9Z8q7XFJFBMufbtwWZ,Democat / SOL,0,3.48547576303e-07,100.0,rug,-100.38,-100.38,380.48,exit_bar=2026-12-06T07:23:00Z,mom
+2026-12-06T08:19:23Z,FAILED,4cy7VpoLpqreQkjrKGBFFSoyK3jZDhGrvTYC3JcjsM4M,P=NIS / SOL,0,2.37772491462e-05,0,tx_failed,-0.5,,380.48,"buy reverted, tip lost",control
+2026-12-06T08:20:47Z,ENTRY,H3g5bJNaL7ahMvnS1gdYpSLam4fLzxSgLUMbv1TVcZB3,XRPToken / SOL,0,0.000325412963105,100.0,research_failed,,,380.48,score=0.00 momentum=275%,mom
+2026-12-06T08:20:47Z,ENTRY,C48L8K1rWr57RGgbiMUu7yLb9zscCPYE7GGBth1btar3,P=NIS / SOL,0,1.06253061111e-05,100.0,research_failed,,,380.48,score=0.00 momentum=93%,mom
