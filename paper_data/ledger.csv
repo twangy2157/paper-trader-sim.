@@ -23049,3 +23049,4 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-06T23:13:30Z,EXIT,GM8VBSMhbmQxy18abpkHXNgFiTZSjLoU2rLuiA4x74pc,DD / SOL,0,2.5268731841e-05,100.0,timeout,-7.76,-7.76,346.72,exit_bar=2026-12-06T23:11:00Z,mom
 2026-12-06T23:15:08Z,FAILED,57SgqNg6RvxKurovbAvYWMZkpToyVuTDSCGV7Vv1mf81,Cockroach / SOL,0,4.64093595836e-05,0,tx_failed,-0.5,,346.72,"buy reverted, tip lost",mom
 2026-12-06T23:16:33Z,ENTRY,BxkCh7QHJZs3NBsy57aq44zmccsorXR9f2szij25jEpi,USAID / SOL,0,2.12607377942e-05,100.0,research_failed,,,346.72,score=0.00 momentum=65%,mom
+2026-12-06T23:18:18Z,EXIT,9admjuVSVPfkcBEbDHoq6yeed9gHMKxS9XDPmmcvHi5j,Buffett / SOL,0,1.61726865488e-11,100.0,rug,-101.0,-101.0,346.72,exit_bar=2026-12-06T22:19:00Z,mom
