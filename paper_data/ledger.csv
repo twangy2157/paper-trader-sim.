@@ -22918,3 +22918,5 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-06T12:31:15Z,EXIT,LLBUp4TAEYNZumJgP5oUVQMYPsqt4snC6zruqJTSZQs,SAH / SOL,0,5.70461172195e-05,100.0,honeypot,-101.0,-101.0,380.48,exit_bar=2026-12-06T12:30:00Z,control
 2026-12-06T12:32:38Z,ENTRY,9vVfGbrAwqPzWxJTcmKpL46imjcKZ7AYoZown7zvyiF,QRL / SOL,0,1.78650000284e-05,100.0,research_failed,,,380.48,score=0.00 momentum=16%,mom
 2026-12-06T12:35:32Z,EXIT,Ea9nuwPGxf5XbUUvvcLdiom8tPLimpVVTmdcyCFtj9bi,김워잭 / SOL,0,2.4268030298e-05,100.0,rug,-4.63,-4.63,380.48,exit_bar=2026-12-06T12:34:00Z,control
+2026-12-06T12:38:32Z,EXIT,FFaruauja4QsB7VryDS3S7kk8vqLshzT7nnQHtpF66rX,Buffett / SOL,0,2.27405395655e-05,100.0,tp,92.36,92.36,380.48,exit_bar=2026-12-06T11:56:00Z,mom
+2026-12-06T12:38:32Z,ENTRY,G4Tt5ciYLsL66SnEzgspuNndAsDQwnCtuDv5NcDhEuVS,BANANA / SOL,0,2.6904518859e-05,100.0,research_failed,,,380.48,score=0.00 momentum=134%,mom
