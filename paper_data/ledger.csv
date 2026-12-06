@@ -22650,3 +22650,5 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-06T01:47:25Z,EXIT,oKcFrMA76z43kbwB9VgULBEzEUtbP2ovMGgr1aXo14b,ACR / SOL,0,0.000182569931304,100.0,timeout,-6.19,-6.19,380.48,exit_bar=2026-12-06T01:45:00Z,proven
 2026-12-06T01:48:55Z,EXIT,ANyyqTAT8vyHwvPu6yur8XxaJvtxUVsGMsF8WVQ19iSX,CALLING / SOL,0,8.83795733307e-06,100.0,sl,-100.04,-100.04,380.48,exit_bar=2026-12-06T00:48:00Z,mom
 2026-12-06T01:48:55Z,ENTRY,CVBJMoCZfb4izzzWeCtrjwVLWEpYySC4Pb2Pqck8uBKr,I385R / SOL,0,1.75940258483e-05,100.0,control_no_momentum,,,380.48,score=0.00 momentum=-0%,control
+2026-12-06T01:50:32Z,EXIT,7s5FEMzFFRG9ccF14HH6cv3usV1xwScrUUxoVH3Dkxzw,LVWT / USDC,0,5.03978151665e-06,100.0,timeout,-10.08,-10.08,380.48,exit_bar=2026-12-06T01:45:00Z,control
+2026-12-06T01:54:32Z,ENTRY,5PBcvdtHSxE89Uzztme8LvMuibWDVTdHQmfd71zaBMed,Eden / SOL,0,0.000114648029897,100.0,research_failed,,,380.48,score=0.00 momentum=1610%,mom
