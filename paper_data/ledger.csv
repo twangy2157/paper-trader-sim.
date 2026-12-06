@@ -22679,3 +22679,14 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-06T07:26:47Z,EXIT,CVBJMoCZfb4izzzWeCtrjwVLWEpYySC4Pb2Pqck8uBKr,I385R / SOL,0,1.71239540166e-05,100.0,timeout,-6.68,-6.68,380.48,exit_bar=2026-12-06T02:49:00Z,control
 2026-12-06T07:26:47Z,ENTRY,6uMuUwjxGt7qiYUGeEFYZ2t8NqNJL5zXBVV3PDQETdMS,ACR / SOL,0,0.493045464104,100.0,control_no_momentum,,,380.48,score=0.00 momentum=0%,control
 2026-12-06T07:28:18Z,EXIT,5PBcvdtHSxE89Uzztme8LvMuibWDVTdHQmfd71zaBMed,Eden / SOL,0,0.000114379223786,100.0,timeout,-3.45,-3.45,380.48,exit_bar=2026-12-06T02:55:00Z,mom
+2026-12-06T07:31:26Z,ENTRY,GGEK85HWGrW7zxu6GAXbiGUCVgrf9xgbrLNPZHoE9cVf,SCUM / SOL,0,0.000121839320246,100.0,research_failed,,,380.48,score=0.00 momentum=216%,mom
+2026-12-06T07:31:26Z,FAILED,A8x1q9n16X116eu1qorFdaAofpBSwgxq2hJL8RhTNAZK,NIGHT / USDC,0,0.0432969442968,0,tx_failed,-0.5,,380.48,"buy reverted, tip lost",control
+2026-12-06T07:32:56Z,FAILED,CvA8jKtAKtVnBXEttfjjB4wnyBP1iBwFUzb9jWabdneX,SCUM / SOL,0,7.9289428006e-06,0,tx_failed,-0.5,,380.48,"buy reverted, tip lost",control
+2026-12-06T07:32:56Z,ENTRY,2PSTBgy1j6dkT8pfQpMNDJQDuJHDumiTZwL88M3ygQAj,NIGHT / SOL,0,0.000329381573551,100.0,research_failed,,,380.48,score=0.00 momentum=262%,mom
+2026-12-06T07:34:27Z,ENTRY,5av94x5BAmwyvVhVUjcc96iYS79fYJ1uwiBCzGzQ7Gtn,SCUM / SOL,0,1.29454330137e-05,100.0,control_no_momentum,,,380.48,score=0.00 momentum=-36%,control
+2026-12-06T07:34:27Z,ENTRY,4yqpZyTs3bYn5fcbzogrvet3jqfPS2SrCtSk3JTLYsvt,Quantum AI / SOL,0,1.63355372721e-05,100.0,research_failed,,,380.48,score=0.00 momentum=41%,mom
+2026-12-06T07:35:57Z,ENTRY,GfwyLNFXW6WmTnYJg5vym93SHSF81YVJKMV3ycqLFADn,spatials / SOL,0,8.76488655206e-06,100.0,research_failed,,,380.48,score=0.00 momentum=57%,mom
+2026-12-06T07:37:28Z,ENTRY,5CPa3ofuxoLMcpu4dTWksdygoKkeEcUFttkyP4Ge9eXa,Democat / SOL,0,1.93353268768e-05,100.0,research_failed,,,380.48,score=0.00 momentum=77%,mom
+2026-12-06T07:38:59Z,ENTRY,JCthKVJJnu98Bi2pihCD521wwUmQWhLRM3dWENHLiMLW,sxxxy / SOL,0,7.68502181177e-06,100.0,control_no_momentum,,,380.48,score=0.00 momentum=0%,control
+2026-12-06T07:40:30Z,ENTRY,3kcBfwXtoD4wAriS4zvErGMiqyYgKyLnKjyWQRGjivkv,SCUM / SOL,0,6.04567655819e-05,100.0,research_failed,,,380.48,score=0.00 momentum=166%,mom
+2026-12-06T07:40:30Z,ENTRY,4hCjC9F38M9NB5zrsFvDfLHTG3A5j7NxMtJ2qTmmphXu,JTTW / SOL,0,6.71885459028e-06,100.0,control_no_momentum,,,380.48,score=0.00 momentum=0%,control
