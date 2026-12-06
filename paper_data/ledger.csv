@@ -23050,3 +23050,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-06T23:15:08Z,FAILED,57SgqNg6RvxKurovbAvYWMZkpToyVuTDSCGV7Vv1mf81,Cockroach / SOL,0,4.64093595836e-05,0,tx_failed,-0.5,,346.72,"buy reverted, tip lost",mom
 2026-12-06T23:16:33Z,ENTRY,BxkCh7QHJZs3NBsy57aq44zmccsorXR9f2szij25jEpi,USAID / SOL,0,2.12607377942e-05,100.0,research_failed,,,346.72,score=0.00 momentum=65%,mom
 2026-12-06T23:18:18Z,EXIT,9admjuVSVPfkcBEbDHoq6yeed9gHMKxS9XDPmmcvHi5j,Buffett / SOL,0,1.61726865488e-11,100.0,rug,-101.0,-101.0,346.72,exit_bar=2026-12-06T22:19:00Z,mom
+2026-12-06T23:28:43Z,EXIT,B9XJNJJ4YnwziZ91UpA89Lusx55VbUiEaKRktYyjbEZg,Cockroach / SOL,0,1.16146222687e-05,100.0,sl,-64.83,-64.83,346.72,exit_bar=2026-12-06T22:29:00Z,mom
+2026-12-06T23:30:22Z,EXIT,BeepXogQ6awjesLvUNuTconkbeoYELEtZkru1HDgHwJ,LauraMic / SOL,0,7.4437427509e-06,100.0,timeout,-9.22,-9.22,346.72,exit_bar=2026-12-06T23:29:00Z,control
+2026-12-06T23:31:47Z,EXIT,CPpm3BsWjQCKr849ARGnGS34XXuLWxnpk1pk9981kaZ6,SS / SOL,0,6.73125274219e-06,100.0,timeout,-9.83,-9.83,346.72,exit_bar=2026-12-06T23:29:00Z,control
+2026-12-06T23:33:18Z,EXIT,FqUwu1vwqwf72CVBK6WuGeUnRrF1XoGTLY18ibXc9sxA,Cockroach / SOL,0,6.55063771082e-05,100.0,rug,-0.5,-0.5,346.72,exit_bar=2026-12-06T23:32:00Z,control
+2026-12-06T23:34:43Z,ENTRY,57SkzGiSPouE5QZFeYn15YcXPo8Me5DDEFrhsLftMsj3,Cockroach / SOL,0,2.17965043919e-05,100.0,research_failed,,,346.72,score=0.00 momentum=64%,mom
+2026-12-06T23:37:46Z,ENTRY,DqCjKM9JJN29euGN3k7XLW5w8752bFXmADGJKwwMGiX6,Datacat / SOL,0,2.14139744317e-05,100.0,research_failed,,,346.72,score=0.00 momentum=148%,mom
