@@ -22898,3 +22898,10 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-06T12:02:26Z,ENTRY,FSSesZRYTZc4zFnBgLSMqULze97Y7KYYq4qBFLMdTWSY,KIRBY / SOL,0,7.46682893996e-06,100.0,control_no_momentum,,,380.48,score=0.00 momentum=0%,control
 2026-12-06T12:02:26Z,ENTRY,DSRYa4N2vACwSXMbgXrg58kLyw1PvEmEKnKc84gFkcr4,Colossus 2 / SOL,0,5.80236825527e-05,100.0,research_failed,,,380.48,score=0.00 momentum=19%,mom
 2026-12-06T12:03:57Z,ENTRY,9wrmTq444NSvJpt45iuZkbF8SPX3cbft8kSaxVZkDGB1,pruple / SOL,0,9.12096755243e-06,100.0,control_no_momentum,,,380.48,score=0.00 momentum=0%,control
+2026-12-06T12:05:33Z,ENTRY,CDNbPPBFCm3Mw44xd9g88RtvQwzvLVo3hjfeq6MfenPP,Tweet / SOL,0,3.02827541997e-05,100.0,control_no_momentum,,,380.48,score=0.00 momentum=0%,control
+2026-12-06T12:07:11Z,EXIT,GmKsnTwJAfZnqdvwb9pNgZxJvJxs7T2GbZTH2fpKuiGh,GOOPER / SOL,0,1.05791539593e-05,100.0,timeout,-10.13,-10.13,380.48,exit_bar=2026-12-06T12:05:00Z,control
+2026-12-06T12:08:28Z,ENTRY,27J1vGk3E7wVyAYZUGUupFnR3dFPn6D3S96mUJwnx2XY,REDSTAMP / SOL,0,0.000327350392602,100.0,research_failed,,,380.48,score=0.00 momentum=251%,mom
+2026-12-06T12:08:28Z,ENTRY,DrboN43c7wAEkphGpoqeeF4my9MKNY2BsCecXVSTJgTF,BAGHP / SOL,0,3.55290373428e-05,100.0,control_no_momentum,,,380.48,score=0.00 momentum=-0%,control
+2026-12-06T12:09:59Z,EXIT,3zJsALcNVXEaGkLJDMMiFcrCeJhFXMB8iLTzEtjc6GrW,HATCAT / SOL,0,8.6780695501e-05,100.0,rug,-100.02,-100.02,380.48,exit_bar=2026-12-06T12:08:00Z,control
+2026-12-06T12:11:29Z,ENTRY,5APUzSECrDMDGXYjT9VWS5tyvoBqe7LZaD31coMEh5JW,Dogecoin / SOL,0,1.95272457675e-05,100.0,research_failed,,,380.48,score=0.00 momentum=36%,mom
+2026-12-06T12:13:00Z,FAILED,9yArF4RwPXtri4WewLWDFyi1hBXyT2LdwY7PTGXdbSU1,ALM / SOL,0,2.28264103874e-05,0,tx_failed,-0.5,,380.48,"buy reverted, tip lost",control
