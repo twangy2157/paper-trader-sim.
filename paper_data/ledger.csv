@@ -23032,3 +23032,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-06T22:39:43Z,FAILED,Cxxhi5JRgKZbh6cM1TWQ9YPq3JBfJPSyLnj5TRtMQewR,Pillify / SOL,0,1.71177533424e-05,0,tx_failed,-0.5,,346.72,"buy reverted, tip lost",mom
 2026-12-06T22:42:46Z,ENTRY,EEU37ymNyS9m8xZ91uR7VAvkzd4kcBefCavWLB7dobjy,Datacat / SOL,0,2.02997402565e-05,100.0,research_failed,,,346.72,score=0.00 momentum=136%,mom
 2026-12-06T22:44:18Z,EXIT,FEDocd6nmwFkh2hpY6qcMFsS2rnytiyg32dcAMVmpe4c,CAT / SOL,0,2.4364001686e-05,100.0,rug,14.01,14.01,346.72,exit_bar=2026-12-06T22:42:00Z,mom
+2026-12-06T22:45:49Z,ENTRY,56VnmLpzChvRGMvWjz31K6JUmo6dVN8PwiKwf4s7fvxX,Christmas / SOL,0,2.18713240863e-05,100.0,research_failed,,,346.72,score=0.00 momentum=46%,mom
+2026-12-06T22:47:27Z,EXIT,8Dq7tygiuZgjCJNMrZrFP91dUnwxKMhcskPLz3yYrK4o,Tesla Throne / SOL,0,9.05268052483e-05,100.0,tp,49.96,49.96,346.72,exit_bar=2026-12-06T22:31:00Z,mom
+2026-12-06T22:48:59Z,EXIT,3tFYrrzaRi8XVj7cFLvFgrUQomoguKZhCnsWm3nmbzds,microsoft / SOL,0,2.61129552257e-05,100.0,tp,-100.01,-100.01,346.72,exit_bar=2026-12-06T22:09:00Z,control
+2026-12-06T22:52:09Z,FAILED,5wrEeai9x7X9eCY1twCzLcNipigtRwJFkLNp1BcFMteX,PIKA / SOL,0,9.37808351904e-06,0,tx_failed,-0.5,,346.72,"buy reverted, tip lost",mom
+2026-12-06T22:55:12Z,FAILED,2nDKov9qbodx6p3fxaTzWBvLN5RaSP6BdD2VRYoHk9fE,GOLD / SOL,0,6.34532347758e-06,0,tx_failed,-0.5,,346.72,"buy reverted, tip lost",control
