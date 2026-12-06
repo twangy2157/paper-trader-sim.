@@ -22618,3 +22618,12 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-06T01:01:22Z,ENTRY,9QVYNPmcAYEuJJm51NaVJrtaigEFa7C5kaSqecGFuF18,SUl / SOL,0,0.000298910343357,100.0,research_failed,,,380.48,score=0.00 momentum=244%,mom
 2026-12-06T01:02:45Z,FAILED,3vn5TZYxAgGG5XeXkYV8mvh789hgGKCpL55Duz2d1PK7,Chigger / SOL,0,2.67987929628e-05,0,tx_failed,-0.5,,380.48,"buy reverted, tip lost",mom
 2026-12-06T01:05:44Z,ENTRY,2KNbTMkWNC1kfZdTxHUV8WyNPosgZiKkSbLoJNPnURHH,CALLING / SOL,0,2.08278078232e-05,100.0,research_failed,,,380.48,score=0.00 momentum=140%,mom
+2026-12-06T01:07:27Z,ENTRY,DB2rVai8crx7mWCa48JogrswULQtqwU3TEEmCTi2cs99,Satoshi / SOL,0,3.82476540173e-05,100.0,research_failed,,,380.48,score=0.00 momentum=44%,mom
+2026-12-06T01:08:57Z,ENTRY,4dX4Ase1AFYMQ3yb2M5oXWU7EEYhK11Zky6kiGTGenUH,alpha / USDC,0,6.7164976531e-06,100.0,control_no_momentum,,,380.48,score=0.00 momentum=-0%,control
+2026-12-06T01:08:57Z,ENTRY,5YkHM95MqtP9wKdAFftnPbGHn6stXw1VRh9ciKdX8kR2,QRL / SOL,0,5.71615880731e-05,100.0,control_no_momentum,,,380.48,score=0.00 momentum=6%,control
+2026-12-06T01:10:26Z,ENTRY,FHSmvq97r2bEagmyKxtJJAaSs6pmp8QRyiCMnmxVNrHn,NEX Ai / SOL,0,3.25949539459e-05,100.0,research_failed,,,380.48,score=0.00 momentum=131%,mom
+2026-12-06T01:10:26Z,FAILED,CAQhSHzbpompzHcJn46izwBAP4KvCWRLzxaF9T7owbYD,CALLING / SOL,0,9.45942985382e-05,0,tx_failed,-0.5,,380.48,"buy reverted, tip lost",mom
+2026-12-06T01:11:57Z,FAILED,9bbFkhnxtmpyijA2pqTfWYgrTxWvTRUmMLoyzebXomGq,$SUSDUCK / SOL,0,2.07297268616e-05,0,tx_failed,-0.5,,380.48,"buy reverted, tip lost",mom
+2026-12-06T01:13:26Z,EXIT,8kb47NDuQyC2TnhTiqdZhJWKRi5MT723CvYW9p8F3U7W,SOAR / USDC,0,0.155552454087,100.0,timeout,-4.26,-4.26,380.48,exit_bar=2026-12-06T01:11:00Z,control
+2026-12-06T01:14:56Z,EXIT,218AUrgHGhVyhaJGhbde3bv4CGWHAGevuRdr4Dz1ETro,PSY / SOL,0,6.88493890619e-06,100.0,timeout,-9.65,-9.65,380.48,exit_bar=2026-12-06T01:11:00Z,control
+2026-12-06T01:16:26Z,EXIT,A944L7jpjBUz4mYnKfLC9kz9HC13nshEyYy7BAXKDW2M,D33P / SOL,0,6.06936750079e-05,100.0,honeypot,-101.0,-101.0,380.48,exit_bar=2026-12-06T01:14:00Z,control
