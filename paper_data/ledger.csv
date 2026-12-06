@@ -22822,3 +22822,13 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-06T10:24:14Z,EXIT,9dahk8SrFcRuyxZro346AR3F9KbHpyiwUhsmWE13MovP,uinhim / SOL,0,6.62723095603e-06,100.0,timeout,-9.94,-9.94,380.48,exit_bar=2026-12-06T10:22:00Z,control
 2026-12-06T10:25:38Z,ENTRY,2GnwZgeJbe7tmWdq8dZLNGdAh9Ln9PFQJ8X2USRkbGfd,クマ / SOL,0,2.41443918236e-05,100.0,research_failed,,,380.48,score=0.00 momentum=51%,mom
 2026-12-06T10:27:16Z,EXIT,315XEv9Sm7wwACqVpG6UN2dXwVdt8WMTebN6JCkDuxYz,FOMOCAT / SOL,0,9.92774541053e-06,100.0,honeypot,-101.0,-101.0,380.48,exit_bar=2026-12-06T10:25:00Z,control
+2026-12-06T10:30:23Z,ENTRY,G9Ak2CHP3RNUAovfX3kh9GRRBKNKre3bktnvjL3BZteW,Buffett / SOL,0,1.01512623203e-05,100.0,research_failed,,,380.48,score=0.00 momentum=84%,mom
+2026-12-06T10:31:47Z,EXIT,63E2q9i7GGsPNRd4LrD9w6u6NtyXqkcRUKU353etY3yC,QUANTLOCK / USDC,0,0.000532596484385,100.0,timeout,-5.69,-5.69,380.48,exit_bar=2026-12-06T10:30:00Z,mom
+2026-12-06T10:31:47Z,ENTRY,77Z5XrcNqnnSNkeKDAmqeECpwc1oC1UCCkUYJrLLdfth,英伟达 / SOL,0,1.86002476658e-05,100.0,research_failed,,,380.48,score=0.00 momentum=36%,mom
+2026-12-06T10:34:42Z,EXIT,MZhpLwv77kmgEYPNiyGeLftqA4khkcnxmH5qrXrfMUS,DOGECOIN / USDC,0,7.49436560026e-06,100.0,timeout,-9.07,-9.07,380.48,exit_bar=2026-12-06T10:33:00Z,control
+2026-12-06T10:34:42Z,FAILED,9p68Wm2RgQJHV7ypbc1VUqJhcyE59GAX5aq4D2uHp1WW,OKKZ / USDT,0,1.00053747478,0,tx_failed,-0.5,,380.48,"buy reverted, tip lost",control
+2026-12-06T10:36:20Z,ENTRY,E1MU6iWLrFVcySkS7CrZ9zdogyJBq4DMNxQqxiSWcDZ5,OKKZ / SOL,0,0.000354083217414,100.0,research_failed,,,380.48,score=0.00 momentum=195%,mom
+2026-12-06T10:37:44Z,ENTRY,AyWZrkSTDNJNMSHMyp3kENKVsxkCs4h9GNe1KTfDNk7p,GTAVI / USDC,0,6.53353086491e-07,100.0,control_no_momentum,,,380.48,score=0.00 momentum=0%,control
+2026-12-06T10:37:44Z,ENTRY,G9Um8tCmZMSC4XqLmRs25MxpTrZ5pBx1MoHuH9AbcSpX,OKKZ / USDT,0,1.00174120622,100.0,control_no_momentum,,,380.48,score=0.00 momentum=0%,control
+2026-12-06T10:37:44Z,ENTRY,7oQf6sLrzzd4ViYFnfS171ZUogCmKxYirioxDWkcHvRd,MEMESTONK / SOL,0,0.000103554142496,100.0,control_no_momentum,,,380.48,score=0.00 momentum=7%,control
+2026-12-06T10:39:22Z,ENTRY,6cA32sWJUJtsU5QUiQGXXkam688cTjAfwjBikhRUyGn4,🐸土豪蛙 / SOL,0,4.49906431402e-11,100.0,control_no_momentum,,,380.48,score=0.00 momentum=-100%,control
