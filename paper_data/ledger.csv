@@ -22797,3 +22797,14 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-06T09:53:48Z,ENTRY,BLZszmu6HkFyD2rEM2jQY2ixPJqRmKPUQjPg8YKQb1sc,QAURA / SOL,0,6.4667768144e-05,100.0,control_no_momentum,,,380.48,score=0.00 momentum=8%,control
 2026-12-06T09:55:18Z,EXIT,5YWB3fAsJy3WVAqiUw3HBrLxDf2MhtymK6M1s2G3Ugsa,ELFONT / SOL,0,2.12447488223e-05,100.0,tp,-100.01,-100.01,380.48,exit_bar=2026-12-06T09:10:00Z,mom
 2026-12-06T09:56:42Z,ENTRY,9rdHtMzvxS1EFaP3r92GbagsbueLtLbrT5hTQjgHQEyZ,Buffett / SOL,0,1.10037293219e-05,100.0,research_failed,,,380.48,score=0.00 momentum=187%,mom
+2026-12-06T09:58:26Z,EXIT,2J9GL1j2Vn8v928eGD6d6fzn5KZXSnXEwnKR8Zksjmsv,GRAPES / SOL,0,6.7842427402e-06,100.0,timeout,-9.81,-9.81,380.48,exit_bar=2026-12-06T09:56:00Z,control
+2026-12-06T09:59:57Z,EXIT,G85GXteV4pK9cTasCzEvQoF75QSoAaPjhUtSk5ui438Y,Quantum AI / SOL,0,4.60787445921e-07,100.0,rug,-100.31,-100.31,380.48,exit_bar=2026-12-06T09:25:00Z,mom
+2026-12-06T10:01:27Z,ENTRY,DG2EruMawhF2frsPzBYi566Ca8ktDobw5DKD34ioizTQ,MEMESTONK / SOL,0,1.04278913947e-05,100.0,research_failed,,,380.48,score=0.00 momentum=63%,mom
+2026-12-06T10:02:58Z,ENTRY,DvPCo3r1aYpdqFXG8ME3CMELXX4pNATSLkFuvrEK9ACW,OKDT / USDT,0,1.02799977085,100.0,control_no_momentum,,,380.48,score=0.00 momentum=0%,control
+2026-12-06T10:04:29Z,ENTRY,F4VvZANE2g5FWHs74Z6LrCEXGHunDUpJBxiYsUSAgGCd,ZOGI / SOL,0,2.45609360428e-05,100.0,control_no_momentum,,,380.48,score=0.00 momentum=1%,control
+2026-12-06T10:04:29Z,ENTRY,FmFtmZsJaZtKQ4KoSrMNV2faM5QTyW2AgbXxWd89opqY,$BWIZ / SOL,0,2.84685315059e-05,100.0,control_no_momentum,,,380.48,score=0.00 momentum=0%,control
+2026-12-06T10:05:59Z,ENTRY,EuMMjiVd6tShzYJkKA1n3VKTM5MXZYJs8JbgxGqxTE2W,FACELESS / USDC,0,3.59379131834e-05,100.0,control_no_momentum,,,380.48,score=0.00 momentum=-0%,control
+2026-12-06T10:05:59Z,ENTRY,JD32iVLNzBLPuG2L4ocfDdsfR6eNvExHsDTXw47cysDK,ELFONT / SOL,0,2.4297899497e-05,100.0,control_no_momentum,,,380.48,score=0.00 momentum=-0%,control
+2026-12-06T10:07:30Z,FAILED,36KcEBqULE9YAR3xL2mdRE25478KPjY1fBd1aEnuQNUg,CHAROC / SOL,0,8.5981888153e-06,0,tx_failed,-0.5,,380.48,"buy reverted, tip lost",control
+2026-12-06T10:07:30Z,ENTRY,6DrCw2zpo62HFZJdhDt4i9Cw5yUNWqcjVtHz2VUSUUmb,Cally / SOL,0,1.51702974403e-05,100.0,control_no_momentum,,,380.48,score=0.00 momentum=7%,control
+2026-12-06T10:07:30Z,ENTRY,F1qnw8YTMBrc7orQwQze1DNaPCAsJnZ11UjMC2TW5kd6,kittylick / SOL,0,2.88749422016e-05,100.0,control_no_momentum,,,380.48,score=0.00 momentum=0%,control
