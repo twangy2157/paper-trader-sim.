@@ -22817,3 +22817,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-06T10:16:26Z,FAILED,8qJxFgyM78V4fV9K5keh1VaegWoiz3RFFjQi122MCetr,JUMP / SOL,0,1.42463993341e-05,0,tx_failed,-0.5,,380.48,"buy reverted, tip lost",control
 2026-12-06T10:16:26Z,ENTRY,EwLpqzmojbGMcBTrKdFFivsCzHmkA3XKxWH72KsN3bhu,OKKG / USDT,0,1.00673444799,100.0,control_no_momentum,,,380.48,score=0.00 momentum=0%,control
 2026-12-06T10:17:57Z,ENTRY,3m4fjdMdS8Sr9GFY7uBGQtzofyW9fsFwiWTQbBH5rQyS,黄仁勋 / SOL,0,1.37510119517e-05,100.0,research_failed,,,380.48,score=0.00 momentum=30%,mom
+2026-12-06T10:19:35Z,ENTRY,4kvZE46sVsy9Zo5TijS6jBkvWgtvxb6tvxvy4GsYMter,QAURA / SOL,0,6.94200604948e-05,100.0,control_no_momentum,,,380.48,score=0.00 momentum=9%,control
+2026-12-06T10:22:36Z,EXIT,BvGEnWJbcEGLdKxiJ96kDUPS1pn6i9nLJYDJbghx6J5A,SI / SOL,0,2.42686077505e-05,100.0,timeout,-4.63,-4.63,380.48,exit_bar=2026-12-06T10:21:00Z,control
+2026-12-06T10:24:14Z,EXIT,9dahk8SrFcRuyxZro346AR3F9KbHpyiwUhsmWE13MovP,uinhim / SOL,0,6.62723095603e-06,100.0,timeout,-9.94,-9.94,380.48,exit_bar=2026-12-06T10:22:00Z,control
+2026-12-06T10:25:38Z,ENTRY,2GnwZgeJbe7tmWdq8dZLNGdAh9Ln9PFQJ8X2USRkbGfd,クマ / SOL,0,2.41443918236e-05,100.0,research_failed,,,380.48,score=0.00 momentum=51%,mom
+2026-12-06T10:27:16Z,EXIT,315XEv9Sm7wwACqVpG6UN2dXwVdt8WMTebN6JCkDuxYz,FOMOCAT / SOL,0,9.92774541053e-06,100.0,honeypot,-101.0,-101.0,380.48,exit_bar=2026-12-06T10:25:00Z,control
