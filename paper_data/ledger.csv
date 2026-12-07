@@ -23198,3 +23198,15 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-07T08:26:22Z,ENTRY,4VwWQkVjr8rdk82sSvPq4UbZ7WtmnNVboATz1N21AHvw,BCH / SOL,0,0.000291095369923,100.0,research_failed,,,346.72,score=0.00 momentum=235%,mom
 2026-12-07T08:27:46Z,ENTRY,BWbe63hadHC8BXuUQzSXeCxjYpzr2rEhYwtEkpiRtrJa,BABYSWIFT / SOL,0,2.65032916195e-05,100.0,research_failed,,,346.72,score=0.00 momentum=93%,mom
 2026-12-07T08:29:18Z,ENTRY,EdAuG5MQk5dHoy6kDHzdAAcB75iraVKc9ckGhFytH4Aa,PONZI / SOL,0,7.35367668006e-07,100.0,control_no_momentum,,,346.72,score=0.00 momentum=-92%,control
+2026-12-07T08:30:49Z,ENTRY,q4p36PjMTtRzaaBzceH1hyPkjigZA1LsXcUJTHydxHV,ZEC / SOL,0,802.436669332,100.0,control_no_momentum,,,346.72,score=0.00 momentum=0%,control
+2026-12-07T08:30:49Z,ENTRY,GJNaMDc7vUAUx8AsaxNJEo2kkK1cNk7wdeND8tfeYAvs,NEX Ai / SOL,0,2.56148422744e-05,100.0,research_failed,,,346.72,score=0.00 momentum=162%,mom
+2026-12-07T08:30:49Z,ENTRY,48QjXzzBo7Zsjj4di5WT4JBR2cFWdP8sRVwRVHqsCh3q,GOON / SOL,0,2.26756132867e-05,100.0,control_no_momentum,,,346.72,score=0.00 momentum=-0%,control
+2026-12-07T08:32:27Z,FAILED,7iySvM6PuBE4fkxHXBgjA7CG3XArmGXWZsE75vmzv1X1,Popdog / SOL,0,2.55368442278e-05,0,tx_failed,-0.5,,346.72,"buy reverted, tip lost",mom
+2026-12-07T08:33:59Z,ENTRY,8sCYjSNUNGrYhB56ftXGSb9Hda7EDZmUB4Qr4qsB3zcQ,FARADAY / SOL,0,2.56904178108e-05,100.0,research_failed,,,346.72,score=0.00 momentum=22%,mom
+2026-12-07T08:33:59Z,FAILED,6hCeG9zSEMGLgrVWJFW44Wp9FSPECAK53RXyqtoqTKiS,POPDOG / SOL,0,2.36075291689e-05,0,tx_failed,-0.5,,346.72,"buy reverted, tip lost",mom
+2026-12-07T08:35:30Z,ENTRY,8gzfhYvjDBQN9zby1cWy9wV7AT4x3fkR1rCnUNVJvHoG,OKKD / USDT,0,1.02450858757,100.0,control_no_momentum,,,346.72,score=0.00 momentum=0%,control
+2026-12-07T08:35:30Z,ENTRY,4qepx6ccWPRSGADUJtQpoWXt1AkrWtZbvs1jdPh3McaS,POPDOG / SOL,0,0.000114712299676,100.0,research_failed,,,346.72,score=0.00 momentum=190%,mom
+2026-12-07T08:35:30Z,ENTRY,757YgJPTaKUFKV4CLD639xvERTJGBjazAAPriVUBGdkj,OKKD / SOL,0,0.000339072920894,100.0,research_failed,,,346.72,score=0.00 momentum=189%,mom
+2026-12-07T08:38:33Z,ENTRY,5ou1wsHpCSVME8nd6ekjgYAWowFYTY94NyZ8a7f9PRXz,Popdog / SOL,0,4.83046877859e-05,100.0,research_failed,,,346.72,score=0.00 momentum=203%,mom
+2026-12-07T08:38:33Z,ENTRY,BYLGTQFDjeyLttnbf9cYz4rGpyvZ1wVUJSMxbxQ3ZbN3,ACR / SOL,0,6.92061598455e-05,100.0,control_no_momentum,,,346.72,score=0.00 momentum=7%,control
+2026-12-07T08:40:12Z,FAILED,5cLxtrvaDuYjjk9eH8tePiV5ZhL8wqJteDXduFMtUeeB,BTC / SOL,0,2.69708754266e-05,0,tx_failed,-0.5,,346.72,"buy reverted, tip lost",mom
