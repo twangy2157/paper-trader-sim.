@@ -23305,3 +23305,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-07T10:30:18Z,ENTRY,ESMt5r6hbEcWAtmQjT8r545W4P7QN6Xte4B9VRJqwYJM,ZEC / SOL,0,2.42717018154e-05,100.0,control_no_momentum,,,346.72,score=0.00 momentum=-3%,control
 2026-12-07T10:36:23Z,EXIT,7zoLquh6kSAk1D99RVmdYaMsGbhrxqbJNCFYN8DUTW2L,SHEEP / SOL,0,2.50241324743e-05,100.0,timeout,-4.09,-4.09,346.72,exit_bar=2026-12-07T10:34:00Z,mom
 2026-12-07T10:37:48Z,EXIT,2B8XTRYSBcZ1A16J9JdXV7gYsSF4CWUVTTxTdPgyp36g,Smug / SOL,0,1.08063842852e-05,100.0,rug,-100.02,-100.02,346.72,exit_bar=2026-12-07T10:36:00Z,mom
+2026-12-07T10:39:33Z,ENTRY,LLLf8YhgBTJyqA7UgXtYQ6edvohQNeRwrHrLri9ftFX,ZEC / SOL,0,853.571030198,100.0,control_no_momentum,,,346.72,score=0.00 momentum=0%,control
+2026-12-07T10:41:12Z,EXIT,9ZRAYe2rcoZj4wBpthpGdqRpqVhrAuMEZvWRpCx3G9fr,CHIMP / SOL,0,3.09720410959e-05,100.0,timeout,-4.57,-4.57,346.72,exit_bar=2026-12-07T10:40:00Z,mom
+2026-12-07T10:42:29Z,ENTRY,FbL4eYJVQrwHc8B7x8z5N57yJvemJXKF8JPicKxJqaYA,scam / SOL,0,8.26992783496e-06,100.0,control_no_momentum,,,346.72,score=0.00 momentum=0%,control
+2026-12-07T10:45:24Z,FAILED,EMtcPMCCb3rmFmNV5vBD1uTfTujGXh3tvxZY1XLv5REf,QBTC / SOL,0,2.17025177208e-06,0,tx_failed,-0.5,,346.72,"buy reverted, tip lost",control
+2026-12-07T10:46:49Z,ENTRY,3LdPvCgCXPfMmiUjboJvF1xkVJS8zE79L75Mvvitu3ku,fsip / SOL,0,8.65539972688e-06,100.0,control_no_momentum,,,346.72,score=0.00 momentum=0%,control
+2026-12-07T10:48:27Z,ENTRY,2ZidE7mJKdqoCszq7Xqfhjn1UfqqhqrJQXheQvWXNPAG,LAURA / SOL,0,3.00039563736e-05,100.0,research_failed,,,346.72,score=0.00 momentum=136%,mom
