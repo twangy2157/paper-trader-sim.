@@ -23188,3 +23188,13 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-07T08:16:59Z,ENTRY,53Ar2erXZSTngJmBjkiVkc313hYwKkb1MqwfJjy6Lyuz,OKKD / USDT,0,1.0237745795,100.0,control_no_momentum,,,346.72,score=0.00 momentum=0%,control
 2026-12-07T08:18:30Z,ENTRY,HeWK3qZpvjrJ8Qvz37CN7pB7a7KLeL66tr64c39yLknT,Warren / SOL,0,4.1967665367e-05,100.0,research_failed,,,346.72,score=0.00 momentum=42%,mom
 2026-12-07T08:18:30Z,ENTRY,3u4TH39LoXxtr94ZHxxr8whcQaersUM4tykin5YpDXLm,OKKD / SOL,0,0.000345414835554,100.0,research_failed,,,346.72,score=0.00 momentum=333%,mom
+2026-12-07T08:20:15Z,ENTRY,3qzPNxv1o9S18p4sCqvgKQBjp7ak6T7V5Fd63ApggBun,Sgf / SOL,0,2.30849464913e-05,100.0,research_failed,,,346.72,score=0.00 momentum=62%,mom
+2026-12-07T08:21:40Z,ENTRY,5gyHtPXFekvg9BvbjRjTqH78ZJPqD7tve6NdoXgp927v,444⁵ / SOL,0,1.13657522029e-05,100.0,research_failed,,,346.72,score=0.00 momentum=20%,mom
+2026-12-07T08:21:40Z,ENTRY,DGy23CUesPAa77h696AdrW5QzZmCt8jBgDjZtuWXPDSh,JSN / SOL,0,7.06481276653e-06,100.0,research_failed,,,346.72,score=0.00 momentum=38%,mom
+2026-12-07T08:23:19Z,ENTRY,7Di1wX6zvNizRXXBvu2KWSxAD987xxMoXjhF1NLJBGpG,FMUSK / SOL,0,2.40152191093e-05,100.0,research_failed,,,346.72,score=0.00 momentum=98%,mom
+2026-12-07T08:24:43Z,FAILED,2Lt1MQKCEySV8aHoieNZGb8woHfGeqPHB26woDTFy9Uu,JENSEN / SOL,0,1.71777589635e-05,0,tx_failed,-0.5,,346.72,"buy reverted, tip lost",mom
+2026-12-07T08:24:43Z,ENTRY,JBuFW5KQ4qEjwvzUUi61jhX7JpLsMsBkbjffG2Va6yH6,MEME / SOL,0,2.21399447329e-06,100.0,control_no_momentum,,,346.72,score=0.00 momentum=9%,control
+2026-12-07T08:26:22Z,ENTRY,9B2AzEQ2WwUUNQ83kdAGmM8vtQWGC8htjxjp9cxJ1mru,OKDT / USDT,0,1.03358860812,100.0,control_no_momentum,,,346.72,score=0.00 momentum=0%,control
+2026-12-07T08:26:22Z,ENTRY,4VwWQkVjr8rdk82sSvPq4UbZ7WtmnNVboATz1N21AHvw,BCH / SOL,0,0.000291095369923,100.0,research_failed,,,346.72,score=0.00 momentum=235%,mom
+2026-12-07T08:27:46Z,ENTRY,BWbe63hadHC8BXuUQzSXeCxjYpzr2rEhYwtEkpiRtrJa,BABYSWIFT / SOL,0,2.65032916195e-05,100.0,research_failed,,,346.72,score=0.00 momentum=93%,mom
+2026-12-07T08:29:18Z,ENTRY,EdAuG5MQk5dHoy6kDHzdAAcB75iraVKc9ckGhFytH4Aa,PONZI / SOL,0,7.35367668006e-07,100.0,control_no_momentum,,,346.72,score=0.00 momentum=-92%,control
