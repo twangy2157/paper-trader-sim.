@@ -23335,3 +23335,10 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-07T11:15:46Z,ENTRY,KebhGaRRS7H2G19QBPyVnK1WQjbVt1aiGA7uwr2cXuK,Christmas / SOL,0,2.01291749617e-05,100.0,research_failed,,,346.72,score=0.00 momentum=44%,mom
 2026-12-07T11:17:17Z,ENTRY,6pw8FhA1GP5vAazGXWTLd446r6o1YEDBQ65RfybAsFbE,thanos / SOL,0,7.92936680766e-06,100.0,control_no_momentum,,,346.72,score=0.00 momentum=-1%,control
 2026-12-07T11:18:42Z,ENTRY,8twmzGoqvYvCM56AvqNGp5vg5xT5ik1GdQn7j9szFooi,Nihilism / SOL,0,2.47193084649e-05,100.0,control_no_momentum,,,346.72,score=0.00 momentum=-3%,control
+2026-12-07T11:21:51Z,EXIT,BBbLjEz4iQj4MptTjxJN9f9Y4tcsVJxxYzNn516e5ebU,STC / SOL,0,4.71167912136e-06,100.0,rug,-100.02,-100.02,346.72,exit_bar=2026-12-07T11:20:00Z,control
+2026-12-07T11:21:51Z,FAILED,6PBFsX1zBF4RsbWdjt3EzMfF9mgDi3ByZSJQwuHqJwun,PUMPFROG / SOL,0,1.75388651889e-05,0,tx_failed,-0.5,,346.72,"buy reverted, tip lost",mom
+2026-12-07T11:23:29Z,ENTRY,8kPTKMnMs2DXNE5DDc2yZ7jzLmx1AySLAU9uhexqXX9y,MAYHEM / USDC,0,8.39779129995e-06,100.0,control_no_momentum,,,346.72,score=0.00 momentum=0%,control
+2026-12-07T11:26:25Z,ENTRY,7AMa7Yrv4kJ1P8huwmPZU7ocnbCVSpCrSRaG7u5Xg82n,MAYHEM / USDC,0,8.50146930737e-06,100.0,control_no_momentum,,,346.72,score=0.00 momentum=0%,control
+2026-12-07T11:27:49Z,ENTRY,EKR1iMFwhE3dafQKVSbe28Ud2kCuPP9yarKZSFcigU3L,SpaceX / SOL,0,3.98653668876e-05,100.0,research_failed,,,346.72,score=0.00 momentum=30%,mom
+2026-12-07T11:27:49Z,ENTRY,9y7gyRcCNqhomGemFG3AH7v66rUu5pSiA9dZErex6LcR,Ollie / SPCX,0,1.0243269945e-05,100.0,research_failed,,,346.72,score=0.00 momentum=10%,mom
+2026-12-07T11:30:59Z,ENTRY,5UeQzPRvwuUu33A6Hs4F8kpkoBE4AtUTuXrH7kQvSpvu,UBF / SOL,0,6.85296605101e-05,100.0,control_no_momentum,,,346.72,score=0.00 momentum=6%,control
