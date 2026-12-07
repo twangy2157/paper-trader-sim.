@@ -23311,3 +23311,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-07T10:45:24Z,FAILED,EMtcPMCCb3rmFmNV5vBD1uTfTujGXh3tvxZY1XLv5REf,QBTC / SOL,0,2.17025177208e-06,0,tx_failed,-0.5,,346.72,"buy reverted, tip lost",control
 2026-12-07T10:46:49Z,ENTRY,3LdPvCgCXPfMmiUjboJvF1xkVJS8zE79L75Mvvitu3ku,fsip / SOL,0,8.65539972688e-06,100.0,control_no_momentum,,,346.72,score=0.00 momentum=0%,control
 2026-12-07T10:48:27Z,ENTRY,2ZidE7mJKdqoCszq7Xqfhjn1UfqqhqrJQXheQvWXNPAG,LAURA / SOL,0,3.00039563736e-05,100.0,research_failed,,,346.72,score=0.00 momentum=136%,mom
+2026-12-07T10:50:06Z,ENTRY,D1ZbKk3y9VxjysoLaEZ4CzA2M9kh4fJkjS1tfwQBPn8n,BITCOINER / SOL,0,2.42531718917e-05,100.0,research_failed,,,346.72,score=0.00 momentum=318%,mom
+2026-12-07T10:51:30Z,ENTRY,5F8Fjnbynhthz7pLVGFykjeW2wsANQbx2YNbApGXkXCh,Smug / SOL,0,8.20014427262e-10,100.0,control_no_momentum,,,346.72,score=0.00 momentum=-100%,control
+2026-12-07T10:54:33Z,FAILED,HtyzMSQjX4zstXMe7uKQfGBQr6bKtZqpWK4NP3Sp2tBT,JENSEN / SOL,0,1.91792962695e-05,0,tx_failed,-0.5,,346.72,"buy reverted, tip lost",control
+2026-12-07T10:56:04Z,ENTRY,FQkMFNRxZik4nY2zi8MtEunyrZCmp5p3at3XY2atcjoi,T37 / SOL,0,4.74071076325e-05,100.0,control_no_momentum,,,346.72,score=0.00 momentum=-17%,control
+2026-12-07T10:57:29Z,ENTRY,2hp5B4udSKNh9Pm9KqvkQBRQkXAMgk7BdkCPfbzEK982,T37 / SOL,0,9.69381284355e-05,100.0,research_failed,,,346.72,score=0.00 momentum=95%,mom
+2026-12-07T10:59:01Z,EXIT,6XBYZTGMVRbn9F8jAhZUxy4k5PLmB2HTTxgMZXVZZvcn,MONERO / USDC,0,321.216307629,100.0,honeypot,-101.0,-101.0,346.72,exit_bar=2026-12-07T10:57:00Z,control
