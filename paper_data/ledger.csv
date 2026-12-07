@@ -23076,3 +23076,13 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-07T00:06:59Z,ENTRY,J3MAHdML99jBKPdwFhXDCYbYcytaxtK228vFYmCNAmsm,Inupixel / SOL,0,9.29387859333e-06,100.0,control_no_momentum,,,346.72,score=0.00 momentum=0%,control
 2026-12-07T00:08:30Z,ENTRY,29b61FfPaRdizKXapVv6NaEhkqLg5Gq5ma5mB5cSJgvq,Lostsock / SOL,0,1.99052913524e-05,100.0,research_failed,,,346.72,score=0.00 momentum=59%,mom
 2026-12-07T00:10:09Z,EXIT,AitjCV1suTUhMaQ5SanfmQsE14R1jNJY4NSMTAjxqtTE,SAT / WBTC,0,2.58974142156e-05,100.0,sl,-32.89,-32.89,346.72,exit_bar=2026-12-06T23:17:00Z,control
+2026-12-07T00:11:41Z,ENTRY,AjX9NaHkFZZat8F5BMmVcQnmifiA6v9vmKZDJZioPfLh,USAR / SOL,0,0.0328547642915,100.0,control_no_momentum,,,346.72,score=0.00 momentum=1%,control
+2026-12-07T00:13:19Z,EXIT,7WpbAyBZf8bPUkP7FbxPZ2xmPjtExQp164oj71kjUVbh,CLAV / SOL,0,1.22488736971e-05,100.0,timeout,-29.26,-29.26,346.72,exit_bar=2026-12-07T00:11:00Z,mom
+2026-12-07T00:14:43Z,ENTRY,4eWfB1Z6JtLpfdUf8Lpf8nwoBmunpdjhAqKWYjrWR7JX,$CRIP / SOL,0,2.02446730808e-05,100.0,control_no_momentum,,,346.72,score=0.00 momentum=-17%,control
+2026-12-07T00:14:43Z,ENTRY,BTo41RX1nuhLtjtEFwFqBFezk19bEZ96FAt8NTYNzUBs,Trump / SOL,0,1.15344318003e-05,100.0,control_no_momentum,,,346.72,score=0.00 momentum=-0%,control
+2026-12-07T00:14:43Z,ENTRY,5sEHDeY3uXuaMWHzT8kNomBFRVnZSTSuPbjcw22YDxAs,SWEATFEUD / USDC,0,0.000559939188219,100.0,research_failed,,,346.72,score=0.00 momentum=18%,mom
+2026-12-07T00:17:47Z,ENTRY,95tEPLTsCS3UoAaKWZHRXheELxbn31p1yETzHjYb92DN,Tempura / SOL,0,3.15993281148e-05,100.0,control_no_momentum,,,346.72,score=0.00 momentum=7%,control
+2026-12-07T00:17:47Z,ENTRY,HBsi7pwxyYgNsQgcHpUukL1TtZhU7t7NCB1azoxxxyF4,LAURA / SOL,0,7.04375466222e-05,100.0,control_no_momentum,,,346.72,score=0.00 momentum=8%,control
+2026-12-07T00:19:18Z,EXIT,BxkCh7QHJZs3NBsy57aq44zmccsorXR9f2szij25jEpi,USAID / SOL,0,2.11316873294e-05,100.0,rug,-100.02,-100.02,346.72,exit_bar=2026-12-07T00:17:00Z,mom
+2026-12-07T00:20:42Z,FAILED,MM52PwP32LJ2iGnJKyfmmcnXbKm91WCynGtXjdtSb8u,275X / SOL,0,1.82818299509e-05,0,tx_failed,-0.5,,346.72,"buy reverted, tip lost",mom
+2026-12-07T00:20:42Z,ENTRY,AxdoA6qArMbj12ZmopPFDcRAUcZS52MYP4SQ7gzTopiB,$juang / SOL,0,6.69759213802e-06,100.0,control_no_momentum,,,346.72,score=0.00 momentum=0%,control
