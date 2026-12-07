@@ -23412,3 +23412,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-07T13:03:59Z,ENTRY,2UmPgf12p8TWWjM3n9XaqNVpYqRYLtGcsck5PxFTv18V,SOLCRAFT / SOL,0,2.51979006486e-05,100.0,research_failed,,,346.72,score=0.00 momentum=51%,mom
 2026-12-07T13:05:30Z,ENTRY,7tb2bqy2B8RHLGBEEwAteArnb9yjwNeQLwPBdkKNSsSu,ACR / SOL,0,0.000359052706042,100.0,research_failed,,,346.72,score=0.00 momentum=276%,mom
 2026-12-07T13:07:09Z,ENTRY,4nJ9pvqn4zKnwXS4NQqkFTWWhSJzC496eBFyLftLDC7f,SEE / SOL,0,8.15741693018e-06,100.0,control_no_momentum,,,346.72,score=0.00 momentum=-62%,control
+2026-12-07T13:08:40Z,FAILED,85T28EQuB9v9ovN4izPAaSrJT5rDa8AxtuApyz6jpH92,WOJAKIFY / SOL,0,6.57742938902e-05,0,tx_failed,-0.5,,346.72,"buy reverted, tip lost",control
+2026-12-07T13:10:19Z,EXIT,7MJxjyzDjiSCgH99fPRc7ua8f7gpS1B5PzkZCYaC5Wun,AINEX / SOL,0,0.000123904481316,100.0,timeout,33.44,33.44,346.72,exit_bar=2026-12-07T13:08:00Z,mom
+2026-12-07T13:11:43Z,EXIT,Aja4UJCTRsWXgg1aqkAYKgYPoT9SYWxASQGVZWvJcXXa,Warren / SOL,0,7.37207923846e-05,100.0,tp,90.15,90.15,346.72,exit_bar=2026-12-07T12:40:00Z,mom
+2026-12-07T13:14:46Z,FAILED,6BmccjA2fasFpr9nMof8GhP3tjYrkh99xwwuCB5hmRDo,Jesus / SOL,0,1.3136174907e-05,0,tx_failed,-0.5,,346.72,"buy reverted, tip lost",mom
+2026-12-07T13:16:18Z,EXIT,7xgu2dWVg73Z52ad3tMwBegdujkqUSq4S6tDFMmiC7qq,USAID / SOL,0,3.95782746807e-05,100.0,tp,-100.01,-100.01,346.72,exit_bar=2026-12-07T12:40:00Z,mom
