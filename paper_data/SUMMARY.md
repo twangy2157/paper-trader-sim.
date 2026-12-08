@@ -2,7 +2,7 @@
 
 SIMULATION ONLY. No real trades.
 
-Updated 2026-12-08T02:26:56Z. Bankroll cash (research-selected trades): 346.7171027288113. Open positions: 18. Pools on watchlist: 30.
+Updated 2026-12-08T02:37:31Z. Bankroll cash (research-selected trades): 346.7171027288113. Open positions: 24. Pools on watchlist: 21.
 
 | group | n | win | avg | CI | P&L $ |
 |---|---|---|---|---|---|
@@ -25,19 +25,19 @@ What-if exit rules on the SAME trades. Cells: avg return (trades, win rate).
 
 Verdict: NOT ENOUGH DATA (need 30+ closed filter=1 trades and a CI above zero before believing anything).
 
-Pools seen: 146639. Outcomes:
+Pools seen: 146669. Outcomes:
 
-- missed_window: 92945
-- low_liquidity: 26296
+- missed_window: 92953
+- low_liquidity: 26312
 - proven_liquidity_gone: 12485
-- no_momentum: 5686
-- research_failed: 4867
+- no_momentum: 5688
+- research_failed: 4870
 - simulated failed buy: 1950
 - proven_low_volume: 1878
 - proven_price_collapsed_or_parabolic: 200
 - proven: 168
 - proven_no_uptrend: 81
-- dip: 54
+- dip: 55
 - research_passed: 29
 
 Warning: 1201 judged pools had an unreadable mint/freeze value. Check mint_raw / freeze_raw in candidates.csv; the parsing may need fixing.

@@ -23451,3 +23451,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-08T02:21:47Z,FAILED,2bjDAHMy4na7NoAjqLQVeGCQwJaSDaBduAvP58mgBfwU,farter / SOL,0,1.74864629335e-05,0,tx_failed,-0.5,,346.72,"buy reverted, tip lost",dip
 2026-12-08T02:21:47Z,ENTRY,9s7ydLSLQic15p7QcEmib8zihLvRTpfKx9AAWTAtSZoy,FMUSK / SOL,0,2.38104996577e-05,100.0,research_failed,,,346.72,score=0.00 momentum=96%,mom
 2026-12-08T02:23:18Z,ENTRY,AVzNzvCm1RGSiLvxjYbKupQmFuXkHQZvVXuVJawGHq2x,HI / SOL,0,2.82225830367e-05,100.0,research_failed,,,346.72,score=0.00 momentum=128%,mom
+2026-12-08T02:27:50Z,ENTRY,Fg2Cgk5SCuJQYabGCnRU8S7p5iQyAZnpwSoq4PJnFcpQ,Callout / SOL,0,9.73814176584e-06,100.0,research_failed,,,346.72,score=0.00 momentum=46%,mom
+2026-12-08T02:29:28Z,ENTRY,2RbrTeBq1bAm7r55nNrax4zYDWoD9xzL9s1LANBDoWHd,BITCOINER / SOL,0,5.26374484215e-05,100.0,control_no_momentum,,,346.72,score=0.00 momentum=-5%,control
+2026-12-08T02:32:30Z,ENTRY,89AHNEGaqN1T8nkuDh7iuUu7VD2JtXAQGmzrTKTdKE7L,ballhog / SOL,0,4.92547341021e-05,100.0,research_failed,,,346.72,score=0.00 momentum=18%,mom
+2026-12-08T02:34:00Z,ENTRY,CghVxvYV3LPY13aVyVujE8gKoLQfibGR27g5QnGLajnR,GRINDOOR / SOL,0,0.000275964691647,100.0,dip_after_drop,,,346.72,score=0.00 momentum=-20%,dip
+2026-12-08T02:36:48Z,ENTRY,FNVx25nsTADWw1uUjDrKzhQjS664JEpjuY5UYE21kzMb,SOL / USDC,0,7.30355453839e-06,100.0,control_no_momentum,,,346.72,score=0.00 momentum=0%,control
+2026-12-08T02:36:48Z,ENTRY,AbLSU4J6QXBrQDokXuniG5vo7ZRR551T6g2Wf9kVcRA9,Poppy / SOL,0,0.0028992225141,100.0,research_failed,,,346.72,score=0.00 momentum=87%,mom
