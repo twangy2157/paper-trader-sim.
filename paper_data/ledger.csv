@@ -23899,3 +23899,12 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-08T22:43:31Z,ENTRY,7YejBXzcva6doY7UvYorKb3Twf7Ydg8RpMJAthuXvZZ6,INU / SOL,0,7.60665350125e-06,100.0,research_failed,,,311.72,score=0.00 momentum=22%,mom
 2026-12-08T22:45:09Z,EXIT,3nnWR8mbc5n2KVd94tEcnNZySWpoiWbtyGbvG5ni6XbF,gm / PUMP,0,9.16328447476e-06,100.0,sl,-38.47,-38.47,311.72,exit_bar=2026-12-08T21:58:00Z,mom
 2026-12-08T22:46:33Z,ENTRY,39JtPMXxSEr4HWk9WTum74KX4eukotisxz8T3JNQgscw,Tailed / SOL,0,0.000180215696763,100.0,research_failed,,,311.72,score=0.00 momentum=43%,mom
+2026-12-08T22:48:18Z,EXIT,DGfsUNrR19yXhqfDEwh8M4fpSj7o5Q3gMWrnY1RpTotJ,Forbes / SOL,0,3.42511066444e-05,100.0,timeout,-26.29,-26.29,311.72,exit_bar=2026-12-08T22:46:00Z,mom
+2026-12-08T22:49:42Z,ENTRY,9zVAV6MpBF8xgs3NCuEyV8ZZQYQNVE7rH3g33V2qrj1y,CANOE / SOL,0,1.01622227871e-07,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-99%,control
+2026-12-08T22:49:42Z,ENTRY,DG7jB663FVxUFuQQt1KToWw3FcbRpVACvpU1ReFijmuP,Tailed / SOL,0,2.39002237782e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=0%,control
+2026-12-08T22:51:20Z,EXIT,4s8a3VsK8d9kpULifnns8cWKf6T66vqnSz9WDzt6MzXS,V33X / SOL,0,1.36519526896e-05,100.0,timeout,-8.56,-8.56,311.72,exit_bar=2026-12-08T22:49:00Z,control
+2026-12-08T22:52:45Z,ENTRY,E7g8AwiqLwE6QdsDxUgXer7TC5QiYkwoRjCtm5GYHNTM,RUMORS / WBTC,0,4.72302985126e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-1%,control
+2026-12-08T22:52:45Z,ENTRY,99pga9TSySivcz55LT6NDmWRw2XmFPBhkyNtW9MiydLM,Jerkbot / SOL,0,1.72783033479e-05,100.0,research_failed,,,311.72,score=0.00 momentum=19%,mom
+2026-12-08T22:52:45Z,ENTRY,7EmKCKRmUpGP189BvQfNrXgNGPtsbZZUkH337ZqBTDvS,Tailed / SOL,0,2.3728169621e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=0%,control
+2026-12-08T22:54:23Z,EXIT,C5Zmbd6rQNNtAhNFB14Bo3F6pw6CssoVTrVntsrHH1aS,401K9 / SOL,0,2.44683252113e-05,100.0,timeout,-7.47,-7.47,311.72,exit_bar=2026-12-08T22:52:00Z,control
+2026-12-08T22:55:47Z,ENTRY,2P9rmSD9DepoQMqiME4sYE4rg2ixyTxsMjiNkCjy5Y1D,RUMORS / SOL,0,3.63067034549e-05,100.0,research_failed,,,311.72,score=0.00 momentum=265%,mom
