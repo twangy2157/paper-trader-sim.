@@ -23817,3 +23817,12 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-08T20:44:30Z,FAILED,4YV5rjVp38Y1byZCPhGDZP7Q2VGj6mhSgdfU3Soca3PH,MIM / SOL,0,3.23358184652e-05,0,tx_failed,-0.5,,311.72,"buy reverted, tip lost",mom
 2026-12-08T20:46:08Z,EXIT,2bKqVipbW4pct3w8UXF9n3nqcCss9ofrdBTrwTpm8qZa,cepsey / SOL,0,1.94712420601e-05,100.0,tp,-100.01,-100.01,311.72,exit_bar=2026-12-08T20:26:00Z,mom
 2026-12-08T20:47:32Z,ENTRY,2FoWvGMHtchRQoa7JNLBokuevHdiBsnF6VV2PEZh8Nmq,英伟达 / SOL,0,1.4453744225e-05,100.0,research_failed,,,311.72,score=0.00 momentum=41%,mom
+2026-12-08T20:50:43Z,ENTRY,74JAyQ3iHjVNzFVfjN4CsmR2vn1B79JvHXUrVrWVjbJW,z0 / SOL,0,0.000253297173909,100.0,research_failed,,,311.72,score=0.00 momentum=298%,mom
+2026-12-08T20:52:21Z,ENTRY,5C52kfQ1kPkB8dq9HxnHzxfAS3QLxqchFdMUbWuNiyq,MCDS / SOL,0,7.12159859591e-06,100.0,control_no_momentum,,,311.72,score=0.00 momentum=0%,control
+2026-12-08T20:53:45Z,ENTRY,FbRbWcjhRcksCFwvDgrST6kwKY5GswEw9dgHr83StW5S,SQUIRM / SOL,0,0.00103320170322,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-0%,control
+2026-12-08T20:53:45Z,FAILED,9dJkqJ5MV8HrZgWLFCyJeDW8bFfstEfnrQqyqkGvGc6b,INU / SOL,0,5.1828654956e-05,0,tx_failed,-0.5,,311.72,"buy reverted, tip lost",mom
+2026-12-08T20:55:17Z,EXIT,XSAp46cwmraFg2AHoZww64vvjpjt37FYF1zHagNG1Ez,LIANG / SOL,0,4.64289728132e-12,100.0,rug,-101.0,-101.0,311.72,exit_bar=2026-12-08T19:53:00Z,mom
+2026-12-08T20:58:19Z,FAILED,5gsJEjsQZjVo2iZygpS7w9u8Yx2SLog2ttkKpPaz6LYL,fg / SOL,0,6.58672360628e-06,0,tx_failed,-0.5,,311.72,"buy reverted, tip lost",mom
+2026-12-08T20:59:44Z,EXIT,Dj8MxGAduVY5dFmkKXKypHbVHaHd4gE9xfkLDT6eD9GR,LEAN / SOL,0,1.65201438956e-05,100.0,timeout,-4.59,-4.59,311.72,exit_bar=2026-12-08T20:58:00Z,mom
+2026-12-08T20:59:44Z,FAILED,9gWaJ6dexh9KyFaZWazqpMmjz2DbkLcAg3YwEUp24nCH,SHILLCAT / SOL,0,0.000599314209936,0,tx_failed,-0.5,,311.72,"buy reverted, tip lost",control
+2026-12-08T20:59:44Z,ENTRY,7FzmeXN8upbuS7PH77M4BVmbhZDAhbbxHJ3dZDvpZVhj,Tamtry / SOL,0,2.85221083878e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=5%,control
