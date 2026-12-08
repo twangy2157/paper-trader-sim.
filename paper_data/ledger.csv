@@ -23922,3 +23922,6 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-08T23:23:30Z,ENTRY,FkAJYt6oagMNAx6hyXjLztCtY1ZtyM3Jinu7XJcHgw7L,INU / SOL,0,1.49493559937e-05,100.0,research_failed,,,311.72,score=0.00 momentum=41%,mom
 2026-12-08T23:26:32Z,FAILED,EhKdZok3WYLhGH7qvFngJ8CepQ1DVsBYCg1878SemUDd,BELIEVE / SOL,0,5.79445415227e-06,0,tx_failed,-0.5,,311.72,"buy reverted, tip lost",control
 2026-12-08T23:26:32Z,ENTRY,5r9UjWY5i5mzgQx4KSPvXrQA7ZBvVkkEFBoe5LBYpZU9,Cepsey / SOL,0,6.27566525136e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=0%,control
+2026-12-08T23:31:05Z,ENTRY,GoQMDVcJ684dGsmXqGV99SQFNpsWmPC7eNjDiiu5d6TB,BP / SOL,0,2.23758137033e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=1%,control
+2026-12-08T23:32:29Z,EXIT,DAL9kSBxbZUSiR34LaWbN9fiVs3UyKTGLX8hqHUMt2Eq,RUMORS / SOL,0,0.000252854524319,100.0,rug,-100.02,-100.02,311.72,exit_bar=2026-12-08T23:31:00Z,control
+2026-12-08T23:36:48Z,ENTRY,4Uvd6crn1AKLKPp1Vx56ZfNFkKhPmbXX3kvcgmaQT3k4,Pois / SOL,0,1.50227886134e-05,100.0,research_failed,,,311.72,score=0.00 momentum=274%,mom
