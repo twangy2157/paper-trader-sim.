@@ -23752,3 +23752,11 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-08T19:08:27Z,ENTRY,GpDJSbyEesy7AxjeV5M9Ez1oeN6CqABweVFVjH8Gv3SH,ACR / SOL,0,4.92216470263e-07,100.0,research_failed,,,246.72,score=0.00 momentum=20%,mom
 2026-12-08T19:13:09Z,ENTRY,3UNBGWfaEZkrbJCwsFPDxbtaQ1ErwJQpZLc28EfoCrnp,Fox / SOL,0,1.3476646028e-05,100.0,control_no_momentum,,,246.72,score=0.00 momentum=0%,control
 2026-12-08T19:13:09Z,ENTRY,BW9tiGcySyJY9AL7C5hJKPaaqgphjtKe6X5AHJYQTTUJ,QI / SOL,0,2.29212500155e-05,100.0,control_no_momentum,,,246.72,score=0.00 momentum=-5%,control
+2026-12-08T19:14:40Z,ENTRY,UEWaryZLK8nbHd3dHNRmco5BJpm2VA7xkaYbqJB837Z,Poppy / SOL,0,2.3773992592e-05,100.0,control_no_momentum,,,246.72,score=0.00 momentum=-17%,control
+2026-12-08T19:14:40Z,ENTRY,7camvYanZoJmMSYaRjbwVCNcmwqwxMgbf1GynHiCkZ4r,Etchy10 / WBTC,0,9.26892797491e-06,100.0,control_no_momentum,,,246.72,score=0.00 momentum=4%,control
+2026-12-08T19:17:42Z,EXIT,6vb3TdvVdZgaArUV346CbkSyYPUrUhkGGfnaPoZYcD2N,Tamtry / SOL,0,7.82138423362e-05,100.0,timeout,8.12,8.12,246.72,exit_bar=2026-12-08T19:16:00Z,control
+2026-12-08T19:17:42Z,ENTRY,2CYvow7Ta8nZanV3dGvauzQoRH5foZK3hTCVirhkn64b,FIGHT / SOL,0,2.73353242842e-05,100.0,control_no_momentum,,,246.72,score=0.00 momentum=4%,control
+2026-12-08T19:19:21Z,EXIT,Be1neGS2VAGZnr2SeN3uXhxLNmRBtnDdod1N9Lzx8Z79,QRL / SOL,0,6.5732526187e-10,100.0,rug,-101.0,-101.0,246.72,exit_bar=2026-12-08T18:21:00Z,control
+2026-12-08T19:20:45Z,ENTRY,4bdUMfMKDbw4L5LbQvxt192kkgHbiavcG6dz973GTjjS,SATOSHI / WBTC,0,1.5093145525e-05,100.0,research_failed,,,246.72,score=0.00 momentum=213%,mom
+2026-12-08T19:22:24Z,EXIT,F5TxR7Y3a8zNeUQ55n8wnQGCwoDwJ6JMaHsW36XV9Eh6,XDC / USDC,0,0.026075456406,100.0,timeout,-5.75,-5.75,246.72,exit_bar=2026-12-08T19:20:00Z,control
+2026-12-08T19:23:48Z,EXIT,3CgPhFtgJFLmfL42pEsdFP5WkcfEsDFej6CTTK96xiZt,Shitcoin / SOL,0,3.93884097955e-11,100.0,rug,-101.0,-101.0,246.72,exit_bar=2026-12-08T18:23:00Z,mom
