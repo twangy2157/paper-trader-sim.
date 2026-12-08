@@ -2,7 +2,7 @@
 
 SIMULATION ONLY. Fixed rules, 0.30% round-trip costs, hourly bars.
 
-Live since 2026-11-02 03:00 UTC. Updated 2026-12-08 07:00 UTC.
+Live since 2026-11-02 03:00 UTC. Updated 2026-12-08 20:00 UTC.
 
 | rule | closed | win | avg | open now |
 |---|---|---|---|---|
@@ -14,8 +14,8 @@ Open positions (marked at the last closed hour):
 
 | coin | rule | opened | return so far |
 |---|---|---|---|
-| PEPE | momentum | 2026-12-06 13:00 | 3.7% |
-| PEPE | trend | 2026-12-07 01:00 | 2.2% |
+| PEPE | momentum | 2026-12-06 13:00 | 7.1% |
+| PEPE | trend | 2026-12-07 01:00 | 5.6% |
 
 Each rule needs 30+ closed trades before the average means anything,
 and the coins move together, so treat any early result as noise.
