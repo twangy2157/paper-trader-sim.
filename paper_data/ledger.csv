@@ -23799,3 +23799,11 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-08T20:14:22Z,ENTRY,7nX7ruuyxf232UsYw8fMxm4nFRBPkpTASfx4U2GwXjEG,RobRun / SOL,0,2.46050881525e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-20%,control
 2026-12-08T20:15:46Z,EXIT,3UNBGWfaEZkrbJCwsFPDxbtaQ1ErwJQpZLc28EfoCrnp,Fox / SOL,0,1.3224169329e-05,100.0,timeout,-6.61,-6.61,311.72,exit_bar=2026-12-08T20:14:00Z,control
 2026-12-08T20:17:17Z,EXIT,BW9tiGcySyJY9AL7C5hJKPaaqgphjtKe6X5AHJYQTTUJ,QI / SOL,0,1.45709079819e-05,100.0,sl,-39.91,-39.91,311.72,exit_bar=2026-12-08T19:18:00Z,control
+2026-12-08T20:18:47Z,EXIT,UEWaryZLK8nbHd3dHNRmco5BJpm2VA7xkaYbqJB837Z,Poppy / SOL,0,2.9592960926e-05,100.0,rug,19.67,19.67,311.72,exit_bar=2026-12-08T20:15:00Z,control
+2026-12-08T20:18:47Z,ENTRY,DhP5DiuzqhFarFm1A82Y2uNRoraQeeSvEkSJ8gwbHsSs,ACR / SOL,0,4.3640360388e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=8%,control
+2026-12-08T20:20:19Z,EXIT,7camvYanZoJmMSYaRjbwVCNcmwqwxMgbf1GynHiCkZ4r,Etchy10 / WBTC,0,4.73010009789e-06,100.0,sl,-52.89,-52.89,311.72,exit_bar=2026-12-08T19:16:00Z,control
+2026-12-08T20:21:43Z,EXIT,2CYvow7Ta8nZanV3dGvauzQoRH5foZK3hTCVirhkn64b,FIGHT / SOL,0,2.69411189873e-05,100.0,rug,-5.16,-5.16,311.72,exit_bar=2026-12-08T20:18:00Z,control
+2026-12-08T20:21:43Z,ENTRY,BCCSjVjFb1jDjkQ91zoc9iV7chBKhZXgW1ceFXfbp6wS,Hk / SOL,0,1.52920344079e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=0%,control
+2026-12-08T20:23:22Z,EXIT,4bdUMfMKDbw4L5LbQvxt192kkgHbiavcG6dz973GTjjS,SATOSHI / WBTC,0,1.05652018675e-05,100.0,sl,-34.9,-34.9,311.72,exit_bar=2026-12-08T19:23:00Z,mom
+2026-12-08T20:27:34Z,ENTRY,HaR6BHkBhEKGeAbbKL6xVPmtUiFS3sUbNZE822zRtFGk,GIFTS / SOL,0,2.51158879438e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-8%,control
+2026-12-08T20:27:34Z,FAILED,GLQWibzsD6xHUopn8SeiNFWGo8k1hXPCVzssvt5m5XR6,don / SOL,0,8.07690838334e-06,0,tx_failed,-0.5,,311.72,"buy reverted, tip lost",control
