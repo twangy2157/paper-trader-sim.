@@ -23826,3 +23826,12 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-08T20:59:44Z,EXIT,Dj8MxGAduVY5dFmkKXKypHbVHaHd4gE9xfkLDT6eD9GR,LEAN / SOL,0,1.65201438956e-05,100.0,timeout,-4.59,-4.59,311.72,exit_bar=2026-12-08T20:58:00Z,mom
 2026-12-08T20:59:44Z,FAILED,9gWaJ6dexh9KyFaZWazqpMmjz2DbkLcAg3YwEUp24nCH,SHILLCAT / SOL,0,0.000599314209936,0,tx_failed,-0.5,,311.72,"buy reverted, tip lost",control
 2026-12-08T20:59:44Z,ENTRY,7FzmeXN8upbuS7PH77M4BVmbhZDAhbbxHJ3dZDvpZVhj,Tamtry / SOL,0,2.85221083878e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=5%,control
+2026-12-08T21:01:28Z,ENTRY,7NTGdCsAUnsqQ9CusprttVbL8o4KbZE8CeGjLTRx3Ts8,Tamtry / SOL,0,6.82312475098e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-19%,control
+2026-12-08T21:04:31Z,ENTRY,9fF8nd3fRLSg6jsxzBnD8CDdhtqaxYJKPnWpKPnLX8oN,NVDGE / SOL,0,0.000362036219014,100.0,research_failed,,,311.72,score=0.00 momentum=300%,mom
+2026-12-08T21:06:09Z,EXIT,3pM71uCibzqhNQ388S199gQ395eGn3mtbXgLCeZdwWfD,FOIL / SOL,0,1.20361938834e-05,100.0,timeout,-9.27,-9.27,311.72,exit_bar=2026-12-08T21:04:00Z,control
+2026-12-08T21:07:33Z,ENTRY,ELdf1LU93gqwiHUFjW6ShEsxL27VAphb7M9xpa768mbb,fg / SOL,0,7.73936050676e-06,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-0%,control
+2026-12-08T21:07:33Z,ENTRY,2LwAid6LECmBQdMSNNUtJPz1YQZPDTUUpnNjGYU1cnkQ,Nvidia / SOL,0,1.35605339132e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-0%,control
+2026-12-08T21:07:33Z,ENTRY,GRaDZ2Hj3faze3kdAqjmaSmt8iKUCf4EZF1j2A1GKth2,BITCOINER / SOL,0,1.4269390891e-05,100.0,research_failed,,,311.72,score=0.00 momentum=87%,mom
+2026-12-08T21:09:12Z,EXIT,C3NvZzK4zQF1CYCs4gH7HacvwscKm9MpVvqJmhLcSvXo,梁杰财 / SOL,0,4.61351800481e-05,100.0,tp,93.84,93.84,311.72,exit_bar=2026-12-08T20:21:00Z,mom
+2026-12-08T21:10:36Z,ENTRY,ALbgYcbKPqs6RoTBYvmNgVx1TMgr5SwapbguB8qXVKCo,CHAROC / SOL,0,1.26861480835e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-0%,control
+2026-12-08T21:10:36Z,ENTRY,gp4nRL7ebxKH34oxUD2rEztS7aWTRajdZwFKEhEPg1Q,FREEBTC / WBTC,0,2.00695465953e-05,100.0,research_failed,,,311.72,score=0.00 momentum=47%,mom
