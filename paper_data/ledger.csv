@@ -23807,3 +23807,6 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-08T20:23:22Z,EXIT,4bdUMfMKDbw4L5LbQvxt192kkgHbiavcG6dz973GTjjS,SATOSHI / WBTC,0,1.05652018675e-05,100.0,sl,-34.9,-34.9,311.72,exit_bar=2026-12-08T19:23:00Z,mom
 2026-12-08T20:27:34Z,ENTRY,HaR6BHkBhEKGeAbbKL6xVPmtUiFS3sUbNZE822zRtFGk,GIFTS / SOL,0,2.51158879438e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-8%,control
 2026-12-08T20:27:34Z,FAILED,GLQWibzsD6xHUopn8SeiNFWGo8k1hXPCVzssvt5m5XR6,don / SOL,0,8.07690838334e-06,0,tx_failed,-0.5,,311.72,"buy reverted, tip lost",control
+2026-12-08T20:32:21Z,FAILED,6gAKUheCzvWREhMLcrxDg5ya61wT2wmANBFKa5MS3Bo9,Time / SOL,0,8.6635415222e-06,0,tx_failed,-0.5,,311.72,"buy reverted, tip lost",control
+2026-12-08T20:33:45Z,ENTRY,E8SUmR9YFx72BgVd7HHPzZm6EYsCGZM9x89r7Xy8Kq6W,SPURDO / SOL,0,8.22624552799e-06,100.0,research_failed,,,311.72,score=0.00 momentum=22%,mom
+2026-12-08T20:35:23Z,ENTRY,G8eML8yF91ZtGU3JjXQRE4AEc18Phfniemfso5c9Xx38,dogbaton / SOL,0,9.58981013035e-06,100.0,control_no_momentum,,,311.72,score=0.00 momentum=0%,control
