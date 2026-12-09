@@ -24203,3 +24203,6 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-09T20:48:21Z,EXIT,48qteEzDzFaAsqMUg2B9MY5eZ9h5ZR5gVtGsKhf3i5na,GIF / SOL,0,5.08376823897e-05,100.0,timeout,37.28,37.28,311.72,exit_bar=2026-12-09T10:16:00Z,mom
 2026-12-09T20:49:46Z,EXIT,H4js32zm1i6bYkVUs2SzbYfeC3zG4o9jWtQSgHe798yX,CC / SOL,0,0.000680855200802,100.0,tp,94.92,94.92,311.72,exit_bar=2026-12-09T09:35:00Z,mom
 2026-12-09T20:51:30Z,EXIT,4sDu3JMus18XnNaqYDQG5zmss5Cnwc5ZkVk1ufsXhqBQ,Dog Think / SOL,0,2.11899927818e-05,100.0,timeout,-5.3,-5.3,311.72,exit_bar=2026-12-09T10:19:00Z,control
+2026-12-09T22:11:32Z,ENTRY,G36zP7YHroHaChjRJPFjfM7oqEgxzW7BdLs263hXXvu5,Spotify / SOL,0,3.15451214986e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=5%,control
+2026-12-09T22:13:02Z,FAILED,HpHVgYFGpr7oH5v3w8DEJP2GiyRAyWa4xe77T51LNd9E,HOLD / SOL,0,0.000629156727084,0,tx_failed,-0.5,,311.72,"buy reverted, tip lost",mom
+2026-12-09T22:14:17Z,ENTRY,HGZbTX5NpxfcHqHk66CWnJiCtnZwx1g5ne3Jtz3uPTKx,Gaberil / SOL,0,2.45129639724e-05,100.0,research_failed,,,311.72,score=0.00 momentum=46%,mom
