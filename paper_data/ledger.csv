@@ -24092,3 +24092,13 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-09T07:07:25Z,ENTRY,G3FrKCsLR8LqnYZVWgexd37RuFZFi2rx4HRWVyrdcXXS,®️ / SOL,0,8.66425391596e-06,100.0,research_failed,,,311.72,score=0.00 momentum=75%,mom
 2026-12-09T07:08:56Z,EXIT,2YcmaZqozhLBQ557NhhRLpsvvHsx2u6FRhqxQTJC2U7g,STRN / SOL,0,9.25387149602e-05,100.0,timeout,14.08,14.08,311.72,exit_bar=2026-12-09T07:07:00Z,control
 2026-12-09T07:10:25Z,ENTRY,5kuscDDguG66wmrSTDdMh9UAVLPGMtEjkiFce2JCs2mm,lptp / SOL,0,8.73888325332e-06,100.0,control_no_momentum,,,311.72,score=0.00 momentum=0%,control
+2026-12-09T07:12:02Z,EXIT,8pGtHgVsryAz7wXaibj6wGFbhYZSuxgXWq6XZyrEWYgg,AU79 / SOL,0,1.11979567022,100.0,timeout,-2.4,-2.4,311.72,exit_bar=2026-12-09T07:10:00Z,control
+2026-12-09T07:13:25Z,ENTRY,5CyKKGYa6WVrZPfdHWL3cxtAsNzY3jaE55hBcUuN5Xga,₿ / WBTC,0,2.15692599891e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-11%,control
+2026-12-09T07:13:25Z,ENTRY,4pWjM8EDvHMt4qXtBMiFQkMbqHhUfngCgnxCmkzSTGy7,WRONGTURN / SOL,0,7.08530572489e-05,100.0,research_failed,,,311.72,score=0.00 momentum=104%,mom
+2026-12-09T07:14:48Z,ENTRY,6yHnzKoRpSoCkr6dZaVTNwUXP31GKfANtVLMJBTzYHtE,₿ / SOL,0,2.84341775307e-05,100.0,research_failed,,,311.72,score=0.00 momentum=160%,mom
+2026-12-09T07:16:25Z,ENTRY,97BqVigjA7PQJcKzRf4u9wFCGrbhj6XFcbCxdxUBQx3B,W&amp;K / SOL,0,2.39541226418e-05,100.0,research_failed,,,311.72,score=0.00 momentum=233%,mom
+2026-12-09T07:17:55Z,ENTRY,DqzMUSeaiGzRWgLC2dNy9CweCHwormnrPzNZcGZV11Mv,®️ / SOL,0,0.000317209356473,100.0,research_failed,,,311.72,score=0.00 momentum=268%,mom
+2026-12-09T07:17:55Z,ENTRY,J2wE4GUiR84YRXCSXQoxKmPKHwiF7kKQHRFfVF4ULpko,®️ / SOL,0,9.65509954326e-06,100.0,research_failed,,,311.72,score=0.00 momentum=38%,mom
+2026-12-09T07:19:26Z,FAILED,AxiPrGqupENV2b2mapVsV587BmKBwihkBaL8a6yiJFvZ,USRD / USDT,0,1.00206823729,0,tx_failed,-0.5,,311.72,"buy reverted, tip lost",control
+2026-12-09T07:19:26Z,ENTRY,DuQcdnLeFs3DqaAbfyx5wPzPVjFEsKvf2EChzVR5CDEc,BITCAT / SOL,0,2.29072321911e-05,100.0,research_failed,,,311.72,score=0.00 momentum=73%,mom
+2026-12-09T07:20:56Z,EXIT,56MAVFK1eVjzmgQu5DyKFWSXhYqp7XcqLN4ZPE1Ex5kF,MarioButt / SOL,0,2.37795841364e-05,100.0,rug,-4.43,-4.43,311.72,exit_bar=2026-12-09T07:19:00Z,control
