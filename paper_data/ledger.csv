@@ -24224,3 +24224,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-09T22:41:29Z,FAILED,HcHqyjyRSEJ8zD8BRFpDxuWvzY4EtCn8AdGQiQW7qJ4b,SPOT / DOGE,0,1.20208721621e-05,0,tx_failed,-0.5,,311.72,"buy reverted, tip lost",control
 2026-12-09T22:42:59Z,ENTRY,J3aHhzN9ZeEsoEWr7N3wtrgJC5iYb8LyQceyHoyvpeUj,SPOT / SOL,0,4.41087243222e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=0%,control
 2026-12-09T22:44:29Z,ENTRY,3ZHi9WZkaB9SzWmErroZ3iKvQUuPcpf1zegrGD4H7ZsD,Green Cat / SOL,0,0.00981684490957,100.0,research_failed,,,311.72,score=0.00 momentum=94%,mom
+2026-12-09T22:47:36Z,ENTRY,ADqWH4LgYiZ49o1gJ8MEZiqDWSVcXp5kEWvQe8BgozVH,$1 / SOL,0,5.82376972741e-05,100.0,research_failed,,,311.72,score=0.00 momentum=286%,mom
+2026-12-09T22:49:14Z,ENTRY,4MfDLmVFf7LZ7aaaUtyscu7G1hUS2Mdgid9TbEE784xG,Minis / SOL,0,2.48868129332e-05,100.0,research_failed,,,311.72,score=0.00 momentum=28%,mom
+2026-12-09T22:50:37Z,ENTRY,Dodbyspskxg4QHYfWp12kbtM1jYQFNFB8Cw7XC6zV6pc,CAT / SOL,0,2.33355207725e-05,100.0,research_failed,,,311.72,score=0.00 momentum=19%,mom
+2026-12-09T22:55:14Z,ENTRY,5XthrPzrqtyv8fAMUpNgynWnumcNqNrHGCT84Y6D4H6C,frens / SOL,0,1.9217751267e-05,100.0,research_failed,,,311.72,score=0.00 momentum=26%,mom
+2026-12-09T22:56:37Z,ENTRY,JDEts8pSJf89YnQ4FvBTbsgP3Qso5iWvhVQTifSpi3J,MemeCoin / SOL,0,1.5560401149e-05,100.0,research_failed,,,311.72,score=0.00 momentum=123%,mom
