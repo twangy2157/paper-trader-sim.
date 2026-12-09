@@ -2,7 +2,7 @@
 
 SIMULATION ONLY. No real trades.
 
-Updated 2026-12-09T21:11:15Z. Bankroll cash (research-selected trades): 311.72122454484645. Open positions: 0. Pools on watchlist: 0.
+Updated 2026-12-09T21:21:33Z. Bankroll cash (research-selected trades): 311.72122454484645. Open positions: 0. Pools on watchlist: 0.
 
 | group | n | win | avg | CI | P&L $ |
 |---|---|---|---|---|---|
