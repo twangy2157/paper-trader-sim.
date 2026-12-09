@@ -24102,3 +24102,13 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-09T07:19:26Z,FAILED,AxiPrGqupENV2b2mapVsV587BmKBwihkBaL8a6yiJFvZ,USRD / USDT,0,1.00206823729,0,tx_failed,-0.5,,311.72,"buy reverted, tip lost",control
 2026-12-09T07:19:26Z,ENTRY,DuQcdnLeFs3DqaAbfyx5wPzPVjFEsKvf2EChzVR5CDEc,BITCAT / SOL,0,2.29072321911e-05,100.0,research_failed,,,311.72,score=0.00 momentum=73%,mom
 2026-12-09T07:20:56Z,EXIT,56MAVFK1eVjzmgQu5DyKFWSXhYqp7XcqLN4ZPE1Ex5kF,MarioButt / SOL,0,2.37795841364e-05,100.0,rug,-4.43,-4.43,311.72,exit_bar=2026-12-09T07:19:00Z,control
+2026-12-09T07:22:31Z,ENTRY,J8Z1LoT89CoLKkeASWxsjA3KPnfFcmB3FPYDW4F4Dtny,$ / SOL,0,2.45730339832e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=8%,control
+2026-12-09T07:22:31Z,ENTRY,FsAfeXSsswCSA5AwUMqrT2qi6ECAnsGQFsqThru9Aohu,ULTRA / SOL,0,8.90092165813e-06,100.0,control_no_momentum,,,311.72,score=0.00 momentum=0%,control
+2026-12-09T07:24:01Z,EXIT,3qgkL9v11vdc38nUtuKfGctaUyCKvhakc6vRCkFDoKYS,Kibo / SOL,0,1.46352635672e-05,100.0,tp,91.45,91.45,311.72,exit_bar=2026-12-09T06:46:00Z,mom
+2026-12-09T07:25:17Z,ENTRY,6L3ZN6TJrZwjRSZbZS6XfyW9gBvLtdgHwf5otKdFfwDh,CDON / SOL,0,1.18729435909e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=0%,control
+2026-12-09T07:25:17Z,ENTRY,Aw7zwQxdbM8mnJWPuuoqrFGbtrcyA4kKHTD1trHqVeCK,MrBeast / SOL,0,8.64337286408e-06,100.0,research_failed,,,311.72,score=0.00 momentum=56%,mom
+2026-12-09T07:26:40Z,ENTRY,97yXRCSwfMiJDPhv2ZcBWLbJ9XCkXygbwVzWs68xBtN1,Democat / SOL,0,0.00149645890206,100.0,research_failed,,,311.72,score=0.00 momentum=34%,mom
+2026-12-09T07:26:40Z,ENTRY,DoaEajkaWAofrbnku418D8uKZyRMvahUsWSwQ2t3s8Zi,lula / SOL,0,6.75224675348e-06,100.0,control_no_momentum,,,311.72,score=0.00 momentum=0%,control
+2026-12-09T07:26:40Z,FAILED,Cj1uFbZhK6C6Yo3hUeMtJnpoP7q9UnsSqGa4af8HQfUC,mayhem / SOL,0,1.17248779391e-05,0,tx_failed,-0.5,,311.72,"buy reverted, tip lost",control
+2026-12-09T07:28:18Z,EXIT,HWYJRdFodfuizSQEKisWax7TDXm9pXhozUWjhuvQhTjQ,Microsoft / SOL,0,1.0488943056e-06,100.0,rug,-100.96,-100.96,311.72,exit_bar=2026-12-09T06:28:00Z,mom
+2026-12-09T07:31:18Z,EXIT,4r1rU2eaTSW4Z7rdE2JXsnw1dLrgdjDMqbpzcwwWKW5v,CATE / SOL,0,1.72308400231e-05,100.0,tp,-100.01,-100.01,311.72,exit_bar=2026-12-09T06:47:00Z,mom
