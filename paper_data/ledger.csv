@@ -24082,3 +24082,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-09T06:43:56Z,ENTRY,GuGcGqbakLyhsaLB74htrf1H5fnFg7UgE2CBbVr3FKfr,Neuralink / SOL,0,5.48774480167e-05,100.0,research_failed,,,311.72,score=0.00 momentum=11%,mom
 2026-12-09T06:46:56Z,ENTRY,626XS8PcCs5Foqm6SdJzBUDdDv99FVX9eXZGPu5hvTc3,JACKY / USDC,0,5.54848908884e-06,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-0%,control
 2026-12-09T06:49:56Z,ENTRY,2X5XBDySdmpPLMjXtGiXt1aLaTEGG9y3J7fPxoYa6oSC,GIGACAT / SOL,0,0.000125987757433,100.0,research_failed,,,311.72,score=0.00 momentum=157%,mom
+2026-12-09T06:54:17Z,ENTRY,CxCSB377gEV5qaXvWDtZCsH8isaHDXNGz4rBbP1T9Bu6,®️ / SOL,0,1.80926116623,100.0,research_failed,,,311.72,score=0.00 momentum=2217348%,mom
+2026-12-09T06:57:17Z,ENTRY,8vG2o2sVFdqTtWr6pTmHY38oXbp2YGp1g2ip399b9Bc,QRL / SOL,0,4.74063238806e-07,100.0,research_failed,,,311.72,score=0.00 momentum=19%,mom
+2026-12-09T06:58:40Z,FAILED,GGNdehcHkpXMK2So85ccU3MK3KExj8VikEneycmeKkZq,BULL / SOL,0,2.57587835144e-11,0,tx_failed,-0.5,,311.72,"buy reverted, tip lost",control
+2026-12-09T07:00:17Z,EXIT,GNHxVBAdbYZtKs1zm1tCUpndNNsToTDm7NFTJZvFpVb3,weenie / SOL,0,9.61732605234e-06,100.0,timeout,-7.9,-7.9,311.72,exit_bar=2026-12-09T06:58:00Z,control
