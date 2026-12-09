@@ -85,24 +85,23 @@
   "9ywrYsm72ZJFEN7Ao134Efvtvwk6wXFErnNHVs9BUzP9": 1796849301,
   "HHnySZLxEXPJ6bkxmHgJa2MM3serTg1PnwnpWEurnduu": 1796849301,
   "HusxJQERLtHejZqD1QFDRfyMZBKrGJkYhhRh11pLE3Jv": 1796849386,
-  "2UexKcFxRvuNRfGy5QZx5tLXqeoGcqzzygG3DQdbHk9a": 1796849386
+  "2UexKcFxRvuNRfGy5QZx5tLXqeoGcqzzygG3DQdbHk9a": 1796849386,
+  "EBh7SjuX679wFnkV7v2ZWBAWNk8EAF7RHHXob63RUwAq": 1796849490,
+  "5pzomw42CFAbDATAsfLz2QTNksn9ujognSxhWMdRK1nW": 1796849851,
+  "9bSUEWjd4x1S6XuR3KcUs5gbJyhSDwhJx5AY3BKHpbqX": 1796849851,
+  "HmjeQygLhxHUWgTfQzszmoWVPTbRnC5JzjKfs7QZzrQD": 1796849911,
+  "43DztkVmZThdu4o1FnSLWHeEnkTfdtp1WWp2NeJXcXHE": 1796849911,
+  "2cdXNCH8HPbJ2TvmDwXgWRzj7vEiNDNjEx7taT1t2nYd": 1796849911,
+  "guVtgQMPzMawgfE5uTx4AvypjUkVYPxbsj7oFYn6vhe": 1796849971,
+  "4bQ6QsxxKT2fiUGmyhF1sZywCEtq5JuF2Rp7EjHoXyG9": 1796849971,
+  "EoakstAAywGJUzKVbw3vX9PnKoXP6jR3PH1VMAmDuA1o": 1796849971,
+  "8NvJZ68Zx8QL62bY6HX8rQqsu1UUHqZYAZw9ecxbqsHC": 1796849971,
+  "HJwigYPdY9Lz3HawtVur6DJoEdhmdaQt27SgSqWvu4X2": 1796850031,
+  "BNazDZY1qEux4wJZ1jtGskASzCPExJqudfBhPxpvZ1MZ": 1796850031,
+  "EHfR3U4ny4g9j91hagWcVg6FrEBqre72mi8Xg6rTEg7f": 1796850031,
+  "EKTNNxv9EVrrDVH6XCewt79xVfYoxLoeJzpiKMUKnY8": 1796850031
  },
- "open": {
-  "4sDu3JMus18XnNaqYDQG5zmss5Cnwc5ZkVk1ufsXhqBQ": {
-   "name": "Dog Think / SOL",
-   "entry_ts": 1796807908,
-   "entry": 2.1448546242313303e-05,
-   "qty": 4615697.440822101,
-   "spot": 2.118999278183354e-05,
-   "liq": 16227.2768,
-   "selected": false,
-   "group": "control",
-   "start": 1796807940,
-   "end": 1796811540,
-   "r_honey": 0.792662928593136,
-   "p_honey": 0.03
-  }
- },
+ "open": {},
  "watch": {},
  "proven_watch": {}
 }
