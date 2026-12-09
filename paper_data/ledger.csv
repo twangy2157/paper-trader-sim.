@@ -23957,3 +23957,13 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-09T04:17:26Z,ENTRY,6poFnkQ3ww5Y6fs9sT81zcJeLcUjuuwTyzRwALZ68FXW,ALM / SOL,0,0.00268318518708,100.0,research_failed,,,311.72,score=0.00 momentum=63%,mom
 2026-12-09T04:18:56Z,ENTRY,4Pnh1qrHd6my1yyJV1sAFYDXAfdai9onk6e7hDycdVWf,FOLD / SOL,0,0.000439359664239,100.0,control_no_momentum,,,311.72,score=0.00 momentum=5%,control
 2026-12-09T04:20:26Z,ENTRY,8PmTBf5CyrN5HYgQGsGYfHPUriNeMz8dEJkxMW3GARfV,RUMORS / SOL,0,5.10921361726e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-8%,control
+2026-12-09T04:22:02Z,ENTRY,22fqMZUuMgB2VUXdsEVMne9PbnevYQ6kPdMTDm6mFKVj,sol / SOL,0,2.75007174298e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=0%,control
+2026-12-09T04:23:25Z,FAILED,67Lt1nTe294rkSzKDxiJcZEtVBQ2Ezarwu7HmYjGjLCW,GORF / SOL,0,0.00267123745937,0,tx_failed,-0.5,,311.72,"buy reverted, tip lost",control
+2026-12-09T04:23:25Z,ENTRY,4Ch9bJ2im5FrSVTEW9TJ72eYQ2bQJxJ5WWDM679ZrMVz,DUGE / SOL,0,2.92240208264e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=10%,control
+2026-12-09T04:24:55Z,ENTRY,Fh1FReqgkvLTv52bFH3cdqvKFLL5scc4yMNX6fZFcjW8,TOYS / SOL,0,2.24938421638e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=0%,control
+2026-12-09T04:26:25Z,ENTRY,5F3Sda7qXBxLLu99BQyaHTpL6dnMYwYxk6Sy89QcaFXG,QC / SOL,0,2.43136376988e-05,100.0,research_failed,,,311.72,score=0.00 momentum=67%,mom
+2026-12-09T04:26:25Z,ENTRY,9YMfSmpVo6mgT675mWTctNBvy6XVTpavL78B58Att2Pg,VAGUEPOST / SOL,0,1.09972520246e-05,100.0,research_failed,,,311.72,score=0.00 momentum=60%,mom
+2026-12-09T04:27:55Z,FAILED,EfoRsZRBAC4tXHh2QSuKj47Au9SY4A6E4P7uyRrFsQtj,Billy / SOL,0,2.79343682036e-05,0,tx_failed,-0.5,,311.72,"buy reverted, tip lost",control
+2026-12-09T04:29:25Z,ENTRY,7mbS6uMchNeM86iqj3NUJhK8mLKGptGKdGCLsqGkraZf,Coin / SOL,0,7.39176521732e-06,100.0,research_failed,,,311.72,score=0.00 momentum=46%,mom
+2026-12-09T04:29:25Z,ENTRY,X38JHqTPSR6HdtsVJHhwbvZ2Zryd2dGmvHYZEYRyWMk,VAGUEPOST / SOL,0,4.18312787901e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=4%,control
+2026-12-09T04:30:55Z,ENTRY,5VbSfTC44GMvSwhtNdse4MHLuw3Kw6TWJGmSSkVTHNrB,FOLD / SOL,0,0.000595438251398,100.0,research_failed,,,311.72,score=0.00 momentum=12%,mom
