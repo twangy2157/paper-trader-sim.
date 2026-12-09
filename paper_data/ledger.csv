@@ -24232,3 +24232,14 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-09T23:01:21Z,ENTRY,7ziuriXTmJohDejZVojcrJrjCESDxPDn6kcdAKmTCmS1,CHAOS / SOL,0,3.93322642091e-05,100.0,research_failed,,,311.72,score=0.00 momentum=28%,mom
 2026-12-09T23:04:21Z,ENTRY,Dyr7JbQd5PcEFiS2XyQkff7fnFnt4VtL7UkdxSRPdthB,ALT / SOL,0,1.92780657323e-05,100.0,research_failed,,,311.72,score=0.00 momentum=28%,mom
 2026-12-09T23:05:44Z,ENTRY,KK3ZFB3i22iqu7gY5JG8KNz1pq2UELmXnqJT4QwNxyC,NRLS / SOL,0,7.05707181064e-06,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-71%,control
+2026-12-09T23:08:49Z,ENTRY,4rmuPWgZM7VJ5164zVRdCWQXNdBQGVejt4cXurmDmsWJ,TWO / SOL,0,9.79969034663e-06,100.0,research_failed,,,311.72,score=0.00 momentum=99%,mom
+2026-12-09T23:10:27Z,ENTRY,B63h1yuDF4tiDL2ih1Cm2xEahfxHNDr9Dx3mxcF7PFw3,AU79 / SOL,0,4.47790737785e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=1%,control
+2026-12-09T23:11:57Z,ENTRY,8iZRABdkryPXvhDeQfgGUaMyf1MF299FUYCtKegFpmLk,$1 / SOL,0,1.06985453932e-05,100.0,research_failed,,,311.72,score=0.00 momentum=106%,mom
+2026-12-09T23:13:27Z,EXIT,G36zP7YHroHaChjRJPFjfM7oqEgxzW7BdLs263hXXvu5,Spotify / SOL,0,1.22705994078e-06,100.0,rug,-97.21,-97.21,311.72,exit_bar=2026-12-09T22:46:00Z,control
+2026-12-09T23:13:27Z,ENTRY,5cvFM7JC81RrQx47kAjCKRwYyHPn1ak9iEJ7TXPgmjnf,SPATE / SOL,0,1.37581312502e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-51%,control
+2026-12-09T23:14:57Z,FAILED,34DYpcVUNieJT4b11KuetjXyXLxzDT9zcTsth5Yb3vpW,$1 / SOL,0,5.2821705047e-05,0,tx_failed,-0.5,,311.72,"buy reverted, tip lost",mom
+2026-12-09T23:16:27Z,EXIT,HGZbTX5NpxfcHqHk66CWnJiCtnZwx1g5ne3Jtz3uPTKx,Gaberil / SOL,0,2.36774730319e-05,100.0,timeout,-6.8,-6.8,311.72,exit_bar=2026-12-09T23:15:00Z,mom
+2026-12-09T23:16:27Z,ENTRY,7Nd6fQkmRe8kFpabBbZBhkLe3Qp8RBd2GWLJmfVY9DJ2,HORMUZ / SOL,0,7.76488751025e-06,100.0,control_no_momentum,,,311.72,score=0.00 momentum=0%,control
+2026-12-09T23:16:27Z,ENTRY,B6nBwLnszYAyjp5unqLgprXUhPza6zJ99yDtd6azWEHU,NOBELL / SOL,0,2.03610510007e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=0%,control
+2026-12-09T23:17:57Z,EXIT,kRmftATMpYPCKmN29AWfaiLk29FFcikGPMrVPh2hYC9,RUMORS / SOL,0,3.27033504506e-05,100.0,tp,-100.01,-100.01,311.72,exit_bar=2026-12-09T22:52:00Z,mom
+2026-12-09T23:17:57Z,ENTRY,8papYTNY3iXwd6V1CYVRYt8wuNz9JbkzUPMwiMxXdzhb,GETPAID / SOL,0,1.86160094584e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-0%,control
