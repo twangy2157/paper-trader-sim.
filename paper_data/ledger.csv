@@ -24206,3 +24206,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-09T22:11:32Z,ENTRY,G36zP7YHroHaChjRJPFjfM7oqEgxzW7BdLs263hXXvu5,Spotify / SOL,0,3.15451214986e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=5%,control
 2026-12-09T22:13:02Z,FAILED,HpHVgYFGpr7oH5v3w8DEJP2GiyRAyWa4xe77T51LNd9E,HOLD / SOL,0,0.000629156727084,0,tx_failed,-0.5,,311.72,"buy reverted, tip lost",mom
 2026-12-09T22:14:17Z,ENTRY,HGZbTX5NpxfcHqHk66CWnJiCtnZwx1g5ne3Jtz3uPTKx,Gaberil / SOL,0,2.45129639724e-05,100.0,research_failed,,,311.72,score=0.00 momentum=46%,mom
+2026-12-09T22:15:47Z,ENTRY,kRmftATMpYPCKmN29AWfaiLk29FFcikGPMrVPh2hYC9,RUMORS / SOL,0,1.63516752253e-05,100.0,research_failed,,,311.72,score=0.00 momentum=86%,mom
+2026-12-09T22:17:17Z,ENTRY,3bzGfPyMK44akJkJDiKGYAgR4foH53R39PUA3YLHzxJm,FIGHT / SOL,0,4.32891994635e-05,100.0,research_failed,,,311.72,score=0.00 momentum=45%,mom
+2026-12-09T22:20:17Z,ENTRY,AwqHJ2sBK5y8CfEELtnvmZ6uVAjxCr1pYB1dM2iXQGJk,USOV / SOL,0,1.26924923417e-06,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-100%,control
+2026-12-09T22:21:41Z,ENTRY,9LqfFvdP8C6DXAS8fEqbuF54i4JTDr7BL7tAZmQj6WSr,MAXX / SOL,0,3.58862649914e-05,100.0,research_failed,,,311.72,score=0.00 momentum=156%,mom
+2026-12-09T22:24:41Z,FAILED,8BgQBbzdJsjiZfTmQ7rHowoYV1CHfCbPPoUBhhuxgneY,LongDog / SOL,0,2.44961120039e-05,0,tx_failed,-0.5,,311.72,"buy reverted, tip lost",mom

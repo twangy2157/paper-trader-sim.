@@ -2,12 +2,12 @@
 
 SIMULATION ONLY. No real trades.
 
-Updated 2026-12-09T22:14:54Z. Bankroll cash (research-selected trades): 311.72122454484645. Open positions: 2. Pools on watchlist: 28.
+Updated 2026-12-09T22:25:31Z. Bankroll cash (research-selected trades): 311.72122454484645. Open positions: 6. Pools on watchlist: 26.
 
 | group | n | win | avg | CI | P&L $ |
 |---|---|---|---|---|---|
 | research-picked | 30 | 27% | -22.8% | -44 to -1 | -688 |
-| momentum, not picked | 5029 | 13% | -61.9% | -64 to -60 | -311986 |
+| momentum, not picked | 5029 | 13% | -61.9% | -64 to -60 | -311987 |
 | all momentum | 5059 | 13% | -61.7% | -63 to -60 | -312675 |
 | control | 5809 | 7% | -19.4% | -20 to -18 | -113304 |
 | dip buy | 56 | 27% | -15.3% | -31 to 1 | -858 |
@@ -25,14 +25,14 @@ What-if exit rules on the SAME trades. Cells: avg return (trades, win rate).
 
 Verdict: check the CI column: only a lower bound above 0 is evidence.
 
-Pools seen: 150277. Outcomes:
+Pools seen: 150306. Outcomes:
 
-- missed_window: 94983
-- low_liquidity: 27122
+- missed_window: 94991
+- low_liquidity: 27138
 - proven_liquidity_gone: 12808
-- no_momentum: 5854
-- research_failed: 5030
-- simulated failed buy: 2003
+- no_momentum: 5855
+- research_failed: 5033
+- simulated failed buy: 2004
 - proven_low_volume: 1920
 - proven_price_collapsed_or_parabolic: 206
 - proven: 177
