@@ -24078,3 +24078,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-09T06:37:56Z,ENTRY,7ZNGkRQcm9V1JGNQu1iBkyz7zmYtDUfn4t6eDbwgybE2,BFRK / USDC,0,0.00959965443979,100.0,control_no_momentum,,,311.72,score=0.00 momentum=0%,control
 2026-12-09T06:39:26Z,ENTRY,2fgMCJpYev8vjWGeWgnttGKn5zG5teppeoXREWECP2nx,ELIZABETH / SOL,0,1.29906670168e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=0%,control
 2026-12-09T06:39:26Z,ENTRY,EWyGQUWbAEmfHcmTNDgVrx9XQHyaYKbeY1Vz9SGVYApV,QBTC / SOL,0,2.18437313717e-06,100.0,research_failed,,,311.72,score=0.00 momentum=12%,mom
+2026-12-09T06:42:26Z,FAILED,2WGp2hSLE1VyCCCHi4P1QfYRMikHTRKUEZE47GoBiNDy,®️ / SOL,0,8.33087326711e-06,0,tx_failed,-0.5,,311.72,"buy reverted, tip lost",mom
+2026-12-09T06:43:56Z,ENTRY,GuGcGqbakLyhsaLB74htrf1H5fnFg7UgE2CBbVr3FKfr,Neuralink / SOL,0,5.48774480167e-05,100.0,research_failed,,,311.72,score=0.00 momentum=11%,mom
+2026-12-09T06:46:56Z,ENTRY,626XS8PcCs5Foqm6SdJzBUDdDv99FVX9eXZGPu5hvTc3,JACKY / USDC,0,5.54848908884e-06,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-0%,control
+2026-12-09T06:49:56Z,ENTRY,2X5XBDySdmpPLMjXtGiXt1aLaTEGG9y3J7fPxoYa6oSC,GIGACAT / SOL,0,0.000125987757433,100.0,research_failed,,,311.72,score=0.00 momentum=157%,mom
