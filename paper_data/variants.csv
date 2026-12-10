@@ -55804,3 +55804,8 @@ AnvN3mSoN8h81SVnR6515bV6JNEvtEHS51BD68qsgx5j,control,0,no_stop_tp100,tp,-100.01
 3fW82G6KvPUrVav8MnMqKWtmxB6kxDqcKXhTumeyLaNu,mom,0,sl30_tp50,timeout,-3.5
 3fW82G6KvPUrVav8MnMqKWtmxB6kxDqcKXhTumeyLaNu,mom,0,sl50_tp50,timeout,-3.5
 3fW82G6KvPUrVav8MnMqKWtmxB6kxDqcKXhTumeyLaNu,mom,0,no_stop_tp100,timeout,-3.5
+EsBdrzYFd1XGk2kgvYog93rGw9t38Y5umPmZR29eV73N,control,0,base_sl30_tp100,timeout,20.85
+EsBdrzYFd1XGk2kgvYog93rGw9t38Y5umPmZR29eV73N,control,0,wide_sl50_tp100,timeout,20.85
+EsBdrzYFd1XGk2kgvYog93rGw9t38Y5umPmZR29eV73N,control,0,sl30_tp50,timeout,20.85
+EsBdrzYFd1XGk2kgvYog93rGw9t38Y5umPmZR29eV73N,control,0,sl50_tp50,timeout,20.85
+EsBdrzYFd1XGk2kgvYog93rGw9t38Y5umPmZR29eV73N,control,0,no_stop_tp100,timeout,20.85
