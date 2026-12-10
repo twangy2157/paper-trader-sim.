@@ -24329,3 +24329,10 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-10T01:21:25Z,ENTRY,26TcwEVUQxPS8YfVaRExERwBfMBPACHNYb2SqxctTHjo,dolkangi / SOL,0,7.97146748217e-06,100.0,research_failed,,,311.72,score=0.00 momentum=83%,mom
 2026-12-10T01:22:55Z,FAILED,ETH7HLvKxab2ouytAX8XW1vcy28r3V8WAvUBNYMYkJEo,TEST / SOL,0,2.50713490936e-05,0,tx_failed,-0.5,,311.72,"buy reverted, tip lost",control
 2026-12-10T01:24:25Z,EXIT,94KUpt78Qk6xeB9gJXM7WffYRJWu7FZKZ3SjekNGTB9X,SCHNAP / SOL,0,4.47610186441e-05,100.0,timeout,-4.59,-4.59,311.72,exit_bar=2026-12-10T01:22:00Z,control
+2026-12-10T01:26:02Z,EXIT,DyxHumDknjCxfvnBqrh6mLcpZeYVE9LkT9zaq4tdiAor,SCHNAP / SOL,0,2.00023376009e-05,100.0,timeout,-8.74,-8.74,311.72,exit_bar=2026-12-10T01:25:00Z,control
+2026-12-10T01:27:25Z,EXIT,5EUeuc246zfF9namZ77ePspSdzMwXiXeQmzJYByfTH9z,ANSEM / SOL,0,4.17820213273e-05,100.0,tp,-100.01,-100.01,311.72,exit_bar=2026-12-10T00:57:00Z,mom
+2026-12-10T01:28:55Z,FAILED,FB8MUKfmRtKxtGgMyuxsD9jQg92n9o3BZAkczxzBct3x,LIANG / SOL,0,1.57995505193e-05,0,tx_failed,-0.5,,311.72,"buy reverted, tip lost",mom
+2026-12-10T01:30:25Z,ENTRY,nWyL34H26pbWi2iREYGRGKYHk5GkX2zwbB5wqggmuuP,MINT / SOL,0,0.00718943045482,100.0,control_no_momentum,,,311.72,score=0.00 momentum=1%,control
+2026-12-10T01:31:55Z,ENTRY,G9N4ebkDBDzu138tjLKzLBqCVoomXn9Nk91reZ6K1hda,QEPE / SOL,0,9.46032962489e-05,100.0,research_failed,,,311.72,score=0.00 momentum=34%,mom
+2026-12-10T01:33:25Z,ENTRY,CYBTVYdBQPw9QToUzVV9oLkMrDXtM5vxCp83xeRJdcCZ,QEPE / SOL,0,0.000188290375023,100.0,research_failed,,,311.72,score=0.00 momentum=148%,mom
+2026-12-10T01:33:25Z,ENTRY,6g4pb4XM4iYprb2XAZ2MJKqgLyjX5oDXXE2n2jbk13BL,XDC NET / USDC,0,0.00500144580117,100.0,control_no_momentum,,,311.72,score=0.00 momentum=6%,control
