@@ -24394,3 +24394,12 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-10T14:51:27Z,ENTRY,FDyRX2KXnvnx9hFZE6LvDJKut2iXMMXNVa7psJ7iGAFv,trash / SOL,0,3.2278950161e-05,100.0,research_failed,,,311.72,score=0.00 momentum=59%,mom
 2026-12-10T14:51:27Z,ENTRY,D1vyr65sgRD9iXeHDbumNQ9Si4xc1Tu9iUtTy4fcnxFH,ALM / SOL,0,6.19308907623e-06,100.0,control_no_momentum,,,311.72,score=0.00 momentum=0%,control
 2026-12-10T14:52:58Z,ENTRY,2NMhR51TG2fJiizcmw3CAPXV3f6eqGc6oPztRqYhPUXM,SOOTS / USDC,0,6.61056153578e-06,100.0,control_no_momentum,,,311.72,score=0.00 momentum=0%,control
+2026-12-10T15:00:30Z,ENTRY,8be6FhuFrwznwz7ShMc7wiGyyayCVuJFPK6SrNaxhUW8,SKYAI / SOL,0,0.000329145538058,100.0,research_failed,,,311.72,score=0.00 momentum=315%,mom
+2026-12-10T15:00:30Z,ENTRY,GMxLugTajb1VN8QgA9zi3z76Cp9KsrHC5Wf4t4gQXwzL,SOOTS / USDC,0,9.14247804662e-05,100.0,research_failed,,,311.72,score=0.00 momentum=1350%,mom
+2026-12-10T15:02:08Z,ENTRY,5cWLWBS9mDFdnXL854dW4w3iod65mAU4xi4YGsDoPjCW,ETCH / SOL,0,2.43498559578e-05,100.0,research_failed,,,311.72,score=0.00 momentum=62%,mom
+2026-12-10T15:03:31Z,ENTRY,5pufY9A9kqVnDkLx16wZis2YRmiM5k2emrTH9uqU6RW1,ALM / SOL,0,5.09251503312e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=2%,control
+2026-12-10T15:05:02Z,ENTRY,6GXiwGEdYdyTnnaeVWxsVk6jRRznxuBhtUaY8KcPe7ro,QTUNG / SOL,0,7.23110087173e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=3%,control
+2026-12-10T15:05:02Z,ENTRY,Tjem8vKF6sDep12vY2vDf1YvNTmzBjLwa9Mdwv9FxNH,새우 / SOL,0,6.46427464716e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=7%,control
+2026-12-10T15:06:25Z,ENTRY,7RXXZfQZznAd5G9J3VZTLPPMF4adfK9bNv39wZMQFXuq,Netunyehu / SOL,0,5.34843381616e-05,100.0,research_failed,,,311.72,score=0.00 momentum=120%,mom
+2026-12-10T15:06:25Z,ENTRY,AjuHkoMDK9JqRF6G2qA3ecBMcQTHiY9rBCuLy79d4zPm,EVIL / SOL,0,0.000114512081721,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-2%,control
+2026-12-10T15:07:56Z,FAILED,CtW2XdVfUEKgME63ERhX2facye5eQAHuiWn6sdMrctdz,NEX Ai / SOL,0,1.780945441e-05,0,tx_failed,-0.5,,311.72,"buy reverted, tip lost",mom
