@@ -24310,3 +24310,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-10T00:48:57Z,EXIT,8LHJUMfeQ4L3p2FDwdyNdnyFRz9obbDK33GsDmmmzFWm,QPEPE / SOL,0,5.51151790355e-05,100.0,timeout,-5.23,-5.23,311.72,exit_bar=2026-12-10T00:47:00Z,control
 2026-12-10T00:51:57Z,ENTRY,FWk3nz19YVBjtdhbwnWDvR9hR8GAYQWWiVLu7x1zixGJ,RUNES / SOL,0,6.96082023753e-05,100.0,research_failed,,,311.72,score=0.00 momentum=1935%,mom
 2026-12-10T00:53:27Z,EXIT,34YYi6UoNBhfDALMsv6WSq9yKQBWfQP42TYKTtv7cNzX,QROG / SOL,0,6.49806477051e-05,100.0,timeout,-5.11,-5.11,311.72,exit_bar=2026-12-10T00:52:00Z,control
+2026-12-10T00:55:03Z,ENTRY,Bp37kvVqZuEwYbu7deAHLbrJht6z7yQetHFRN97gGfjA,MAYHEM G / SOL,0,9.44828197488e-06,100.0,control_no_momentum,,,311.72,score=0.00 momentum=0%,control
+2026-12-10T00:56:26Z,FAILED,FAsPg7VyLa86oUicn4qEtP5Q2EBBfCMnbfoMaM7Eq5iX,ONLYUP / SOL,0,2.47780709554e-05,0,tx_failed,-0.5,,311.72,"buy reverted, tip lost",control
+2026-12-10T00:59:26Z,ENTRY,CP3nEvA6ZCw67m75T9FQ2Bn6FaJPZ6XMZ39cDrTMmjBC,BTC / USDC,0,0.00181665846464,100.0,control_no_momentum,,,311.72,score=0.00 momentum=0%,control
+2026-12-10T01:00:56Z,ENTRY,FyevuNxx2SCQmCBj9zGzaK4CDL3y8KqdcHyVTUsx17C7,Netflix / SOL,0,3.33605678398e-05,100.0,research_failed,,,311.72,score=0.00 momentum=25%,mom
+2026-12-10T01:03:56Z,ENTRY,EgorWFwXR6PNDtPxLxvCS1Nurrn2oV8jksaBFwmF7AiN,DRUNK / SOL,0,7.13909958768e-06,100.0,control_no_momentum,,,311.72,score=0.00 momentum=0%,control
+2026-12-10T01:03:56Z,ENTRY,Hgm6bHhRXaxs3E1f6kC29zFeS52fUx7FiXP3RwiiuMEk,BTC / WBTC,0,5.64409732523e-06,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-43%,control
