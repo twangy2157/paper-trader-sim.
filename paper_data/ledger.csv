@@ -24517,3 +24517,12 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-10T17:43:32Z,ENTRY,Ghae5hrUGqMyfHS8WV1u8CUVKQ4EoJ8AzgWMuFhymaMq,CHOMP / SOL,0,7.97167397922e-06,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-0%,control
 2026-12-10T17:46:25Z,EXIT,HWJjC3gzZSM4UbcL4MNp5Fe4KJvY4bq3LPrvndFiriW5,ZINU / SOL,0,9.30137477366e-05,100.0,timeout,-5.41,-5.41,311.72,exit_bar=2026-12-10T17:45:00Z,mom
 2026-12-10T17:46:25Z,ENTRY,A52FPSPweUz9ifGcC9FR8Z9smuHF1qzqzioT7Kj8quuJ,ELLIE / PUMP,0,6.3490423901e-06,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-77%,control
+2026-12-10T17:49:26Z,EXIT,8TJoorZ59YVEQwavbGk1fHkb1EetXp5rL5R9kySd1ko3,call / SOL,0,0.000119792921224,100.0,rug,-100.02,-100.02,311.72,exit_bar=2026-12-10T17:48:00Z,mom
+2026-12-10T17:49:26Z,ENTRY,484wMPpoS23WRaHgPdKGMtURCVNJrnheg42gVo7oLsv8,ON A HOE / SOL,0,8.75286133128e-06,100.0,control_no_momentum,,,311.72,score=0.00 momentum=0%,control
+2026-12-10T17:50:56Z,ENTRY,ASt6sGysy1NuJ8yZyPeBjbDjsWyoQv1VGBzCFCt7y47R,PUMPCHAN / SOL,0,2.84103101639e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-57%,control
+2026-12-10T17:50:56Z,ENTRY,3esT3oz1TSV5UedCUNmsQyiWNi6HEPfFEzQhyKnU7ese,AU79 / SOL,0,1.03988595493,100.0,control_no_momentum,,,311.72,score=0.00 momentum=1%,control
+2026-12-10T17:52:27Z,ENTRY,HAPNWss862vdJZP3tm5wnFhYWoSSTJo2R7HG5RCjeH6s,TWO / SOL,0,9.68676879874e-06,100.0,research_failed,,,311.72,score=0.00 momentum=113%,mom
+2026-12-10T17:53:57Z,ENTRY,CC1BSCEqF1nh9kENsTuJvFCYq2QhXrhXWS46vcLsU8dY,ELLIE / SOL,0,1.24645563616e-05,100.0,research_failed,,,311.72,score=0.00 momentum=13%,mom
+2026-12-10T17:55:28Z,ENTRY,9iq1PjMhEi5tjt46e1nmVKjLiLqaK3PqKJiqdrv2etEA,TWO / SOL,0,2.21093828534e-06,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-94%,control
+2026-12-10T17:56:58Z,ENTRY,6r2d7NY8SDtp3G3VpDpJW5M7PVs5Dsd5Ez4kP7Kox7sA,CHARLOT / SOL,0,1.41455416614e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-23%,control
+2026-12-10T17:56:58Z,ENTRY,FXxqi2YgseyR2Nt6Xy6RmA1oqGAg4fPbWxSG264yB8G5,QBTC / SOL,0,1.88535307558e-05,100.0,research_failed,,,311.72,score=0.00 momentum=67%,mom
