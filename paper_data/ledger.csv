@@ -24500,3 +24500,6 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-10T17:08:56Z,ENTRY,6TiCAtHsaigPxPbF4Mehwmexz2x72vh99zt8sotxV1dP,JtgFlix / SOL,0,1.997668457e-05,100.0,dip_after_drop,,,311.72,score=0.00 momentum=-28%,dip
 2026-12-10T17:11:58Z,EXIT,HQtBy2njQWyrPjpHZ7t66Nxsu4LicgTGRpetMP9Hoi86,clav / SOL,0,7.303733601e-06,100.0,timeout,-11.9,-11.9,311.72,exit_bar=2026-12-10T17:10:00Z,control
 2026-12-10T17:13:29Z,ENTRY,CrgaicEwrSHpmZqaXN4pzf7qogYvR56Q7sNf6npfJXtf,STRN / SOL,0,0.000227724229383,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-59%,control
+2026-12-10T17:21:08Z,ENTRY,EdXDmjt1fzZmhZFHBtmLNiXrtuB7pWmMiHMTTznFVGkX,ZETA / SOL,0,6.97445058655e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=6%,control
+2026-12-10T17:22:31Z,ENTRY,9XYKDccJoAAu2JDF463zTv3v5EbjQQLMELq8t9Qkqa7b,P=NIS / SOL,0,2.53957075089e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-0%,control
+2026-12-10T17:25:17Z,ENTRY,GwnYcQoCqYfaVGmMXuhsT9bbdkd2FDZDBALptG7HJqa3,GBDP / USDT,0,1.3024964858,100.0,control_no_momentum,,,311.72,score=0.00 momentum=0%,control
