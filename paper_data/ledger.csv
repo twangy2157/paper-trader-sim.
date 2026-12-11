@@ -24811,3 +24811,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-11T14:12:20Z,EXIT,D9xG7JkBJVFMu5sxX8TLJtrXaPZBiBhyChUiAXPRK2Uu,MOONCAT / SOL,0,6.44208359085e-05,100.0,timeout,-5.03,-5.03,311.72,exit_bar=2026-12-11T14:11:00Z,mom
 2026-12-11T14:13:43Z,ENTRY,zz3xLBTaEaF3kBCmhmSHpPzromJas96uPE2iUmQTsXE,Neymar / SOL,0,1.82318766411e-05,100.0,research_failed,,,311.72,score=0.00 momentum=11%,mom
 2026-12-11T14:13:43Z,ENTRY,tqErjWgPW8Mwob6KhQNmdUV3wRFhD7jK2yz3gx84exS,CIA / SOL,0,1.43886584821e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-5%,control
+2026-12-11T14:18:29Z,ENTRY,FHfrNez6erdbPC4ag2C3EFdFLp8cocHugrEnQMK2CsQD,MOONCAT / SOL,0,1.48968051735e-08,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-100%,control
+2026-12-11T14:19:59Z,ENTRY,D8w4AeZraeSdfpFyhJZCFTig9aEVofhmfwJ15Dk1jaRA,SpaceX / SOL,0,4.30707430057e-05,100.0,research_failed,,,311.72,score=0.00 momentum=56%,mom
+2026-12-11T14:23:08Z,ENTRY,2iU345xYEZUB9FW56hZrRa5oz8HPgeLAveKPKoJuZLZs,Santa Dog / SOL,0,6.2475134077e-05,100.0,proven_pool,,,311.72,age=128min,proven
+2026-12-11T14:24:32Z,ENTRY,4NZ1zrbZryRVzRBPjSTR47WRUT9GhmSw6q6ZYKJ4QYww,OTCHY / SOL,0,9.96915718847e-05,100.0,research_failed,,,311.72,score=0.00 momentum=125%,mom
+2026-12-11T14:26:02Z,ENTRY,FabvGvuawVHsUVXTbH8id4EDHmXUs1vQgH5ZfiJhuWUZ,MOONCAT / SOL,0,3.31404579755e-05,100.0,research_failed,,,311.72,score=0.00 momentum=21%,mom
