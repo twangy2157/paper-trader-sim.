@@ -24816,3 +24816,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-11T14:23:08Z,ENTRY,2iU345xYEZUB9FW56hZrRa5oz8HPgeLAveKPKoJuZLZs,Santa Dog / SOL,0,6.2475134077e-05,100.0,proven_pool,,,311.72,age=128min,proven
 2026-12-11T14:24:32Z,ENTRY,4NZ1zrbZryRVzRBPjSTR47WRUT9GhmSw6q6ZYKJ4QYww,OTCHY / SOL,0,9.96915718847e-05,100.0,research_failed,,,311.72,score=0.00 momentum=125%,mom
 2026-12-11T14:26:02Z,ENTRY,FabvGvuawVHsUVXTbH8id4EDHmXUs1vQgH5ZfiJhuWUZ,MOONCAT / SOL,0,3.31404579755e-05,100.0,research_failed,,,311.72,score=0.00 momentum=21%,mom
+2026-12-11T14:27:32Z,EXIT,nvib6ESNT9kiMyhdn7jU6xhsLgBo9H3xKzGpCPtpecN,STRANGER / SOL,0,4.28895888316e-05,100.0,timeout,-5.92,-5.92,311.72,exit_bar=2026-12-11T14:26:00Z,mom
+2026-12-11T14:29:02Z,EXIT,9bkKA3wjXeEMzae9wmoTyFDvgm1akUYTLLdSKDCQBMtC,STRANGER / SOL,0,8.79160211252e-05,100.0,timeout,-5.02,-5.02,311.72,exit_bar=2026-12-11T14:27:00Z,mom
+2026-12-11T14:30:26Z,ENTRY,CjN8VRcapusLbRkDwit9r1DgqyZUttJ1wvhKtcMGdWqE,JINU / SOL,0,9.81660402213e-06,100.0,control_no_momentum,,,311.72,score=0.00 momentum=0%,control
+2026-12-11T14:31:56Z,FAILED,9DmmdycG44WN6PdPZHZqbd218oQWnuBoaWW8P2ZshPW5,CAT / SOL,0,2.80817605806e-05,0,tx_failed,-0.5,,311.72,"buy reverted, tip lost",mom
+2026-12-11T14:34:57Z,ENTRY,9oGDNLvhZm9DrfYQPpL8CZQ6g2Ah2G3LCA5TZsUc9oCA,AC / SOL,0,2.13433943981e-05,100.0,research_failed,,,311.72,score=0.00 momentum=74%,mom
