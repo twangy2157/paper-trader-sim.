@@ -25076,3 +25076,5 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-12T22:14:10Z,EXIT,5XZ4Siz3Sf6HTAif4gKXet4EYxZ5nyvAb3rKUbjtvEaD,TA / SOL,0,1.1305815472e-06,100.0,rug,-98.08,-98.08,311.72,exit_bar=2026-12-12T11:20:00Z,mom
 2026-12-12T22:14:10Z,ENTRY,ESH1wEnyK1myCXNA5ypuXQLeGYjNhbRboBXqsCVUa7H5,OWL / SOL,0,7.75250444397e-06,100.0,control_no_momentum,,,311.72,score=0.00 momentum=0%,control
 2026-12-12T22:15:35Z,EXIT,7UX4ogxJNtDJ4UhKoVktW5XWJeBsVTUbQpAYU4djM9BA,CRAB / SOL,0,4.12885375297e-05,100.0,timeout,-4.18,-4.18,311.72,exit_bar=2026-12-12T12:18:00Z,mom
+2026-12-12T22:17:22Z,ENTRY,srxSokR9rP9aNtPBfD7cLfKoq6kE8KJpXKYH3uqRNW5,SNAIL / SOL,0,6.78466907035e-06,100.0,control_no_momentum,,,311.72,score=0.00 momentum=0%,control
+2026-12-12T22:24:47Z,ENTRY,J7Kjc8rKdcS6tkjKRw6vigKEjD99c33ZRW1vtdmdv71,SAVPIR / SOL,0,8.03678704972e-06,100.0,control_no_momentum,,,311.72,score=0.00 momentum=0%,control
