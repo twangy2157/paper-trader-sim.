@@ -24954,3 +24954,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-12T08:16:18Z,ENTRY,54bBc8idGANU1gzaWoD4ExgXBfqmkSq838mcNqXb7FGA,QBTC / SOL,0,9.02345328868e-06,100.0,research_failed,,,311.72,score=0.00 momentum=50%,mom
 2026-12-12T08:19:22Z,EXIT,5ybdNPttaJ6WGHY24bMDv4U33FHpQNa1hrZgKaMNm5Wi,ZETA / SOL,0,9.85225292904e-05,100.0,timeout,15.6,15.6,311.72,exit_bar=2026-12-12T08:18:00Z,control
 2026-12-12T08:20:47Z,ENTRY,E8TmcxBx2yaAUXw7Cbxc6ZAbQJkfLig3guf5DzG5EV9J,MOONCAT / SOL,0,1.37963607563e-05,100.0,research_failed,,,311.72,score=0.00 momentum=297%,mom
+2026-12-12T08:23:50Z,FAILED,wbrMBPXBPdkKutiKFshheWwZNdfK2MfFs8LcaCVSoKk,Tori / SOL,0,7.28409257385e-05,0,tx_failed,-0.5,,311.72,"buy reverted, tip lost",mom
+2026-12-12T08:23:50Z,ENTRY,2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4,BROK / WBTC,0,6.34802714887e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-10%,control
+2026-12-12T08:25:29Z,ENTRY,5qJCYPFhxC8KNahbfgkt1geFh94mqbdtHqeesQVfEjd,BROK / SOL,0,5.06971224286e-05,100.0,research_failed,,,311.72,score=0.00 momentum=119%,mom
+2026-12-12T08:28:25Z,ENTRY,7AYmoYPwFSyEhrVmstDdw6t1mLHJgSrnKZx8kmzJhkSV,BEAT / SOL,0,6.51558573432e-05,100.0,proven_pool,,,311.72,age=131min,proven
+2026-12-12T08:28:25Z,ENTRY,9vnscU225NaMuWJYqrR3mSmmshTYD111uUXMsvLEHjb2,Ap / SOL,0,1.25731051431e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=0%,control
+2026-12-12T08:29:57Z,ENTRY,E65nzx5fFRFWHcRLK9vhKCLFnk9YVBjHaqhprAtdaz1X,BROK / SOL,0,2.29198727021e-05,100.0,research_failed,,,311.72,score=0.00 momentum=72%,mom
