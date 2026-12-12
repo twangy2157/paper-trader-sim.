@@ -25088,3 +25088,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-12T22:34:13Z,ENTRY,5oNkdEvzYHoFDRJY6dVDFLVdybBZi1JhKvcAPFinTRSR,ATTENTION / SOL,0,0.00027785299951,100.0,research_failed,,,311.72,score=0.00 momentum=267%,mom
 2026-12-12T22:35:38Z,ENTRY,Ep1UrHPa4wdutrhZckj51Pn4zXSwXGF5N4MyGhknzmRi,BITCOIN / WBTC,0,1.51005759882e-05,100.0,research_failed,,,311.72,score=0.00 momentum=104%,mom
 2026-12-12T22:37:18Z,ENTRY,H2ye9F321aEkqtwmKerBo9uGWfYZeaMxYY7m5Q62oqeE,SMH / SOL,0,1.3241157263e-05,100.0,research_failed,,,311.72,score=0.00 momentum=30%,mom
+2026-12-12T22:38:49Z,ENTRY,9MUwZZZSTYchGhGdj55j9H2xZcKrAxSpE7mBC6Rbpa7G,Optimus / SOL,0,5.37789887278e-05,100.0,research_failed,,,311.72,score=0.00 momentum=14%,mom
+2026-12-12T22:40:28Z,ENTRY,8M8hLjyvUcLwD29hQxy8umSRp7VnC6ncqj6naLz4X54p,梁杰财 / SOL,0,1.87999747978e-05,100.0,research_failed,,,311.72,score=0.00 momentum=21%,mom
+2026-12-12T22:42:00Z,ENTRY,4VNtNxeWzJuQBdBaw1SmmfkEjBPtJyRagMA2abcMmAfW,NBR / SOL,0,6.38057172991e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=6%,control
+2026-12-12T22:44:49Z,FAILED,5eFL3u6Hcv9vVoQaHLf79wtccLbz1dFws9pPrSUtuP4,EVILGPT / SOL,0,4.15940447949e-05,0,tx_failed,-0.5,,311.72,"buy reverted, tip lost",mom
+2026-12-12T22:44:49Z,FAILED,CBSRc8pBLJHvcEwk1zNiPTK2SfaQo3ChioYEa1vRoKNx,BROCKEN / USDC,0,5.0174195086e-06,0,tx_failed,-0.5,,311.72,"buy reverted, tip lost",control
+2026-12-12T22:46:29Z,ENTRY,7WZwDHoFki4RcxoD2Pzr1KEhejYZ8zbXhD9P4VvLNtam,$BWIZ / SOL,0,8.92243643243e-06,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-0%,control
