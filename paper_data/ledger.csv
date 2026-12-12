@@ -24960,3 +24960,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-12T08:28:25Z,ENTRY,7AYmoYPwFSyEhrVmstDdw6t1mLHJgSrnKZx8kmzJhkSV,BEAT / SOL,0,6.51558573432e-05,100.0,proven_pool,,,311.72,age=131min,proven
 2026-12-12T08:28:25Z,ENTRY,9vnscU225NaMuWJYqrR3mSmmshTYD111uUXMsvLEHjb2,Ap / SOL,0,1.25731051431e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=0%,control
 2026-12-12T08:29:57Z,ENTRY,E65nzx5fFRFWHcRLK9vhKCLFnk9YVBjHaqhprAtdaz1X,BROK / SOL,0,2.29198727021e-05,100.0,research_failed,,,311.72,score=0.00 momentum=72%,mom
+2026-12-12T08:33:07Z,ENTRY,7vjAchKzqg6KoUwXfg7GcaGBcachsfxdPfjmMGPEeTWA,CATOSHI / SOL,0,3.58018207906e-05,100.0,research_failed,,,311.72,score=0.00 momentum=79%,mom
+2026-12-12T08:37:29Z,EXIT,eHVjuQsdeFuzFcbopDM2CN6dDayzUdobUAt17dBGQ5E,CASPER / SOL,0,1.59841615388e-05,100.0,timeout,-6.02,-6.02,311.72,exit_bar=2026-12-12T08:36:00Z,mom
+2026-12-12T08:39:01Z,ENTRY,B9r5NqTA6KfzCQXRt9gLqDf2LJUmVjBkCGF7JNkX1Kon,Punch / SOL,0,0.000175221698578,100.0,proven_pool,,,311.72,age=135min,proven
+2026-12-12T08:40:25Z,ENTRY,AXqwkDkJVTgKB7aAd12Lzti5jxS6k2gThmen9h3ZEaRj,BROK / SOL,0,9.66497462578e-05,100.0,research_failed,,,311.72,score=0.00 momentum=20%,mom
+2026-12-12T08:41:58Z,ENTRY,4xKyWwWYRjfpb9hTTRUwP2i3ANhqVjsjkSz3XmpeS9vt,2026 / SOL,0,1.95951305145e-05,100.0,research_failed,,,311.72,score=0.00 momentum=61%,mom
