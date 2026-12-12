@@ -24965,3 +24965,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-12T08:39:01Z,ENTRY,B9r5NqTA6KfzCQXRt9gLqDf2LJUmVjBkCGF7JNkX1Kon,Punch / SOL,0,0.000175221698578,100.0,proven_pool,,,311.72,age=135min,proven
 2026-12-12T08:40:25Z,ENTRY,AXqwkDkJVTgKB7aAd12Lzti5jxS6k2gThmen9h3ZEaRj,BROK / SOL,0,9.66497462578e-05,100.0,research_failed,,,311.72,score=0.00 momentum=20%,mom
 2026-12-12T08:41:58Z,ENTRY,4xKyWwWYRjfpb9hTTRUwP2i3ANhqVjsjkSz3XmpeS9vt,2026 / SOL,0,1.95951305145e-05,100.0,research_failed,,,311.72,score=0.00 momentum=61%,mom
+2026-12-12T08:43:36Z,EXIT,3jLsUMR5FLNBzx2RiXzdmXSGUVWUKtXnt1D1A7gJhGop,EVIL / SOL,0,1.28458583455e-05,100.0,timeout,-6.73,-6.73,311.72,exit_bar=2026-12-12T08:41:00Z,control
+2026-12-12T08:43:36Z,ENTRY,F5sceJF537Lz3yTk2HzgHbGfPaumtxrPtKb4Pnt5heMu,BROK / SOL,0,4.19724619163e-05,100.0,research_failed,,,311.72,score=0.00 momentum=12%,mom
+2026-12-12T08:49:44Z,ENTRY,9AoPbPi6RK2XWvHUznypCfnz6pFi6qEiPNk9LtBC61iq,goonman / SOL,0,1.04848554612e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-11%,control
+2026-12-12T08:49:44Z,ENTRY,5hDQW86UhYkaxjLA3zjvQ8iSsZzYAe2e9yU71RHhmC2Z,QRL / SOL,0,5.75931178878e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=7%,control
+2026-12-12T08:49:44Z,FAILED,A7n5jzjCT1EZZu32vbd2y2weBUnT591JrEDwxnJ9BM8M,QBTC / SOL,0,5.62753564557e-06,0,tx_failed,-0.5,,311.72,"buy reverted, tip lost",control
