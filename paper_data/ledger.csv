@@ -24977,3 +24977,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-12T09:00:41Z,ENTRY,D7X3BJt2LKRJtTScTBrBhDKcQa1zGbpWtHnoDnNHyCSH,RICK / SOL,0,1.07107904014e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=0%,control
 2026-12-12T09:02:21Z,ENTRY,6SD1aeYaZBdcsWGafBJSgd2PikTZH1bq5vWXidT96xX6,梁杰财 / SOL,0,1.63320172325e-05,100.0,research_failed,,,311.72,score=0.00 momentum=31%,mom
 2026-12-12T09:03:46Z,ENTRY,5K7Jvj7p4moXnKWcBzDBqhU3y2YHwifsg6Vo5Yryp43W,2026 / SOL,0,7.19490127728e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=9%,control
+2026-12-12T09:05:24Z,ENTRY,UkonaF7eSG5jzkJWd3mqNPJsu1A2A8FnwajW33tv4V2,HDG / SOL,0,8.36565619306e-06,100.0,control_no_momentum,,,311.72,score=0.00 momentum=0%,control
+2026-12-12T09:06:49Z,ENTRY,5h4UzUTuvoC7q4Hd9mWs9u4HqigNqwXws7Yny19qrvs1,Boar / SOL,0,0.000105025381048,100.0,research_failed,,,311.72,score=0.00 momentum=217%,mom
+2026-12-12T09:08:28Z,EXIT,B3PUTSagXJYCpzvnSpFqoz4xZUY3Cq7RfSeqpkqhGpjh,INUX / SOL,0,8.49553971457e-06,100.0,timeout,-11.09,-11.09,311.72,exit_bar=2026-12-12T09:07:00Z,control
+2026-12-12T09:11:26Z,ENTRY,HZskqZ8CFZgRPqMYybRT89np2W4EYxDhoAX4JMyXGJYg,ezra / SOL,0,5.7421028972e-05,100.0,research_failed,,,311.72,score=0.00 momentum=92%,mom
+2026-12-12T09:12:58Z,ENTRY,4gGn5k9bb1enRzL1yKoMepsj21jHSkwXr8eRZ3GN9QZm,FOMO / USDC,0,1.52746961685e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=0%,control
+2026-12-12T09:14:29Z,EXIT,9K65varKA95R29KVPq2kftdb7BbpJFnCj9orB4bXemTz,BROK / SOL,0,2.59523013927e-08,100.0,rug,-100.79,-100.79,311.72,exit_bar=2026-12-12T08:12:00Z,control
