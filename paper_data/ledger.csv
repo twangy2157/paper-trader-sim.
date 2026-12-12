@@ -25094,3 +25094,12 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-12T22:44:49Z,FAILED,5eFL3u6Hcv9vVoQaHLf79wtccLbz1dFws9pPrSUtuP4,EVILGPT / SOL,0,4.15940447949e-05,0,tx_failed,-0.5,,311.72,"buy reverted, tip lost",mom
 2026-12-12T22:44:49Z,FAILED,CBSRc8pBLJHvcEwk1zNiPTK2SfaQo3ChioYEa1vRoKNx,BROCKEN / USDC,0,5.0174195086e-06,0,tx_failed,-0.5,,311.72,"buy reverted, tip lost",control
 2026-12-12T22:46:29Z,ENTRY,7WZwDHoFki4RcxoD2Pzr1KEhejYZ8zbXhD9P4VvLNtam,$BWIZ / SOL,0,8.92243643243e-06,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-0%,control
+2026-12-12T22:49:33Z,ENTRY,EaGpSyooY7uuMb4pBWECrd8Kw6kDCbCQhkPmV8HugiGy,microduck / SOL,0,1.78542828723e-05,100.0,research_failed,,,311.72,score=0.00 momentum=19%,mom
+2026-12-12T22:49:33Z,ENTRY,5iqgrXGdSyxUZ8qWf7j6yukQwwRG5gEQt1AQHCTL8Jot,police / SOL,0,1.03454501562e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-7%,control
+2026-12-12T22:51:12Z,ENTRY,3mSaKzCBaagijKnh7JvXxUKfnQVadNi3oejGazrYjiZB,BOOM / SOL,0,0.000201571604432,100.0,research_failed,,,311.72,score=0.00 momentum=44%,mom
+2026-12-12T22:52:30Z,ENTRY,D89joiNPcdKyfp2fzq1uHpJKRhSJrhL5iyXQ7RepLP6w,Optimus / SOL,0,5.26411487881e-05,100.0,research_failed,,,311.72,score=0.00 momentum=13%,mom
+2026-12-12T22:52:30Z,ENTRY,HF3jySukP59guhCFA1VkpPa14Vc7UVDfciW2i4KjTj4H,UNPLUG / SOL,0,3.89416924719e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=3%,control
+2026-12-12T22:54:09Z,ENTRY,BSDuAU9yXNDqdFSwbcqEMBiuK9URqH9FWBdsW3XgYGQe,Wow / SOL,0,3.57863422004e-05,100.0,research_failed,,,311.72,score=0.00 momentum=340%,mom
+2026-12-12T22:55:34Z,ENTRY,Bw46apHhzSL5YA6oainrV4oTMeqxtvrW9r3gPUwwt9Lx,AUAI / SOL,0,1.3225107984e-05,100.0,research_failed,,,311.72,score=0.00 momentum=26%,mom
+2026-12-12T22:57:13Z,ENTRY,7tgvVDYVZKPzDox5WQHCvQge5A4aSPaMwnc5uya3W67U,‮EDAHS / SOL,0,0.000288357683999,100.0,research_failed,,,311.72,score=0.00 momentum=11%,mom
+2026-12-12T22:58:38Z,ENTRY,3ZdbY6djuaNzX3QdwmfnxuLjBRiustJcyr35FMy6mbWL,Unplug / SOL,0,0.000222202625514,100.0,research_failed,,,311.72,score=0.00 momentum=155%,mom
