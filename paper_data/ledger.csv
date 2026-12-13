@@ -25194,3 +25194,13 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-13T01:26:44Z,ENTRY,8VefYFvhonDZPHj1hH1PVGKKg9vdhdXPRR7nBJQV3T6q,BTC / SOL,0,4.09241309527e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-20%,control
 2026-12-13T01:26:44Z,ENTRY,6df71g6SRDwCoYfmaEoweZL4xWoZXEsuj6ndKJe6wYSS,CONCENTRIC / SOL,0,3.49526254784e-08,100.0,control_no_momentum,,,311.72,score=0.00 momentum=0%,control
 2026-12-13T01:28:23Z,EXIT,AicRYAKeHjwCWUW2ihrSZkpafqoQ83AhBGLwXzw7NzYY,BEPE / SOL,0,0.000803443950816,100.0,tp,93.57,93.57,311.72,exit_bar=2026-12-13T00:43:00Z,mom
+2026-12-13T01:31:34Z,EXIT,4Mn27mYqyxnxXNFSj6wZvCSDu6ERQgWoJJ7WvtNRpm9z,BODEN / SOL,0,0.000112621535494,100.0,tp,46.69,46.69,311.72,exit_bar=2026-12-13T00:32:00Z,mom
+2026-12-13T01:31:34Z,ENTRY,5brQbSGpxEHnMwpF46YDatguK2z6UTVJairyLPyNB2qq,FOOLCOIN / WBTC,0,0.000468269182389,100.0,research_failed,,,311.72,score=0.00 momentum=106%,mom
+2026-12-13T01:33:13Z,ENTRY,9dQoxnQkcczi4nkzBSwExQBSVx8V4AjPqiJU7nvCxDCB,BURNT / SOL,0,8.82148521475e-05,100.0,research_failed,,,311.72,score=0.00 momentum=181%,mom
+2026-12-13T01:34:38Z,ENTRY,CqWUyaPrGox8y3RgPCnkwKiFs3o9bZiTcP3Fg71uLPAZ,$HAVOC / SOL,0,9.36229766223e-06,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-40%,control
+2026-12-13T01:36:18Z,EXIT,7cN1BjkXjqJGGR3gUDMHWfn5aQ2mJVDx1sdFq2yosW3r,RICK / SOL,0,7.84165641467e-06,100.0,timeout,-9.0,-9.0,311.72,exit_bar=2026-12-13T01:35:00Z,control
+2026-12-13T01:37:43Z,ENTRY,3HhjPttun3Wr1DzHUKtwk6bPyniisjYf57vBXGAHay59,TRUMPMAS / SOL,0,0.000136309418517,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-6%,control
+2026-12-13T01:37:43Z,ENTRY,2YubRgdHi6Juk2t2Fo2Gz62pokFrqrnWEv6x6AHb1rCZ,PT / SOL,0,1.29155891e-05,100.0,research_failed,,,311.72,score=0.00 momentum=17%,mom
+2026-12-13T01:37:43Z,ENTRY,6WK1pb9kGLJq725qcomAqkuPsmRV5Wec16Zr2CBmNAR4,FLUFFYWH / SOL,0,2.23090808381e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=0%,control
+2026-12-13T01:39:22Z,ENTRY,FLDKFNVCxYE8RareQdDhprhj5wC5Qhav4rLRK849BZMJ,LOWBATT / SOL,0,1.26087827229e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-0%,control
+2026-12-13T01:40:47Z,ENTRY,2jWc4xz9YVqB6hv4YUsVrRWar9vryknRnuDGrWFrudzU,TEDDIES / SOL,0,7.5226701049e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=5%,control
