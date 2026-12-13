@@ -25434,3 +25434,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-13T15:52:59Z,ENTRY,Ayti6JaGYtqKSpLxZxMTLqLbJzZdqShT2j4Fr9jotaFD,MOONCAT / SOL,0,0.0817785962171,100.0,control_no_momentum,,,211.72,score=0.00 momentum=1%,control
 2026-12-13T15:56:08Z,EXIT,Au4TtHmBJCPGBA5YU8XPZrYEpJt8noqn5ywSq2jntyEh,USQR / SOL,0,7.79161066995e-05,100.0,timeout,17.34,17.34,211.72,exit_bar=2026-12-13T15:54:00Z,control
 2026-12-13T15:57:32Z,EXIT,BSjKdpRELpGvx8Usg5jwhusRHajfEaTjWDZTQ3BhQAx6,YOMI / SOL,0,8.34288588899e-06,100.0,sl,-34.44,-34.44,211.72,exit_bar=2026-12-13T15:00:00Z,control
+2026-12-13T16:00:33Z,ENTRY,G6Xx3yo5KdARczvwzGWo6VEKVgWDG5HN3jrgiuHujNhP,QBTC / SOL,0,6.60490661805e-06,100.0,research_failed,,,211.72,score=0.00 momentum=55%,mom
+2026-12-13T16:03:28Z,ENTRY,2jxUWFzrRaLcUVHxf8CSV1poMKJQuhmjKqQmJSogTsbe,VOICECLU / SOL,0,2.30181205741e-05,100.0,control_no_momentum,,,211.72,score=0.00 momentum=-0%,control
+2026-12-13T16:04:59Z,ENTRY,ActjhmeR64ny1WUakT2tyvdwwsVSPoNrMDc6uLb5836K,MC / SOL,0,0.000117592963621,100.0,research_failed,,,211.72,score=0.00 momentum=190%,mom
+2026-12-13T16:06:30Z,ENTRY,8zoGVq888f5JAcNXrHBdGmYz2oxuscgCnXReeyDUx3DG,MC / SOL,0,1.25336551937e-05,100.0,research_failed,,,211.72,score=0.00 momentum=42%,mom
