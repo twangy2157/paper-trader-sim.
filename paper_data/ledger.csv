@@ -25268,3 +25268,10 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-13T03:06:15Z,EXIT,EiktVJGGhoDwFuTzvRKHikWCPE6ZLnWzUkjjeB7KMBNP,SATS / WBTC,0,0.000587672434501,100.0,sl,-35.08,-35.08,311.72,exit_bar=2026-12-13T02:05:00Z,mom
 2026-12-13T03:07:40Z,ENTRY,z6VRE4cxbo7m84MkQpKUpSekEzXbjZNUse9bzZT3vUa,STOKER / SOL,0,8.84851029913e-05,100.0,research_failed,,,311.72,score=0.00 momentum=53%,mom
 2026-12-13T03:07:40Z,ENTRY,7HwBM5Sya6Tzqr12e5G79PApLN9anJk3b8j8HL2CgT8c,MBAPPE / SOL,0,0.179763972415,100.0,control_no_momentum,,,311.72,score=0.00 momentum=0%,control
+2026-12-13T03:09:26Z,ENTRY,FjMivWZ7chF2QmxjFam5SYcUjv4RWw8tgWfuedvsEjEn,Floor / SOL,0,7.26343202847e-05,100.0,control_no_momentum,,,311.72,score=0.00 momentum=-3%,control
+2026-12-13T03:12:31Z,EXIT,HvAe3KW47UXmrnhs9m5NBwfd2JZkT8YEoe1G98WKynY,GOTF / SOL,0,0.105608437803,100.0,timeout,-5.9,-5.9,311.72,exit_bar=2026-12-13T03:10:00Z,control
+2026-12-13T03:12:31Z,ENTRY,42Ket8JZvv3MCXzYVgVT7Fkgtj2optJj6sKqmTuEqw6t,KESTRIN / SOL,0,8.9903724441e-05,100.0,research_failed,,,311.72,score=0.00 momentum=49%,mom
+2026-12-13T03:14:03Z,FAILED,93r6cXcmvHRWV6zoKiC3UpHk7WSxB2D5k9osM3tveJ19,BRUNO / USDC,0,5.01074150756e-06,0,tx_failed,-0.5,,311.72,"buy reverted, tip lost",control
+2026-12-13T03:15:29Z,ENTRY,HgBihu3LXrUvadcyMsJgecfMczf6Gy5FRGoxcrTay3Qc,NOSWAPS / SOL,0,6.04340817443e-06,100.0,research_failed,,,311.72,score=0.00 momentum=12%,mom
+2026-12-13T03:17:01Z,ENTRY,GVA5M5Eq5Ykrm6dv6jjFLo3Myqe12fBpvXAzxQ5V8rgp,bob / SOL,0,7.43138743454e-06,100.0,control_no_momentum,,,311.72,score=0.00 momentum=0%,control
+2026-12-13T03:18:26Z,ENTRY,3aDqhfQoD5XDFMxXVawvcSUqrFHkjKjSyUYZXrppU7Ec,FAUCAT / SOL,0,1.59947974214e-05,100.0,research_failed,,,311.72,score=0.00 momentum=33%,mom
