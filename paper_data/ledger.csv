@@ -25709,3 +25709,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-14T11:47:28Z,ENTRY,T7RPgaJDwaN1xtkxHuAndVPfDmbhETTgLYgL7hxrEap,ALBINOMAS / SOL,0,1.41941782361e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=-0%,control
 2026-12-14T11:48:57Z,ENTRY,CE1oxGHdn5QDVtWqgbfjgMcAAEqzAu76ZdRXZwQGofCN,SSB / USDC,0,5.21295323206e-06,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
 2026-12-14T11:50:28Z,EXIT,bL2CmPDxsfwyE5e3nhmqcCyGwBVpFc4C3Dc5JJS4bgY,QRL / SOL,0,3.64738664718e-05,100.0,tp,-100.01,-100.01,357.21,exit_bar=2026-12-14T11:04:00Z,mom
+2026-12-14T11:52:05Z,ENTRY,2UCYJEyRjfqV9pTHNQi91Nd4EUUWdcuckMzwChR77Myp,CZJAK / SOL,0,4.80402230751e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=8%,control
+2026-12-14T11:54:59Z,FAILED,3DiqynNAf7V2axaGPSzb5NGkoMDsz9HLMo2uq6UA7gSu,Datacat / SOL,0,2.589294951e-05,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",mom
+2026-12-14T11:57:59Z,ENTRY,BoZw8CHSYehCiHBAKSg5G9X2n9AadRGCA4CzSBqU9J9E,dog retard / SOL,0,1.12490629969e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
+2026-12-14T11:59:29Z,EXIT,6r4peXuzWbbincupJtGAojYgz77U1ctigtJxWqQnPYpk,Black / SOL,0,3.77455481048e-05,100.0,sl,-100.02,-100.02,357.21,exit_bar=2026-12-14T11:01:00Z,mom
+2026-12-14T12:00:59Z,EXIT,9TBkTWkG1BfPrLuTrGW4Bt1NG6X9yxEq17WjyAWnPWzb,WEIGHTS / SOL,0,2.64354506908e-07,100.0,timeout,-5.32,-5.32,357.21,exit_bar=2026-12-14T11:58:00Z,control
