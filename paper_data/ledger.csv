@@ -25759,3 +25759,4 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-14T13:14:37Z,ENTRY,6hJyQgBuCu3mDjFfBFj7hn4w7nAzZe3h4HNGjgu28zRy,CARD / SOL,0,5.46907806149e-05,100.0,research_failed,,,357.21,score=0.00 momentum=41%,mom
 2026-12-14T13:14:37Z,FAILED,AcGwv4REoiV4AZhWSC8rVgcoyCU3GY6QFStZEMjrDHVq,MOKOA / SOL,0,9.98662180132e-06,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",control
 2026-12-14T13:14:37Z,FAILED,9sqndTov8ZHDUsTTpCG7fCMT9p9gZoT27Ju3Vtr2UGZ5,USOV / SOL,0,0.0955146410711,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",control
+2026-12-14T13:16:20Z,ENTRY,AEgjZXowG1NZ5Xwsj1zTQDHmVos785GwwB7WEBffov8F,NEX Ai / SOL,0,2.78687392323e-05,100.0,research_failed,,,357.21,score=0.00 momentum=102%,mom
