@@ -25678,3 +25678,13 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-14T11:05:37Z,ENTRY,AHv6zQXSR6cRJmTKn97NAzQphTXmWpMo58KGfgaTNXcm,Neo / SOL,0,1.26473341126e-05,100.0,research_failed,,,357.21,score=0.00 momentum=11%,mom
 2026-12-14T11:07:15Z,FAILED,6d6nHs5t7pENzc7RgwNWNGn3HttdbA6vfszptkWjWb2n,Neo / SOL,0,2.81766138106e-05,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",mom
 2026-12-14T11:08:38Z,FAILED,7Rdg4E7fCqqetaHGCt3A9jZ1caRjDxyNWwig9pdtFygd,WEIGHTS / SOL,0,4.64561698729e-05,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",control
+2026-12-14T11:10:21Z,ENTRY,A8hP5nuSJ7sX2deHsypajwP6Qxp9dfdDTdGySnhYY8C2,ABR / SOL,0,0.000729723734772,100.0,control_no_momentum,,,357.21,score=0.00 momentum=6%,control
+2026-12-14T11:10:21Z,ENTRY,Bs1F1YcUseAiKug8YZrEAbYi24dLD2w7BiEE3Bq2aToo,Snowloop / SOL,0,5.91630845549e-06,100.0,control_no_momentum,,,357.21,score=0.00 momentum=10%,control
+2026-12-14T11:11:44Z,EXIT,2efFtjytVvT1aupxyQsDeXFipPLg8qss8E6eJsEE5HHN,DOOYET / SOL,0,1.14108426149e-05,100.0,timeout,-6.88,-6.88,357.21,exit_bar=2026-12-14T11:10:00Z,mom
+2026-12-14T11:11:44Z,ENTRY,GYbaHjpbtdcxcMYMpcVic8hsnfS1AUXYvWYt5RKAwGUg,ORDILINK / SOL,0,7.4606549839e-06,100.0,research_failed,,,357.21,score=0.00 momentum=66%,mom
+2026-12-14T11:13:21Z,ENTRY,6Sr3wgzx8yCytSBquxVEqUjNALMNipLuhME3tDsM4xJ,PRIME / SOL,0,8.55721629848e-05,100.0,research_failed,,,357.21,score=0.00 momentum=50%,mom
+2026-12-14T11:14:45Z,EXIT,PMkitFJgUvYdYWXrQQuHgvPqbzsp5vTeC42WzTDwPqm,BELLMAN / SOL,0,3.39287506987e-05,100.0,rug,-100.02,-100.02,357.21,exit_bar=2026-12-14T11:13:00Z,mom
+2026-12-14T11:14:45Z,ENTRY,GTh6UUSaffpusFW2qwZCPYS5FbyQnz4JBek5PFrPZU8g,GLOOSH / SOL,0,6.08557145209e-05,100.0,research_failed,,,357.21,score=0.00 momentum=41%,mom
+2026-12-14T11:16:22Z,EXIT,8kC6SSzNEy3jiXraKKASc1Z1cfTrfQBAGf5ohL8gdZtn,WEIGHTS / SOL,0,3.77668636321e-05,100.0,tp,-100.01,-100.01,357.21,exit_bar=2026-12-14T10:26:00Z,mom
+2026-12-14T11:17:45Z,ENTRY,AUsjzsRLCyY1rfHrxu2BqjhYrdSRj66Ugx8CsWoD43g,XMAS PEPE / SOL,0,1.90419552031e-05,100.0,research_failed,,,357.21,score=0.00 momentum=43%,mom
+2026-12-14T11:19:16Z,FAILED,D6A5QftGZRMwCWzwsvoHLzyzZf7YArR6Two8qcbTNNHd,NOVA / SOL,0,4.7746783815e-05,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",mom
