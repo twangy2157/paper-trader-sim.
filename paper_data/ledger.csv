@@ -25751,3 +25751,11 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-14T13:00:57Z,ENTRY,2JS8zPEnf3MEuYviHPCE9XV7qQVvUsSyRXymZ41HjcP3,NYINU / SOL,0,7.36347973098e-06,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
 2026-12-14T13:02:27Z,ENTRY,CKRQrQMqjYiqBvi2wvnPW1co3at4cA4JURUhPoRY8e5,Inscribe / SOL,0,4.63731581832e-07,100.0,control_no_momentum,,,357.21,score=0.00 momentum=3%,control
 2026-12-14T13:03:58Z,ENTRY,6bWGmmyjhpGTgn2ns2Y62SZA5LiwF47PxoB8N8ucKDyk,MONO / SOL,0,0.000100400201989,100.0,research_failed,,,357.21,score=0.00 momentum=173%,mom
+2026-12-14T13:05:35Z,ENTRY,AfR1BPKMarEt8YQuvzG3YRVqXscD16G34MaDFiNCQobz,Inscribe / SOL,0,4.72766543866e-05,100.0,research_failed,,,357.21,score=0.00 momentum=19%,mom
+2026-12-14T13:07:13Z,EXIT,4KHMggPh4fA88mpySJToHiT7ZFuQHjAjDp4b94GzFdGc,SOOTS / SOL,0,1.02325323659e-05,100.0,timeout,-7.78,-7.78,357.21,exit_bar=2026-12-14T13:06:00Z,control
+2026-12-14T13:10:13Z,EXIT,CibUpDDBiW2SFcNBktYN2NHBE2DfuTKULrJcrba9Xysc,CyberChef / SOL,0,1.60979989512e-05,100.0,rug,-100.02,-100.02,357.21,exit_bar=2026-12-14T13:09:00Z,mom
+2026-12-14T13:11:36Z,FAILED,8t8KAoyJNdCWTGDjwSePYt5XmjisP6sWgxvzJW96D42d,XTC / SOL,0,1.90343813828e-05,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",mom
+2026-12-14T13:13:14Z,EXIT,4MWKkQjthX94p6wVho3rHYoCpW7BZKwvXazXLqBXhEXm,BUTTERBALL / SOL,0,2.63318714121e-05,100.0,timeout,-6.82,-6.82,357.21,exit_bar=2026-12-14T13:12:00Z,control
+2026-12-14T13:14:37Z,ENTRY,6hJyQgBuCu3mDjFfBFj7hn4w7nAzZe3h4HNGjgu28zRy,CARD / SOL,0,5.46907806149e-05,100.0,research_failed,,,357.21,score=0.00 momentum=41%,mom
+2026-12-14T13:14:37Z,FAILED,AcGwv4REoiV4AZhWSC8rVgcoyCU3GY6QFStZEMjrDHVq,MOKOA / SOL,0,9.98662180132e-06,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",control
+2026-12-14T13:14:37Z,FAILED,9sqndTov8ZHDUsTTpCG7fCMT9p9gZoT27Ju3Vtr2UGZ5,USOV / SOL,0,0.0955146410711,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",control
