@@ -25780,3 +25780,10 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-15T10:14:37Z,ENTRY,rD5xCwBbLJK5mSjTJro7uT1W3oW1UQLUmZdTuxs9ARV,edgekit / SOL,0,2.30163990244e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=8%,control
 2026-12-15T10:16:19Z,EXIT,AEgjZXowG1NZ5Xwsj1zTQDHmVos785GwwB7WEBffov8F,NEX Ai / SOL,0,5.57374784647e-05,100.0,tp,-100.01,-100.01,357.21,exit_bar=2026-12-14T13:46:00Z,mom
 2026-12-15T10:16:19Z,ENTRY,DYzFZimDGrmf1FQBZvsyNhiS2x5Tef7KFxtPE481EG9C,FRG / SOL,0,1.93032969629e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
+2026-12-15T10:18:08Z,ENTRY,bwtT2a486uSdaBHA1Suc3JhMXcDimzpjtHt6Gk2KTVh,max / SOL,0,1.68377769356e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=-0%,control
+2026-12-15T10:19:32Z,ENTRY,6EDKagr3vPyvcn1womx9ZAHty4QLgeKHHSruUWTRVP5D,real / SOL,0,1.34232481812e-05,100.0,dip_after_drop,,,357.21,score=0.00 momentum=-42%,dip
+2026-12-15T10:21:13Z,ENTRY,Amm1DycYAEzpvSUPd2gGDBo8AydFiSMW1erHgA38x7JV,BENJIEZ / SOL,0,9.96113874237e-06,100.0,control_no_momentum,,,357.21,score=0.00 momentum=-32%,control
+2026-12-15T10:22:40Z,ENTRY,5it8PB8gd84vVCAnzxcMR1a6yoma9jJ2rDgLbPCS7bTL,QOGE / SOL,0,2.80991910362e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=4%,control
+2026-12-15T10:25:43Z,ENTRY,3K5AjfrCJxJvafigCxr8pSdN1H4HFzmkkCrUb5T2HFd9,ACT / SOL,0,3.25709243017e-05,100.0,research_failed,,,357.21,score=0.00 momentum=22%,mom
+2026-12-15T10:25:43Z,ENTRY,D4wzxBYRpjt2tK6KCSjypDZBGgfWBwG13275XGkwp4Nu,Benchpad / SOL,0,1.15493798096e-07,100.0,control_no_momentum,,,357.21,score=0.00 momentum=-99%,control
+2026-12-15T10:27:22Z,ENTRY,6Ei9VnYWVN8CF5yCNxSViWXGcAaQcaftuJ6NayPzE4Bo,X / SOL,0,6.25079818474e-06,100.0,research_failed,,,357.21,score=0.00 momentum=17%,mom
