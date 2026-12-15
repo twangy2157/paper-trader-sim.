@@ -25884,3 +25884,6 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-15T12:43:48Z,ENTRY,34pHTdRmABZsQMyiJT2yogvs6QgeaUxfowJboFrzKiAA,LMAO / SOL,0,7.81850832856e-06,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
 2026-12-15T12:45:27Z,EXIT,5c31gxBjmyHWuKb5tN1edBMnUioaa66fwHQwP8p3vzEK,BEAT / SOL,0,0.00279090655176,100.0,rug,-100.02,-100.02,357.21,exit_bar=2026-12-15T12:44:00Z,mom
 2026-12-15T12:46:58Z,ENTRY,DnTUJjURGJYMkup4xLcadiyjMF3PvAuJLymhWjSJXkKW,SECRETWARS / SOL,0,3.66272266879e-05,100.0,proven_pool,,,357.21,age=135min,proven
+2026-12-15T12:53:20Z,ENTRY,E9kRZvW3TPWojp7PKDMZL87ZYnozndSJZqE1tKFeUwqD,HAMX / SOL,0,1.10959024362e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=1%,control
+2026-12-15T12:56:24Z,ENTRY,2xsLUtCXKbFt4WDggkaNkT4PDxTK2HCuWCotJ7aUNppP,WANTEDCL / SOL,0,6.7056472586e-06,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
+2026-12-15T12:57:48Z,ENTRY,DLzMJHmLrMcyYzpchGeGf6PABSDCaNWs7NWcQcYZia9p,Skydive / SOL,0,1.62499418901e-05,100.0,research_failed,,,357.21,score=0.00 momentum=160%,mom
