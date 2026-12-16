@@ -26254,3 +26254,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-16T17:26:39Z,FAILED,BcXPuCJR8SpjVBuUJQcLg5ij7RNXxwBWZ3dFXkzumFXj,SOLBRO / SOL,0,2.50446751467e-05,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",mom
 2026-12-16T17:28:17Z,EXIT,EUc4VCgTPzgBsPjhjkf7rrFQhQSY5LcA6BgPKCwAkHk5,EURC / USDT,0,1.14984956708,100.0,timeout,-6.52,-6.52,357.21,exit_bar=2026-12-16T12:15:00Z,control
 2026-12-16T17:28:17Z,ENTRY,Cj5P2TSiAaUdbPkrqF5JgzNte8cyfGYPnmNKZga3KnY4,OKKB / USDT,0,1.00006263947,100.0,control_no_momentum,,,357.21,score=0.00 momentum=-0%,control
+2026-12-16T17:37:06Z,EXIT,EpD4r8CUJzKnzmBFPmsYmebNBGe6eyJGBYgMGrWbpuAU,$SLJK / SOL,0,2.00290115415e-05,100.0,timeout,26.77,26.77,357.21,exit_bar=2026-12-16T12:15:00Z,control
+2026-12-16T17:38:30Z,EXIT,2nPAufxoTdrGbGfZ72qLbh5D6VHFmjJh162NMgCNdghQ,PUMP / SOL,0,2.82182911725e-05,100.0,tp,-100.01,-100.01,357.21,exit_bar=2026-12-16T11:51:00Z,mom
+2026-12-16T17:38:30Z,ENTRY,6TDsnekY9XkqKaHVcXYqawsdcrw12u2xP4VTxb2ymQXF,DOF / SOL,0,0.0796740439829,100.0,control_no_momentum,,,357.21,score=0.00 momentum=-0%,control
+2026-12-16T17:40:08Z,EXIT,86RaoCb9Ro1twDMto6vsmmvXDv48mMVnthLSF5h34Bka,HODL / SOL,0,2.19916499717e-05,100.0,rug,25.37,25.37,357.21,exit_bar=2026-12-16T12:27:00Z,control
+2026-12-16T17:40:08Z,ENTRY,Fpxo3pJRVznZz5HLExX7Jg71fTDYv4zyqa8dYVk4Svwy,ASSTRA / SOL,0,2.34426720122e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=-8%,control
