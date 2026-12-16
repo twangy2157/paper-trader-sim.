@@ -26312,3 +26312,14 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-16T20:54:48Z,ENTRY,9PEueFEhsxfSyg4tad2xZWPxSBSa2xdyBg8qfQvUAGQU,SMILE / SOL,0,1.06296063669e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=-26%,control
 2026-12-16T20:56:26Z,ENTRY,7PyEZpW8g7s74JcWAmqR8F4XgpjBmoo4j5xXWbvUsrt4,BUBBLE / SOL,0,0.00623640860138,100.0,research_failed,,,357.21,score=0.00 momentum=684%,mom
 2026-12-16T21:00:59Z,ENTRY,55YVTdPx6YtF7bryYkbgQXc1LxtBJebpPzwvwPDdDidx,ONE / SOL,0,3.00044366094e-05,100.0,research_failed,,,357.21,score=0.00 momentum=34%,mom
+2026-12-16T21:02:36Z,ENTRY,A8WAd9UeUiJZq1c4GdNTpoh1H3xiGavTyz3BZ1U4XyHT,QUOTA / SOL,0,2.14828053384e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=-0%,control
+2026-12-16T21:02:36Z,ENTRY,Aeuk8kony8wc2eME5q62bAqiBwAXQxPFuPzsNMTs5bi7,Raven / SOL,0,2.35917145755e-05,100.0,research_failed,,,357.21,score=0.00 momentum=111%,mom
+2026-12-16T21:05:37Z,EXIT,7zo74SftNz3NeCQidgE4gybaDdYg3NkxzYGQYzFCdhK1,ONE / SOL,0,3.94003937509e-07,100.0,rug,-100.42,-100.42,357.21,exit_bar=2026-12-16T20:18:00Z,mom
+2026-12-16T21:05:37Z,ENTRY,5WELaULeQtqWnX6BJRjvnUDRqAAuxwhuxuFEhbf5JhCn,SpaceChip / SPCX,0,3.22046411809e-05,100.0,research_failed,,,357.21,score=0.00 momentum=270%,mom
+2026-12-16T21:07:15Z,ENTRY,4ww6uL2UtEitJzKMQWLSkNKLHUHPVjPhpQEZuU3nB6Rx,🛡️ / SOL,0,5.76508834962e-05,100.0,research_failed,,,357.21,score=0.00 momentum=16%,mom
+2026-12-16T21:08:39Z,ENTRY,13iboXEUR23cK3Aj7eTRD7TZtmzVoC44CgMAgYfhkGmq,Spacecat / SOL,0,0.00557549294635,100.0,research_failed,,,357.21,score=0.00 momentum=570%,mom
+2026-12-16T21:08:39Z,ENTRY,2Xn1poHkYBygeecfM5DBfyXisjaUBvGh9ZQq3W12TueK,AGORIA / SOL,0,3.37324647765e-05,100.0,research_failed,,,357.21,score=0.00 momentum=109%,mom
+2026-12-16T21:08:39Z,ENTRY,3pQg1reFDwgmEHHxjmTVwgTzEG9fboAYBW4BJHuYmxed,anon / SOL,0,2.21745360715e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
+2026-12-16T21:10:17Z,ENTRY,2hc5XhQveJ8PgGC1Nz4VXyFSPQTwJPeuwDZp2NxbLqM2,SPACECHIP / SOL,0,3.51294550652e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=-10%,control
+2026-12-16T21:11:41Z,ENTRY,83vF14S8FYbcYBvUB6Hpw2dk2uvUA9MpsVK3oq5DEx75,XmasDragon / SOL,0,4.47865544267e-05,100.0,proven_pool,,,357.21,age=120min,proven
+2026-12-16T21:11:41Z,ENTRY,dTNJCmPMsCkJnqZhQXp1USo8LK7CZQAUQtaiKtY28eW,anon / SOL,0,2.60060199001e-05,100.0,research_failed,,,357.21,score=0.00 momentum=123%,mom
