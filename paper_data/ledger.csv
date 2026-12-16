@@ -26271,3 +26271,6 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-16T18:38:37Z,ENTRY,38gJk9sUGmJMvbYLqCY6GjyfT2kQpFhqM5e7uC285nTd,rock / SOL,0,7.43453345077e-05,100.0,research_failed,,,357.21,score=0.00 momentum=90%,mom
 2026-12-16T18:38:37Z,ENTRY,9fGBd23512PyxkQhPLAwG8GParhraHuzmWHXfAJvdFqG,rock / SOL,0,2.18277304662e-05,100.0,research_failed,,,357.21,score=0.00 momentum=92%,mom
 2026-12-16T18:40:15Z,EXIT,6TDsnekY9XkqKaHVcXYqawsdcrw12u2xP4VTxb2ymQXF,DOF / SOL,0,0.0773250994145,100.0,timeout,-5.91,-5.91,357.21,exit_bar=2026-12-16T18:39:00Z,control
+2026-12-16T18:48:16Z,ENTRY,e4fTgwEC9sh32edd6ichRpNp1ZXcgYTKhYXkUcCEXdf,MCU / SOL,0,2.21682874636,100.0,control_no_momentum,,,357.21,score=0.00 momentum=1%,control
+2026-12-16T18:50:20Z,EXIT,Fpxo3pJRVznZz5HLExX7Jg71fTDYv4zyqa8dYVk4Svwy,ASSTRA / SOL,0,1.56486534839e-05,100.0,sl,-41.96,-41.96,357.21,exit_bar=2026-12-16T17:43:00Z,control
+2026-12-16T18:51:43Z,ENTRY,8kGi3o8Yo7qXF2vJdCzq4EfY997QpCEcmQ5SEx7RoME7,FunBank / SOL,0,5.57806803014e-11,100.0,control_no_momentum,,,357.21,score=0.00 momentum=-100%,control
