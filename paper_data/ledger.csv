@@ -26374,3 +26374,4 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-16T22:32:11Z,EXIT,AcQ2J6mPTjietbjGmiZHNpLkwdYsuj1R8HFdghmHqmTu,DOGDICEX / SOL,0,1.39853420755e-05,100.0,timeout,-6.4,-6.4,357.21,exit_bar=2026-12-16T22:30:00Z,control
 2026-12-16T22:33:28Z,ENTRY,4kwZSqAYuKsWd4znn8ahC7GPnMfaDjKMgZDKv97E3gF9,Democat / SOL,0,0.00432946788179,100.0,research_failed,,,357.21,score=0.00 momentum=396%,mom
 2026-12-16T22:36:29Z,EXIT,DsXZNgDMhLKKQUe9cuaNbGJPYruKDUPVarz7ZK9CzUTR,QBTC / SOL,0,1.49583431e-05,100.0,tp,-100.01,-100.01,357.21,exit_bar=2026-12-16T22:12:00Z,mom
+2026-12-16T22:38:06Z,ENTRY,H5Gda9CpM72VqTnq6tRojdWChP2rF6W6rSHVHz6hC91X,TIGER / SOL,0,1.23325602649e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=-0%,control
