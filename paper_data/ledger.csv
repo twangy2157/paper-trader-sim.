@@ -26020,3 +26020,11 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-16T06:19:42Z,ENTRY,TBTTswf5ANJUkxcLSunLnDgyUo7HMsZaC1B4KFc5k5e,BPCATE / SOL,0,7.05569294456e-06,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
 2026-12-16T06:19:42Z,ENTRY,6Vw5zKXqQEBeeWzM9D9EnMST5x9S6wJWEAutkhbYUFas,GMA / SOL,0,2.33185294326e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=-0%,control
 2026-12-16T06:19:42Z,ENTRY,CMtkii9uYF1HofKgvcGk48sTzkWB97uuLr9foLrvfzyK,GTA6 Coin / SOL,0,3.75595173946e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=-0%,control
+2026-12-16T06:22:58Z,FAILED,9XEySgEzCbD3n2ZxBRL4ZupGrNSxSySqa3kKnr7U91xG,GPTAstraAi / SOL,0,1.66312984502e-05,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",mom
+2026-12-16T06:24:29Z,ENTRY,5573dZocaqTaHtidP3xhoscNU8XNP3CQjMXUf6aMfsxJ,SONNY / SOL,0,1.40366717683e-05,100.0,research_failed,,,357.21,score=0.00 momentum=14%,mom
+2026-12-16T06:26:01Z,ENTRY,88JbyBub8FckupRHjBqcryp6Zj1x6Z55q65fmD5Hx8g,ROCKETAN / SOL,0,1.10036802005e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=7%,control
+2026-12-16T06:26:01Z,ENTRY,AySrepzzbtU4wpKcaLWveKupyxTXMV3F1iEgYEuNEfpz,NBC / SOL,0,0.0296919001782,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
+2026-12-16T06:27:25Z,ENTRY,2zgasoZ6qAcDTday4B6kH1CQCaCNxs98Wi1rDXLF87Ah,GALAXYCOIN / SOL,0,0.000191271302845,100.0,control_no_momentum,,,357.21,score=0.00 momentum=9%,control
+2026-12-16T06:28:48Z,ENTRY,AsJ5hozc6fWnywoZjVooPhDFDpLGqJJRBHNBp5TN6CvT,TSTT / USDC,0,1.62318243601e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
+2026-12-16T06:30:27Z,ENTRY,HAZyiVq1S6T2aRj42C8NMnbVPxJbutNGRxHFdy7WwAEH,POPCAT / SOL,0,2.02033391163e-05,100.0,research_failed,,,357.21,score=0.00 momentum=63%,mom
+2026-12-16T06:30:27Z,ENTRY,Fr3YGNCR8ehLCgNFEN27ko6C23R8sjKogq91Pk1zJx4q,HODL / SOL,0,2.16482216855e-05,100.0,research_failed,,,357.21,score=0.00 momentum=33%,mom
