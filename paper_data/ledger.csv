@@ -26265,3 +26265,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-16T18:02:25Z,ENTRY,3pTiLxDaB9XGPy9hZUH7qGyka1LeP11Ki1qzZVnnJS7F,maxon / SOL,0,2.15027300274e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
 2026-12-16T18:02:25Z,ENTRY,EVDYdtautaZSfc8JRcyX3ExqarGBPSoJyByCnFyF7MgY,BROK / SOL,0,9.20967516573e-06,100.0,research_failed,,,357.21,score=0.00 momentum=68%,mom
 2026-12-16T18:24:56Z,EXIT,7NSTbbKmoGHwWnLkzg62FtNsiMQzL6chNnEbaPqv7Kh3,$HAVOC / SOL,0,1.31068855297e-05,100.0,timeout,-6.9,-6.9,357.21,exit_bar=2026-12-16T18:16:00Z,control
+2026-12-16T18:35:57Z,EXIT,Cj5P2TSiAaUdbPkrqF5JgzNte8cyfGYPnmNKZga3KnY4,OKKB / USDT,0,0.996305048545,100.0,timeout,-3.73,-3.73,357.21,exit_bar=2026-12-16T18:29:00Z,control
+2026-12-16T18:37:13Z,FAILED,696RvTAVRSTXGfVnZWpDyJGKqTQWkYV4HfG1DqmXbBZV,MCU / SOL,0,1.98181621917,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",control
+2026-12-16T18:37:13Z,FAILED,5pvhvfRLK5oSigNPnWNe7WFELSuPmujLz2iu97WYDbTo,Remilio / PUMP,0,6.82289119636e-06,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",control
+2026-12-16T18:38:37Z,ENTRY,38gJk9sUGmJMvbYLqCY6GjyfT2kQpFhqM5e7uC285nTd,rock / SOL,0,7.43453345077e-05,100.0,research_failed,,,357.21,score=0.00 momentum=90%,mom
+2026-12-16T18:38:37Z,ENTRY,9fGBd23512PyxkQhPLAwG8GParhraHuzmWHXfAJvdFqG,rock / SOL,0,2.18277304662e-05,100.0,research_failed,,,357.21,score=0.00 momentum=92%,mom
+2026-12-16T18:40:15Z,EXIT,6TDsnekY9XkqKaHVcXYqawsdcrw12u2xP4VTxb2ymQXF,DOF / SOL,0,0.0773250994145,100.0,timeout,-5.91,-5.91,357.21,exit_bar=2026-12-16T18:39:00Z,control
