@@ -26112,3 +26112,5 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-16T08:24:25Z,FAILED,6cuXge5P7fneXfkHT6kBwFrs8wXx3Jzhi8hWj1rmqkGA,Anthropic / SOL,0,3.89299106637e-05,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",mom
 2026-12-16T08:24:25Z,ENTRY,4c4293ywQhMdwhenHuC4AURFj9NkgmUoCnHQw5447s8U,Neko / SOL,0,2.00859895977e-05,100.0,research_failed,,,357.21,score=0.00 momentum=192%,mom
 2026-12-16T08:27:28Z,EXIT,2H2cgZFsirVdh1hjF4ia9y2S9P75MiMATUgpN74Y6caN,TORA / SOL,0,1.11459528142e-05,100.0,timeout,-5.45,-5.45,357.21,exit_bar=2026-12-16T08:26:00Z,mom
+2026-12-16T08:29:06Z,EXIT,3xKXFKegJQ6a7fRZojLASJfqubPB5PpgvocsKk7zAgY4,Dollar / SOL,0,4.76045111724e-05,100.0,tp,-100.01,-100.01,357.21,exit_bar=2026-12-16T07:53:00Z,mom
+2026-12-16T08:30:31Z,ENTRY,Gq78iwPkiWK4LXDmS1RnfcbfLxcB1kYEEm4np2QrLgQ1,DMR / SOL,0,2.29201833224e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
