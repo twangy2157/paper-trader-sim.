@@ -26792,3 +26792,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-17T16:50:26Z,EXIT,ArShiVm7im8sUYG5EYuPECH3gx6dN3R4SgoRnvx9PRgo,VETO / SOL,0,5.19723795801e-05,100.0,tp,-100.01,-100.01,357.21,exit_bar=2026-12-17T15:54:00Z,mom
 2026-12-17T16:50:26Z,ENTRY,23ZvEW52YU3j96FgDwF9tJ9KnuBznRzoB67pJrfBj4Tx,ルマ / SOL,0,1.17786841594e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
 2026-12-17T16:51:58Z,FAILED,5FesWWJG8GrgaPMeV3beV8Cc1qFz4oKRc5JVmJxrwFa2,ANIMUS / SOL,0,2.16895817882e-05,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",mom
+2026-12-17T16:53:38Z,EXIT,DMtMZmtLGFKJrpuB6qewDy6dLefWGsAGT28WAvuR13cx,FAKE / SOL,0,1.14295853204e-05,100.0,timeout,-6.25,-6.25,357.21,exit_bar=2026-12-17T16:51:00Z,control
+2026-12-17T16:55:17Z,EXIT,He3bw6kAJTU27V9YsNVEgmEnZg97sJwvZAh48xux8r6n,scam / USDC,0,7.06549818927e-06,100.0,timeout,-9.44,-9.44,357.21,exit_bar=2026-12-17T16:53:00Z,control
+2026-12-17T16:56:41Z,EXIT,HQyQZPn9on23UHv9ktTxgingePqkaBwANGFNo7TjoDYJ,MAYHEM / SOL,0,9.75340607606e-06,100.0,timeout,-10.46,-10.46,357.21,exit_bar=2026-12-17T16:55:00Z,control
+2026-12-17T17:01:24Z,FAILED,6hb3RPij1QMGaiQ8Zy6hgg15m77NZpbwWpMFwoWGkykw,danueila / SOL,0,1.72503754183e-05,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",mom
