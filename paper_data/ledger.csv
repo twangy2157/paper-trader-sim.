@@ -26525,3 +26525,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-17T03:28:02Z,EXIT,4sJB1VHP6KwXnHfBJAEEfst5aBXkNb2U9J9qhbUTTnvw,XmasDragon / SOL,0,3.52859133551e-05,100.0,timeout,69.11,69.11,357.21,exit_bar=2026-12-17T03:27:00Z,mom
 2026-12-17T03:30:59Z,EXIT,B1R6uKJDsyAdGpEUrKnnCS6pnpmraZAzj7giN6AjYiyo,Pablo / SOL,0,1.60751155532e-05,100.0,timeout,-8.15,-8.15,357.21,exit_bar=2026-12-17T03:29:00Z,control
 2026-12-17T03:32:31Z,ENTRY,5u8XitjMFkgB7Q657G2FNVmLvLwWPr51oikvkJajZPQ4,sant58 / SOL,0,8.41738623186e-06,100.0,control_no_momentum,,,357.21,score=0.00 momentum=-0%,control
+2026-12-17T03:35:42Z,ENTRY,HwNys2Mwpq8pwWWrMLWLSf4SsFsoREmMpKaHr7hgWsC,100001 / SOL,0,6.73799319701e-06,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
+2026-12-17T03:37:21Z,EXIT,yHr2r9Yb2hGdue2LGLaMFazE99aZcjBoNs8WYHtPhpy,DOOB / SOL,0,8.19610896695e-06,100.0,timeout,-9.69,-9.69,357.21,exit_bar=2026-12-17T03:35:00Z,control
+2026-12-17T03:38:47Z,ENTRY,WBFYT1rY5jmiq8mCt2Xi9c64PDhu2gdCUS6fEMjtQct,MOSAIC / SOL,0,6.15212734032e-06,100.0,research_failed,,,357.21,score=0.00 momentum=21%,mom
+2026-12-17T03:40:26Z,ENTRY,BPGTCLP2RdcXybb9mMD71vyhWzoAP5a6McwqvGCFpWPn,MECHANTA / SOL,0,3.21324296489e-05,100.0,research_failed,,,357.21,score=0.00 momentum=34%,mom
