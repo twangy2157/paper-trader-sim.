@@ -26561,3 +26561,12 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-17T04:23:43Z,EXIT,CJyWMr6VJ37PCyWXLfJagaNTha2scSVoMKmkNf55XV7t,FAT / SOL,0,5.70262098374e-05,100.0,rug,2.93,2.93,357.21,exit_bar=2026-12-17T04:22:00Z,mom
 2026-12-17T04:25:22Z,EXIT,Dx3tErAgqq5itDNvZnD2RDZaDsFoBBKizxRHJBHy3sWj,XAUT / USDT,0,3662.46230288,100.0,timeout,-5.92,-5.92,357.21,exit_bar=2026-12-17T04:24:00Z,control
 2026-12-17T04:26:48Z,ENTRY,9VoQ3asDLbKmn6pDChKwx3aaHtF9xgvDbu1wa3LexgkJ,$LA BEAST / SOL,0,7.99133338088e-06,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
+2026-12-17T04:28:27Z,ENTRY,ExxwByfgqHdYzKBPUidTNxihoDXz4HvTDqHBxkD5bMps,Spacecat / SOL,0,0.00126415843905,100.0,research_failed,,,357.21,score=0.00 momentum=114%,mom
+2026-12-17T04:28:27Z,ENTRY,BWbkoLTA6deoDSu85rNtqHnjPuB9gaZPhy6piAbSr3vV,UOX / SOL,0,0.0107664228874,100.0,control_no_momentum,,,357.21,score=0.00 momentum=1%,control
+2026-12-17T04:29:59Z,ENTRY,Fa5kdGNdx49FZKqfBrhWjmLcQiTu5U1WcTh5moSGEC45,BEANIE / SOL,0,1.28074662937e-05,100.0,research_failed,,,357.21,score=0.00 momentum=30%,mom
+2026-12-17T04:31:31Z,ENTRY,CeMSe94RRXTyrxk41DF76KDipzVsEdhfASX9J2momDwF,MIMI / SOL,0,8.40880527255e-05,100.0,research_failed,,,357.21,score=0.00 momentum=89%,mom
+2026-12-17T04:33:04Z,ENTRY,9HFYMbYDyGkDrkjPomxG67kgcE2aAEQ3oAsoXPF9bEKx,DOOM / SOL,0,0.00313394694672,100.0,research_failed,,,357.21,score=0.00 momentum=40%,mom
+2026-12-17T04:34:29Z,EXIT,5u8XitjMFkgB7Q657G2FNVmLvLwWPr51oikvkJajZPQ4,sant58 / SOL,0,8.16454744715e-06,100.0,timeout,-8.7,-8.7,357.21,exit_bar=2026-12-17T04:33:00Z,control
+2026-12-17T04:36:02Z,FAILED,9JwCmys4bK9Z5ufHSercRhENSwFiyRaygXmJKfqGetLc,25CH / SOL,0,2.20817455837e-05,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",mom
+2026-12-17T04:36:02Z,ENTRY,De9Jb3ZWUZGqM2JetcmMzCPMid9KM3oRCTLfBTGA8gPq,ASSTRA / SOL,0,2.19091522635e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
+2026-12-17T04:37:27Z,EXIT,HwNys2Mwpq8pwWWrMLWLSf4SsFsoREmMpKaHr7hgWsC,100001 / SOL,0,6.56393542341e-06,100.0,timeout,-7.92,-7.92,357.21,exit_bar=2026-12-17T04:36:00Z,control
