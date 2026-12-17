@@ -26416,3 +26416,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-17T00:47:13Z,FAILED,AdvPdaWaTww7gtxs2zagJDGsa5Udhh5z3f3n2MeHe16Q,INU / SOL,0,5.14853727575e-05,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",mom
 2026-12-17T00:57:59Z,ENTRY,6uuZZ5YEX6ueRcw5f3kcynFxU7ngtBAnfci8WQMZZoNc,MrBeast / SOL,0,5.66473229806e-06,100.0,research_failed,,,357.21,score=0.00 momentum=13%,mom
 2026-12-17T00:59:31Z,ENTRY,FZDwR5SsT7Bn6yRrov3BRLCoq5sTtyxaXihg8XPYoifG,AgenB / SOL,0,5.98989510992e-06,100.0,research_failed,,,357.21,score=0.00 momentum=16%,mom
+2026-12-17T01:01:17Z,ENTRY,9fmpbkqMzpemayumsgF6kCGYoCYhJag21NK9nmaLQYAz,NBC / USDC,0,0.00569347355565,100.0,control_no_momentum,,,357.21,score=0.00 momentum=-0%,control
+2026-12-17T01:02:42Z,ENTRY,DekQUCWHM9ivBkksJszVaccZfzJjCFzp5dVcQZR3zHxd,VLT / SOL,0,0.00361089122492,100.0,control_no_momentum,,,357.21,score=0.00 momentum=4%,control
+2026-12-17T01:02:42Z,ENTRY,DXHXTE6KT1UKC1o69GExJaPwUxDsyVSk6ofL4SCzvqio,seluna / SOL,0,5.8502173089e-06,100.0,research_failed,,,357.21,score=0.00 momentum=12%,mom
+2026-12-17T01:07:18Z,FAILED,BkKx85cVZKJFZB2HmosjcKL9itXyPgzUewFNdocBam7W,MADNESS / SOL,0,1.70992343437e-05,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",control
+2026-12-17T01:08:43Z,FAILED,5BCBzvBZxUW8XBaAr4eV48phf7LTsuposDM1Z8De7mkE,LZY DUR / SOL,0,8.55262832127e-06,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",mom
