@@ -26722,3 +26722,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-17T15:12:17Z,EXIT,4S4Vxshr28TxVjQaC2yUkRyeNCHmYkQPDhzg1nTM1NHD,POUCH / SOL,0,2.54429946271e-05,100.0,timeout,-3.95,-3.95,357.21,exit_bar=2026-12-17T15:11:00Z,mom
 2026-12-17T15:13:42Z,FAILED,7gb8nQ5GT8fCFSdZdzWn6AE7qyAChSJNpkkCXWnSaZpn,HOS / SOL,0,5.77520180212e-06,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",control
 2026-12-17T15:15:21Z,EXIT,Fy7Qj1DA5GLDtGGm64ttH8gb5WLygXtrGN1LRfQo8A9r,K线上羊 / SOL,0,3.66741006695e-05,100.0,rug,-100.02,-100.02,357.21,exit_bar=2026-12-17T15:13:00Z,mom
+2026-12-17T15:16:53Z,ENTRY,E8crsWDmaHFmfyzWHtHmaMsjmuqGfTvqBZMdK749Xd6V,CZ / SOL,0,2.86894270294e-05,100.0,research_failed,,,357.21,score=0.00 momentum=234%,mom
+2026-12-17T15:19:57Z,ENTRY,8nFdf6dVwUNHfsbvoaBu6DPaTTjHRfhnfBrhC51onRz9,雪球2027 / SOL,0,1.9483443516e-05,100.0,research_failed,,,357.21,score=0.00 momentum=48%,mom
+2026-12-17T15:21:28Z,FAILED,27sTWpB9A9SNzMRpZBEXrtinqXcbJaL3mNewYP1s12XL,VAR / SOL,0,2.76107568231e-05,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",control
+2026-12-17T15:23:00Z,ENTRY,FJ8aRCvnPSbRrJLPmbr54n4YUjSfh4pF73v6eY7Kydbv,BLOCK / SOL,0,2.26328082761e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
+2026-12-17T15:24:25Z,EXIT,FxDyGXC3SyJBVMWwPQsTE9SCZgZP2tMiUx27wrndMezH,scam / USDC,0,6.79699917207e-06,100.0,timeout,-9.76,-9.76,357.21,exit_bar=2026-12-17T15:23:00Z,control
+2026-12-17T15:25:56Z,ENTRY,9amHgYEHeZLb9caZvyBCFxw7hR9tgd1WdBCn7RG2cdmu,Macao / USDT,0,0.997940618567,100.0,control_no_momentum,,,357.21,score=0.00 momentum=-0%,control
