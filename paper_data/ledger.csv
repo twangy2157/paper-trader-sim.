@@ -26570,3 +26570,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-17T04:36:02Z,FAILED,9JwCmys4bK9Z5ufHSercRhENSwFiyRaygXmJKfqGetLc,25CH / SOL,0,2.20817455837e-05,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",mom
 2026-12-17T04:36:02Z,ENTRY,De9Jb3ZWUZGqM2JetcmMzCPMid9KM3oRCTLfBTGA8gPq,ASSTRA / SOL,0,2.19091522635e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
 2026-12-17T04:37:27Z,EXIT,HwNys2Mwpq8pwWWrMLWLSf4SsFsoREmMpKaHr7hgWsC,100001 / SOL,0,6.56393542341e-06,100.0,timeout,-7.92,-7.92,357.21,exit_bar=2026-12-17T04:36:00Z,control
+2026-12-17T04:40:31Z,EXIT,WBFYT1rY5jmiq8mCt2Xi9c64PDhu2gdCUS6fEMjtQct,MOSAIC / SOL,0,6.62076164271e-06,100.0,rug,-100.02,-100.02,357.21,exit_bar=2026-12-17T04:39:00Z,mom
+2026-12-17T04:42:03Z,EXIT,BPGTCLP2RdcXybb9mMD71vyhWzoAP5a6McwqvGCFpWPn,MECHANTA / SOL,0,2.24927007542e-05,100.0,sl,-39.68,-39.68,357.21,exit_bar=2026-12-17T04:17:00Z,mom
+2026-12-17T04:43:29Z,ENTRY,7cicocUX8WArfdxCnSa353VLDWEFFgPWYNua5afogjzs,JMAIL / SOL,0,2.39606217945e-05,100.0,research_failed,,,357.21,score=0.00 momentum=283%,mom
+2026-12-17T04:45:01Z,ENTRY,Gddea8aiqmXPNpm91bDLrxkxp6UUVUfv7TsS9BnpMXwb,Jmail / SOL,0,4.09337986716e-05,100.0,research_failed,,,357.21,score=0.00 momentum=396%,mom
+2026-12-17T04:47:58Z,ENTRY,DQLJseQ9uvsknLiTA4Gqfj2WbaiLsoZVtPtX69hczkr8,TWO / SOL,0,4.39006479049e-05,100.0,research_failed,,,357.21,score=0.00 momentum=49%,mom
+2026-12-17T04:47:58Z,ENTRY,EvZPUPWjZZhk3MGN7oqxUpsnz9FXNg9KLBFCV1EWQQQi,POICHONK / SOL,0,4.10423936158e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=3%,control
