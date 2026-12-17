@@ -26421,3 +26421,13 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-17T01:02:42Z,ENTRY,DXHXTE6KT1UKC1o69GExJaPwUxDsyVSk6ofL4SCzvqio,seluna / SOL,0,5.8502173089e-06,100.0,research_failed,,,357.21,score=0.00 momentum=12%,mom
 2026-12-17T01:07:18Z,FAILED,BkKx85cVZKJFZB2HmosjcKL9itXyPgzUewFNdocBam7W,MADNESS / SOL,0,1.70992343437e-05,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",control
 2026-12-17T01:08:43Z,FAILED,5BCBzvBZxUW8XBaAr4eV48phf7LTsuposDM1Z8De7mkE,LZY DUR / SOL,0,8.55262832127e-06,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",mom
+2026-12-17T01:11:54Z,EXIT,DnBQeuSpK6YBoJSjrcZNYKvgZ1sCDVsgy5XCLkhVgmD8,DEGEN / SOL,0,2.93444040188e-05,100.0,honeypot,-101.0,-101.0,357.21,exit_bar=2026-12-17T01:10:00Z,control
+2026-12-17T01:13:26Z,EXIT,5DVxzjYnNWM1ftKu5URkakotro8f2GywRjaEvZWiJph6,mayhm / SOL,0,6.97887455337e-06,100.0,timeout,-9.87,-9.87,357.21,exit_bar=2026-12-17T01:10:00Z,control
+2026-12-17T01:13:26Z,ENTRY,27fAz5sYjzBUzaHjpe7YSE77JbCyQiyiRoKyz3Pp3fEE,NOF / SOL,0,0.0796622585612,100.0,control_no_momentum,,,357.21,score=0.00 momentum=1%,control
+2026-12-17T01:14:58Z,ENTRY,BzTy83ZHgAGGUbxWQx5raHhXF5j9fdiWCyaRMjqLPyHf,MEME / SOL,0,0.000155258765087,100.0,research_failed,,,357.21,score=0.00 momentum=204%,mom
+2026-12-17T01:14:58Z,ENTRY,395rm8pAffgALV8rNYJKpUhkogxpZG9B8znQ2XzzKpQV,Token / USDC,0,9.41279941729e-06,100.0,control_no_momentum,,,357.21,score=0.00 momentum=4%,control
+2026-12-17T01:16:30Z,ENTRY,fDZULgYgnuwBTbLwuhTaXha5FJFGoqco51ZwZK6ncbL,SFM / SOL,0,1.76545305985e-05,100.0,research_failed,,,357.21,score=0.00 momentum=40%,mom
+2026-12-17T01:16:30Z,ENTRY,3YdTCswZcwiJ3JpLexw4NucUjkNUvX3YXfLyhksbuzXy,MSANTA / SOL,0,4.09893604775e-05,100.0,research_failed,,,357.21,score=0.00 momentum=10%,mom
+2026-12-17T01:18:10Z,EXIT,J4HwiBfB2J7894yxDjaPVWVzBKy6UjeFEmHp1GzDbDi2,meme / SOL,0,1.97739148739e-05,100.0,sl,-100.02,-100.02,357.21,exit_bar=2026-12-17T00:32:00Z,mom
+2026-12-17T01:19:35Z,ENTRY,682BeogD6KnpNHAfe3nzrKCuoDnnTmVd6ekr9GLAyWsB,Raindeer / SOL,0,7.66223363095e-06,100.0,research_failed,,,357.21,score=0.00 momentum=588%,mom
+2026-12-17T01:21:15Z,EXIT,8AwPLSoiLwVJ2GkriNQD3jxYWRnE9pz17BnH2ntHi8U4,Pe15 / SOL,0,6.73445870475e-06,100.0,timeout,-9.76,-9.76,357.21,exit_bar=2026-12-17T01:20:00Z,control
