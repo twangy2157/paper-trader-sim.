@@ -26661,3 +26661,10 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-17T13:48:34Z,ENTRY,iHg7ZT6N7gy1hU8D3NyEanrghQ4v3KgrrEL8sm43u23,X Money / SOL,0,2.12891755152e-05,100.0,research_failed,,,357.21,score=0.00 momentum=65%,mom
 2026-12-17T13:48:34Z,ENTRY,8EDH5HKxTFRDvMKBZrpKULZ7pGtzDWuM7ASi8hp2Bjxe,AGENC / SOL,0,1.12081327175e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=1%,control
 2026-12-17T13:48:34Z,ENTRY,7N3FZs78szhvsNLjZpkDBaAeE6CQ3Ar48eLjArgNEL8i,ELEC28 / SOL,0,2.01835170733e-05,100.0,research_failed,,,357.21,score=0.00 momentum=18%,mom
+2026-12-17T13:51:44Z,EXIT,AydLKhFWpj5aJnLdCqcpN6CT9GQ3cnj9YDm1ch7QyqLV,TAC / SOL,0,2.3103107717e-05,100.0,rug,-3.37,-3.37,357.21,exit_bar=2026-12-17T13:50:00Z,control
+2026-12-17T13:53:23Z,ENTRY,5PW27sR1J8L8sBYgktXVCjaXvASYYz9LBKpy9FR3t7Bn,BetOnBlak / SOL,0,1.15619843238e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=-1%,control
+2026-12-17T13:56:26Z,FAILED,AQg7Mr7MKuKLm7fW9rWFsU3y4iAwqSMD93hrxq1SxXRH,‮IAKOY / SOL,0,0.000569333584859,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",mom
+2026-12-17T13:56:26Z,ENTRY,2XNEvUhuoVwixvV8svn9n9QPa5Vi3jw85qPCpgJgY9yn,FEEDFISH / USDC,0,0.0004965136107,100.0,control_no_momentum,,,357.21,score=0.00 momentum=4%,control
+2026-12-17T13:57:58Z,ENTRY,7ucwRfQo2ZJEtvr6pKQwQf5Dc7a3RhvT57Bve9EcZmYJ,ALIVE / SOL,0,8.82751359638e-06,100.0,research_failed,,,357.21,score=0.00 momentum=30%,mom
+2026-12-17T13:59:30Z,EXIT,Fr6nMRj41KM7A2mMJCJxCts9QyV48td16sw1wdq3cApQ,AI / SOL,0,2.2482758831e-05,100.0,rug,-0.9,-0.9,357.21,exit_bar=2026-12-17T13:57:00Z,control
+2026-12-17T13:59:30Z,ENTRY,EhQtFRV6zR4momA9mdynHiacXwhk5J1mgc3DgHTYMmdk,OKKZ / USDT,0,1.01394592888,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
