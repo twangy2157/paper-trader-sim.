@@ -26878,3 +26878,5 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-17T23:27:58Z,ENTRY,6LtapxjsKPxQXaTz2aUN3hVi65h3jQ7izznSYoWcFV6H,E/OP / SOL,0,4.180166323e-06,100.0,control_no_momentum,,,357.21,score=0.00 momentum=-94%,control
 2026-12-17T23:40:47Z,ENTRY,3fMaiBkprPR6u6GXDhEicD4ZvGcVKmFNTgAQY6Fi9Via,MCU / SOL,0,0.00520226445444,100.0,control_no_momentum,,,357.21,score=0.00 momentum=1%,control
 2026-12-17T23:40:47Z,FAILED,9Ep7Kjt5h7MPgcE7hqiwGz4KyPWbWmn4r2ChG8QxLJdV,ARTEX / SOL,0,4.16321105887e-05,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",control
+2026-12-17T23:42:17Z,FAILED,Eov1KSHedetGSzXnrof8LVFwcK8vcwNxVgjsdMimSYzf,USQR / SOL,0,0.253265296729,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",control
+2026-12-17T23:50:24Z,ENTRY,4mfP1T7zDXMbkdsPG5gHnsZSi5mDjSUf13148hHm2XmF,diamonds / USDC,0,8.13278718301e-06,100.0,control_no_momentum,,,357.21,score=0.00 momentum=-2%,control
