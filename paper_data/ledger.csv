@@ -26728,3 +26728,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-17T15:23:00Z,ENTRY,FJ8aRCvnPSbRrJLPmbr54n4YUjSfh4pF73v6eY7Kydbv,BLOCK / SOL,0,2.26328082761e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
 2026-12-17T15:24:25Z,EXIT,FxDyGXC3SyJBVMWwPQsTE9SCZgZP2tMiUx27wrndMezH,scam / USDC,0,6.79699917207e-06,100.0,timeout,-9.76,-9.76,357.21,exit_bar=2026-12-17T15:23:00Z,control
 2026-12-17T15:25:56Z,ENTRY,9amHgYEHeZLb9caZvyBCFxw7hR9tgd1WdBCn7RG2cdmu,Macao / USDT,0,0.997940618567,100.0,control_no_momentum,,,357.21,score=0.00 momentum=-0%,control
+2026-12-17T15:29:14Z,ENTRY,GpvDD8xT116Uq6rFgFA22AvrjCavBuZrf7mJkvJWJgvt,404 / SOL,0,6.70698335042e-05,100.0,research_failed,,,357.21,score=0.00 momentum=137%,mom
+2026-12-17T15:30:39Z,ENTRY,7MU3CN4RLrSMjNNPiLrhjyAhMAq6QckTecFMEnC4eqRC,speedrun / SOL,0,1.79884134127e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
+2026-12-17T15:32:18Z,ENTRY,BDg16v2UFH7QRBXEeR4LYUFr44t54wRq75xVEVDzxEfU,OWL / SOL,0,7.75357986256e-06,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
+2026-12-17T15:33:42Z,ENTRY,AhmQ8ApXDZXq4FM7WU8ynoCcs6VrTSFSZznpjCmcNfAF,ONCHAIN / SOL,0,5.96554636988e-05,100.0,research_failed,,,357.21,score=0.00 momentum=107%,mom
+2026-12-17T15:35:21Z,ENTRY,6yAYd2zwJN2Dkfx1QK76EKmwvt92pJ368CVE1nqJ2Pre,霸王丝 / SOL,0,4.32691479106e-05,100.0,research_failed,,,357.21,score=0.00 momentum=339%,mom
+2026-12-17T15:36:46Z,ENTRY,3eohG59hfWEFS5M8cWDKCkMie47sPwLcXNgmAkSbWh65,bet / SOL,0,7.73680491213e-06,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
