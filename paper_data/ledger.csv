@@ -26846,3 +26846,5 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-17T18:15:23Z,EXIT,BqJfXjdKdMUAECQe5LsS8UdfFAEDWervNr3GypFAmBDQ,$Quinuux / SOL,0,6.83843863197e-06,100.0,timeout,-9.49,-9.49,357.21,exit_bar=2026-12-17T18:13:00Z,control
 2026-12-17T18:18:28Z,EXIT,7qt5THZ6nGbPHBPonYNeRxzisorypybWsUJ1TRurKfiJ,WELPOO / SOL,0,1.13285428425e-05,100.0,timeout,-9.35,-9.35,357.21,exit_bar=2026-12-17T18:16:00Z,control
 2026-12-17T18:19:59Z,EXIT,BjeiEwd5mGAhrt5ZADpYaTpZC512jSbxhTVT8PuMQASY,MEME / SOL,0,1.16630264536e-05,100.0,timeout,-5.76,-5.76,357.21,exit_bar=2026-12-17T18:16:00Z,control
+2026-12-17T18:21:39Z,ENTRY,HN2XKHUUhVAyYBbvi2yYetzesKpA2QVQx57HkSdEChK7,GEN / SOL,0,7.41685516334e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=5%,control
+2026-12-17T18:21:39Z,ENTRY,7K6sJgigAoyFURfB8zwGurHLeTSLBt98dfx1xJVExYsa,ALM / SOL,0,2.42080565678e-05,100.0,research_failed,,,357.21,score=0.00 momentum=49%,mom
