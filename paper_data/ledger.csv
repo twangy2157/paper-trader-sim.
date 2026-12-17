@@ -26414,3 +26414,5 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-17T00:45:34Z,FAILED,HQnES54zmq98aDBAHrbt36Rn71NwC3GYGQN4t3SAXYN2,$BWIZ / SOL,0,1.04425425369e-05,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",control
 2026-12-17T00:45:34Z,ENTRY,7tqHBNdbQbRweZBzy9Y8WqetVZAsDAiUW6DKuL9Gdk6E,DMR / SOL,0,2.62756066973e-08,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
 2026-12-17T00:47:13Z,FAILED,AdvPdaWaTww7gtxs2zagJDGsa5Udhh5z3f3n2MeHe16Q,INU / SOL,0,5.14853727575e-05,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",mom
+2026-12-17T00:57:59Z,ENTRY,6uuZZ5YEX6ueRcw5f3kcynFxU7ngtBAnfci8WQMZZoNc,MrBeast / SOL,0,5.66473229806e-06,100.0,research_failed,,,357.21,score=0.00 momentum=13%,mom
+2026-12-17T00:59:31Z,ENTRY,FZDwR5SsT7Bn6yRrov3BRLCoq5sTtyxaXihg8XPYoifG,AgenB / SOL,0,5.98989510992e-06,100.0,research_failed,,,357.21,score=0.00 momentum=16%,mom
