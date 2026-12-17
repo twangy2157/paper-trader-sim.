@@ -26839,3 +26839,10 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-17T18:06:12Z,ENTRY,J9826Pxi4kkjmoypj8NB1zf3StUC1jbbNB4JdA92Po3p,MGG / SOL,0,1.13209384915e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
 2026-12-17T18:07:36Z,ENTRY,3gVBmvCTLXKq2gqzHsAj9UbJoJxCscLmd56uYdBGoAnn,Styflght / SOL,0,1.4197401918e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
 2026-12-17T18:07:36Z,ENTRY,HtG5onXXwc9eRauVHW3jbpWqRCxyEjHoWuijKVdhHbea,BRM / SOL,0,1.08146356724e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
+2026-12-17T18:10:47Z,ENTRY,G4kFyanms4kxBvi5EMqaqgVxL9y33JRV3TUw1aWGSher,NANO / SOL,0,1.19097101573e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
+2026-12-17T18:10:47Z,ENTRY,2ivco1PkjtbwRApzfxhVqvoXZD7qUo46xsWdJsfgww3r,AOM / SOL,0,3.70975471138e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=-29%,control
+2026-12-17T18:12:19Z,ENTRY,7GSxUQLesMt9CR5RZj9YaRHtDY6WxuChwqEy1FeVL2WP,Baldwin / SOL,0,2.44807296241e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=4%,control
+2026-12-17T18:13:43Z,ENTRY,6F5jRyCDRHAxi8euGsW4ZN385XSan33AKyUbqFnLbRwd,ULTIMA / SOL,0,0.00923404872775,100.0,research_failed,,,357.21,score=0.00 momentum=493%,mom
+2026-12-17T18:15:23Z,EXIT,BqJfXjdKdMUAECQe5LsS8UdfFAEDWervNr3GypFAmBDQ,$Quinuux / SOL,0,6.83843863197e-06,100.0,timeout,-9.49,-9.49,357.21,exit_bar=2026-12-17T18:13:00Z,control
+2026-12-17T18:18:28Z,EXIT,7qt5THZ6nGbPHBPonYNeRxzisorypybWsUJ1TRurKfiJ,WELPOO / SOL,0,1.13285428425e-05,100.0,timeout,-9.35,-9.35,357.21,exit_bar=2026-12-17T18:16:00Z,control
+2026-12-17T18:19:59Z,EXIT,BjeiEwd5mGAhrt5ZADpYaTpZC512jSbxhTVT8PuMQASY,MEME / SOL,0,1.16630264536e-05,100.0,timeout,-5.76,-5.76,357.21,exit_bar=2026-12-17T18:16:00Z,control
