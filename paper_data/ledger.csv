@@ -26482,3 +26482,10 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-17T02:23:35Z,ENTRY,EVNjKPUi8EFyn9q4BsRE1VWMszbJwtsVRVbrqMgLEnms,Spacecat / SOL,0,0.00347558178421,100.0,research_failed,,,357.21,score=0.00 momentum=326%,mom
 2026-12-17T02:25:15Z,EXIT,LtcSGfaUVfUU8fFj5itZzf8JCtdfcaBHdmy1ZpJhje9,Joyride / SOL,0,2.72571952034e-05,100.0,sl,-37.43,-37.43,357.21,exit_bar=2026-12-17T01:23:00Z,mom
 2026-12-17T02:26:40Z,ENTRY,4sJB1VHP6KwXnHfBJAEEfst5aBXkNb2U9J9qhbUTTnvw,XmasDragon / SOL,0,2.01869769226e-05,100.0,research_failed,,,357.21,score=0.00 momentum=19%,mom
+2026-12-17T02:28:26Z,ENTRY,B1R6uKJDsyAdGpEUrKnnCS6pnpmraZAzj7giN6AjYiyo,Pablo / SOL,0,1.67642915214e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=-0%,control
+2026-12-17T02:31:31Z,EXIT,HECWAeU79doqK8pxVGHvGwZVE68gtScanmakBS8FfDY3,CrackTheEgg / SOL,0,3.54083153678e-05,100.0,sl,-39.52,-39.52,357.21,exit_bar=2026-12-17T01:29:00Z,mom
+2026-12-17T02:31:31Z,FAILED,C9Kk6uzCDno7jebCdvgv6DHeJjZVAmcwQknMyAyXdQL5,ROCKET / SOL,0,1.05956040107e-05,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",control
+2026-12-17T02:33:10Z,EXIT,FkHPs8EjiZU3SPKrYKw7GpQFJGgpqhKTBMu1FT4EV6of,BTC / SOL,0,1.07662594624e-06,100.0,rug,-97.95,-97.95,357.21,exit_bar=2026-12-17T02:15:00Z,control
+2026-12-17T02:34:36Z,EXIT,53sew9Y7yigYeer3yc2KYtpmeNiZrbzVKPhHPZLNTuJL,Anthropic / SOL,0,1.02944088463e-06,100.0,rug,-99.31,-99.31,357.21,exit_bar=2026-12-17T01:31:00Z,mom
+2026-12-17T02:34:36Z,ENTRY,yHr2r9Yb2hGdue2LGLaMFazE99aZcjBoNs8WYHtPhpy,DOOB / SOL,0,8.49691832464e-06,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
+2026-12-17T02:36:15Z,EXIT,9EcC3RodxiK9vproxtdUXYYf4Kpz6SsmbsCpThjRWi1,FORGE / HODL,0,4.39286591238e-05,100.0,timeout,-10.11,-10.11,357.21,exit_bar=2026-12-17T02:34:00Z,mom
