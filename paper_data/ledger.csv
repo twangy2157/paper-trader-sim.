@@ -26678,3 +26678,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-17T14:08:49Z,ENTRY,DBGwvQsygdf1RptWKigLHv9BBhUjaxiTYHDALDRtxGm2,BetOnBlak / SOL,0,7.99792866808e-06,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
 2026-12-17T14:10:27Z,EXIT,73LZjsT8r9PX8Rd3Pec4C5jfSWUvMmrwJTezDwRVtaCb,BROK / SOL,0,2.28136473692e-05,100.0,timeout,-4.78,-4.78,357.21,exit_bar=2026-12-17T14:08:00Z,control
 2026-12-17T14:10:27Z,ENTRY,4S4Vxshr28TxVjQaC2yUkRyeNCHmYkQPDhzg1nTM1NHD,POUCH / SOL,0,2.55693356134e-05,100.0,research_failed,,,357.21,score=0.00 momentum=41%,mom
+2026-12-17T14:12:07Z,ENTRY,Fy7Qj1DA5GLDtGGm64ttH8gb5WLygXtrGN1LRfQo8A9r,K线上羊 / SOL,0,3.51148215988e-05,100.0,research_failed,,,357.21,score=0.00 momentum=351%,mom
+2026-12-17T14:15:04Z,EXIT,9WEYbbx7ebk4JtEo6FWuMJgPv1zFcmkpCdEd9knaRZ7H,2HEARTS / SOL,0,1.26945792382e-05,100.0,tp,-100.01,-100.01,357.21,exit_bar=2026-12-17T13:29:00Z,mom
+2026-12-17T14:16:28Z,FAILED,8aG2uxWRezfNtJf7TyP9RHbTcAXGdzcY4DwHUKLNgZRu,POUCH / SOL,0,2.96215247288e-05,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",mom
+2026-12-17T14:18:00Z,EXIT,Cbk6MnADubyTykW9uZR1R88pMt5qLLZaDVsV9NcGVEgX,Intismeran / SOL,0,2.39244918379e-05,100.0,tp,92.02,92.02,357.21,exit_bar=2026-12-17T14:04:00Z,mom
