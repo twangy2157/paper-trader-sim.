@@ -27122,3 +27122,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-18T10:22:00Z,EXIT,5j5b1oo9r9So2YciiyawAUCoNYE2j1VxowvVZobaHNJ5,GiGi / SOL,0,6.97666655283e-05,100.0,rug,-3.61,-3.61,357.21,exit_bar=2026-12-18T10:19:00Z,control
 2026-12-18T10:23:25Z,ENTRY,J1BXD9zw6faUU7EF522939q4kVcCGwz5PTfBpz5cNdUJ,baton / SOL,0,1.96135721188e-05,100.0,research_failed,,,357.21,score=0.00 momentum=107%,mom
 2026-12-18T10:26:28Z,EXIT,DQuf3dsKFyfFRSu72imJjroDYVWcrMk1PdM3PLZZDckv,TCAT / USDC,0,1.61249230927e-05,100.0,timeout,-5.34,-5.34,357.21,exit_bar=2026-12-18T10:24:00Z,control
+2026-12-18T10:29:32Z,ENTRY,4HaeQgjPqaTcpWonDddSkFAxZ48eJADuqNYvVBTaRZi8,peachers / SOL,0,8.31580070239e-06,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
+2026-12-18T10:31:04Z,EXIT,AKPyUJBcWVneWowU1ceRifsbsa9DPb3U9yTM5MF4ebdp,Epstein / SOL,0,1.93450641728e-05,100.0,rug,-100.02,-100.02,357.21,exit_bar=2026-12-18T10:29:00Z,mom
+2026-12-18T10:32:28Z,ENTRY,27JuMEz7NfvbM6k7QQyvhMWrGqpencX62sX8xbBc9PF2,PEERSWAP / SOL,0,0.000100374979755,100.0,research_failed,,,357.21,score=0.00 momentum=175%,mom
+2026-12-18T10:34:00Z,ENTRY,HtYdUuDZ1X6YwNySAuEaPkZYeAEFQf2BH67NzqnXU1Ga,PEERSWAP / SOL,0,2.84505763265e-05,100.0,research_failed,,,357.21,score=0.00 momentum=140%,mom
+2026-12-18T10:34:00Z,ENTRY,DPiLbjtwoUS2yEiUrNBsMkDVNH2rzAGRUpYGagbvXHwZ,ADMM / SOL,0,1.02053232836e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=-2%,control
