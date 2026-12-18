@@ -27146,3 +27146,10 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-18T12:46:18Z,ENTRY,GnBkfi8CZ6R3e5j7osJN9scZ34hfSqN8bnC13Rcwkr7j,$MBM / SOL,0,8.77303407522e-06,100.0,control_no_momentum,,,357.21,score=0.00 momentum=-0%,control
 2026-12-18T12:50:42Z,FAILED,5MfANWHWVDPKGy47tUTCDAeriNhoePuo4XxJKpmyqoq,ARLO / SOL,0,1.10849546114e-05,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",control
 2026-12-18T12:53:42Z,ENTRY,BXknyB6tAXQaopj4Yz2bYXkHebjBcv5GKUrTyQKsJbG9,ASS / SOL,0,5.09991124743e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
+2026-12-18T12:56:49Z,ENTRY,5cJXER4y8qoVuC95DAhXa9GV4rqzHhypuv6UqPyL1SXd,Loom / SOL,0,2.47528523788e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=-30%,control
+2026-12-18T12:56:49Z,ENTRY,3HS4MXAe9JP7WFb6i3ujoupvbyY2LYMLawng6v2J35ZS,BALL / SOL,0,0.00010852507697,100.0,research_failed,,,357.21,score=0.00 momentum=198%,mom
+2026-12-18T12:59:58Z,ENTRY,12pcBMuySHWaVmqJdZHaDYuNAgMDH3Brnq9nPGCbkK4j,diamonds / USDC,0,6.78454066301e-06,100.0,control_no_momentum,,,357.21,score=0.00 momentum=-0%,control
+2026-12-18T13:01:28Z,ENTRY,9jXgfh86f61wBbNxRHvX2JPzBKbN8Sc5Gro8f8P2TBwB,ARLO / SOL,0,1.12732259936e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=-0%,control
+2026-12-18T13:04:29Z,FAILED,3FKqHEqWYeHsxcauRAPqNHdFTU2sy57v2r654gdZXErx,NFT / SOL,0,1.10833228398e-05,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",control
+2026-12-18T13:04:29Z,FAILED,9psj3SKYT57rTayvn31CWK53AP1TXiaCZGGK4FNbZeGi,e/opt / SOL,0,3.30773229055e-05,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",mom
+2026-12-18T13:06:00Z,ENTRY,2xGMmM4g8doRsYeDDt5acEWb5mQRxU6oStvDJCcEqQdh,diamonds / USDC,0,7.26896351908e-06,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
