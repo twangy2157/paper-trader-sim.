@@ -26908,3 +26908,10 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-18T04:59:36Z,ENTRY,53U2PE37eWha6jssZUeEtUwbo2XczfazakLU625KFcDg,GTFS / SOL,0,0.417509926745,100.0,control_no_momentum,,,357.21,score=0.00 momentum=-0%,control
 2026-12-18T04:59:36Z,ENTRY,5VujLBi1MJjtddZvrjk7Jhtdbi7d4oJyNMLxhCW6b3Lh,雪球宝贝 / SOL,0,1.3099082107e-05,100.0,research_failed,,,357.21,score=0.00 momentum=14%,mom
 2026-12-18T05:04:28Z,ENTRY,3iazwiZeHp8Vwc5f5bQ7KUTsLTJJioDaYsyYtJwiS7rG,BABYPINO / SOL,0,7.10063039935e-06,100.0,research_failed,,,357.21,score=0.00 momentum=20%,mom
+2026-12-18T05:06:07Z,ENTRY,ByiWgM7habVmvSPnnRE9bNkh9pN15H7NiVPGXgpfpUfF,MDX / SOL,0,2.19056678997e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
+2026-12-18T05:07:32Z,FAILED,BAUjdoA9gXGMfnTqKKu57uZdRmW3mJHvJpzX2MKBuzDA,ZEROCOIN / SOL,0,6.1600935191e-05,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",mom
+2026-12-18T05:09:03Z,ENTRY,cr4A1813Y833dFNJtfiSsXk9WMRDECnWAGCK9vHCddv,Zerocoin / SOL,0,1.0978238689e-05,100.0,research_failed,,,357.21,score=0.00 momentum=41%,mom
+2026-12-18T05:10:28Z,FAILED,9RuPjJFmj4dGuMGMU8hFMsY5D89iaVvvTWoMRuRrUKxi,Zerocoin / SOL,0,6.02294590811e-05,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",control
+2026-12-18T05:12:00Z,ENTRY,CixCymEahriKwXPpLWReqtdqxobbiXUZ7TWzdSpeGYhQ,STONK / SOL,0,7.37654918549e-06,100.0,research_failed,,,357.21,score=0.00 momentum=26%,mom
+2026-12-18T05:13:24Z,ENTRY,BGr3Ur853MKsAzghavQNzghr2Zn2fmEboXsXLFqFBQ1a,lptp / SOL,0,2.44039103223e-05,100.0,research_failed,,,357.21,score=0.00 momentum=117%,mom
+2026-12-18T05:14:49Z,ENTRY,5N5gTdhuZ4pdVcatKUGipwkCGjdp9qhjdbMQi7h4suKQ,GTFS / SOL,0,0.417180417868,100.0,control_no_momentum,,,357.21,score=0.00 momentum=-1%,control
