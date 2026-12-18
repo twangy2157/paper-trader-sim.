@@ -27297,3 +27297,13 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-18T16:04:47Z,ENTRY,82jmEVCrmjjqDSRBDtD5bS9e95SK731vEkN1CoC35cma,kiti / SOL,0,5.30972766616e-05,100.0,control_no_momentum,,,447.72,score=0.00 momentum=0%,control
 2026-12-18T16:06:25Z,EXIT,FDH2YcXxLb7HGZhoFh4R1zbXzwxkYWAdkAnTNgNyykut,$LA48 / SOL,0,1.47372469003e-05,100.0,timeout,-8.22,-8.22,447.72,exit_bar=2026-12-18T16:04:00Z,control
 2026-12-18T16:06:25Z,ENTRY,4T9UEknopJjfb4LfiGr1QUKaH8KfsYLsrcXkEQYhjNkC,MULTIPOOL / SOL,0,3.90035791471e-05,100.0,control_no_momentum,,,447.72,score=0.00 momentum=3%,control
+2026-12-18T16:08:27Z,EXIT,6wxEyCLY6r5fg453YumWeGJykfi1UoXTGex5VQueWf3i,Solana / SOL,0,9.76407338276e-06,100.0,sl,-100.02,-100.02,447.72,exit_bar=2026-12-18T15:11:00Z,mom
+2026-12-18T16:08:27Z,ENTRY,neQEPjV5RLYqwfqiT9wa22FxZN6t2CPoFFZ7WouKTbu,Blanda / SOL,0,1.14565802785e-05,100.0,research_failed,,,447.72,score=0.00 momentum=80%,mom
+2026-12-18T16:09:28Z,ENTRY,47ujML9LHBmuPTFtbqrP255pSBuXt4KHi3DyEJasFYby,梁杰财 / SOL,0,7.48924341467e-05,100.0,research_failed,,,447.72,score=0.00 momentum=123%,mom
+2026-12-18T16:09:28Z,ENTRY,fch84D8y5fQpprmaCpDutECnxvkUG4EJzznViUf5zCJ,LUIGI / SOL,0,2.47397379466e-05,100.0,research_failed,,,447.72,score=0.00 momentum=99%,mom
+2026-12-18T16:10:28Z,ENTRY,9FDYQsoB6MktQLCQtuidnXznHtiSf6QdGGN7GtbBjfpU,USFF / SOL,0,2.24681992021,100.0,control_no_momentum,,,447.72,score=0.00 momentum=2%,control
+2026-12-18T16:11:44Z,ENTRY,5SQsddvVJPW6nqP84oudT5LSdY7k1nqtfQLLbWHQtVrZ,DENG / SOL,0,8.47227920262e-06,100.0,control_no_momentum,,,447.72,score=0.00 momentum=-8%,control
+2026-12-18T16:11:44Z,ENTRY,DLTSNHoo9b8Zuq5H6GaxykpAA6xZzqQLQQUgb9a5R6FW,OKKC / USDT,0,1.03290848113,100.0,control_no_momentum,,,447.72,score=0.00 momentum=0%,control
+2026-12-18T16:15:17Z,EXIT,3jtsnjvWsYYQdtmvHWyHxN9PM6dMUHhNVdJzahsNKtQC,DOOMSDAY / SOL,0,1.0983641161e-06,100.0,rug,-98.58,-98.58,447.72,exit_bar=2026-12-18T15:29:00Z,mom
+2026-12-18T16:16:33Z,EXIT,2nriCTXBY3oauZhXHS7rvjAP72WDKm9TAgaSH3pEJj7z,XOBAG / USDC,0,4.89343196385e-06,100.0,sl,-34.64,-34.64,447.72,exit_bar=2026-12-18T15:26:00Z,control
+2026-12-18T16:16:33Z,FAILED,XynkgiBH9FHtrdbrp4VLXqkyPbitYJzBxn3NXaYdt91,NEX Ai / SOL,0,0.000610383971708,0,tx_failed,-0.5,,447.72,"buy reverted, tip lost",control
