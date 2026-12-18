@@ -2,7 +2,7 @@
 
 SIMULATION ONLY. No real trades.
 
-Updated 2026-12-18T01:59:36Z. Bankroll cash (research-selected trades): 357.20648743230527. Open positions: 5. Pools on watchlist: 40.
+Updated 2026-12-18T02:10:14Z. Bankroll cash (research-selected trades): 357.20648743230527. Open positions: 5. Pools on watchlist: 54.
 
 | group | n | win | avg | CI | P&L $ |
 |---|---|---|---|---|---|
@@ -25,11 +25,11 @@ What-if exit rules on the SAME trades. Cells: avg return (trades, win rate).
 
 Verdict: check the CI column: only a lower bound above 0 is evidence.
 
-Pools seen: 164385. Outcomes:
+Pools seen: 164411. Outcomes:
 
-- missed_window: 102934
-- low_liquidity: 30413
-- proven_liquidity_gone: 14052
+- missed_window: 102957
+- low_liquidity: 30414
+- proven_liquidity_gone: 14054
 - no_momentum: 6409
 - research_failed: 5686
 - simulated failed buy: 2216
