@@ -27286,3 +27286,14 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-18T15:52:33Z,ENTRY,CsAWi57nq5qHTAQMcKB6n4HKErZ3g5RLvggxx43XFJA6,BitFace / TRX,0,1.00996905617e-05,100.0,research_failed,,,447.72,score=0.00 momentum=32%,mom
 2026-12-18T15:54:11Z,EXIT,41WWPrv7u9DTSPKYaXpQx7ju4XwDjn7nCHTeu7FfxzsM,TRC20 / USDC,0,0.999642144619,100.0,timeout,-2.85,-2.85,447.72,exit_bar=2026-12-18T15:53:00Z,control
 2026-12-18T15:55:27Z,EXIT,GGwdSAkwAhkc3aLQMjooxy4J21SxEBrL2b8na1yVAwo,e/opt / SOL,0,2.604042952e-09,100.0,timeout,-4.58,-4.58,447.72,exit_bar=2026-12-18T15:54:00Z,control
+2026-12-18T15:57:05Z,EXIT,ATAJD9uQsHe8nUVWbHcfsZVk2N5ckRqV6W8mpioFN67s,Gem / SOL,0,1.55881044518e-05,100.0,tp,91.11,91.11,447.72,exit_bar=2026-12-18T15:47:00Z,mom
+2026-12-18T15:59:59Z,ENTRY,93mcEJ4Fruo1pzELd2xiZCUKbZiDu6qsegLdWQ55sp8b,MULTIPOOL / SOL,0,0.000241652286746,100.0,research_failed,,,447.72,score=0.00 momentum=296%,mom
+2026-12-18T16:01:30Z,FAILED,7bhQeDPUV322ETfnCUj7uccuNbJqjdDFH4Br9hVR38wx,MULTIPOOL / SOL,0,1.77632738128e-05,0,tx_failed,-0.5,,447.72,"buy reverted, tip lost",mom
+2026-12-18T16:01:30Z,ENTRY,9JdAZgYpdWFwvxtJrVYGNMmeQXseJ8hhMXHHSd6q8Cg6,USFF / SOL,0,1.523637689,100.0,control_no_momentum,,,447.72,score=0.00 momentum=1%,control
+2026-12-18T16:02:30Z,EXIT,DZQdWsfv8ZhckUpXwQsbKH6ocCuSGno5vrJa9AdRZ3zG,sol / SOL,0,6.63882272993e-06,100.0,timeout,-12.55,-12.55,447.72,exit_bar=2026-12-18T16:01:00Z,control
+2026-12-18T16:03:47Z,FAILED,3zspoN7RBep224jVfqT3n5CRzT3N2KAztXYxJ93MqXgm,KINDNESS / SOL,0,1.70297441793e-05,0,tx_failed,-0.5,,447.72,"buy reverted, tip lost",mom
+2026-12-18T16:03:47Z,ENTRY,EXiYmntfRRQdWmZEbuRoGPHofPxiy4sSfkveH7eXuFgL,LUIGI / SOL,0,1.2563188642e-05,100.0,research_failed,,,447.72,score=0.00 momentum=105%,mom
+2026-12-18T16:04:47Z,ENTRY,EK7qenghYxCk6F2Z9kr8QcDFwF31kTkpdAuZhPX3atod,QAT / SOL,0,1.6039236875e-05,100.0,research_failed,,,447.72,score=0.00 momentum=37%,mom
+2026-12-18T16:04:47Z,ENTRY,82jmEVCrmjjqDSRBDtD5bS9e95SK731vEkN1CoC35cma,kiti / SOL,0,5.30972766616e-05,100.0,control_no_momentum,,,447.72,score=0.00 momentum=0%,control
+2026-12-18T16:06:25Z,EXIT,FDH2YcXxLb7HGZhoFh4R1zbXzwxkYWAdkAnTNgNyykut,$LA48 / SOL,0,1.47372469003e-05,100.0,timeout,-8.22,-8.22,447.72,exit_bar=2026-12-18T16:04:00Z,control
+2026-12-18T16:06:25Z,ENTRY,4T9UEknopJjfb4LfiGr1QUKaH8KfsYLsrcXkEQYhjNkC,MULTIPOOL / SOL,0,3.90035791471e-05,100.0,control_no_momentum,,,447.72,score=0.00 momentum=3%,control
