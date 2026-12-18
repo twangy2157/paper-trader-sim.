@@ -27225,3 +27225,13 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-18T14:45:19Z,EXIT,FKnG3MZLpn3xAkZqoLbznmDdPa81DR9k9AqpT7xLfrhX,コイン / SOL,0,2.90766367722e-05,100.0,rug,-100.02,-100.02,257.21,exit_bar=2026-12-18T14:44:00Z,mom
 2026-12-18T14:46:42Z,ENTRY,9NDiC9XR3jLoQA8pDaeqYgR5cw3aWYSeGK1h8664syF1,SANTA CLAWDE / SOL,0,2.18237157635e-05,100.0,control_no_momentum,,,257.21,score=0.00 momentum=0%,control
 2026-12-18T14:49:43Z,EXIT,ChViL2FffswaXzysk6Nxiu6SMPZwocRe93TVAA7vAETg,TENEO / SOL,0,6.48739022266e-05,100.0,rug,-100.02,-100.02,257.21,exit_bar=2026-12-18T14:48:00Z,control
+2026-12-18T14:52:28Z,FAILED,DNLftvR4ojcWGvsSj6pjZacEp1u4DRTPycScVwuMcGKp,NETWORK / SOL,0,5.76352889505e-06,0,tx_failed,-0.5,,257.21,"buy reverted, tip lost",mom
+2026-12-18T14:52:28Z,ENTRY,41WWPrv7u9DTSPKYaXpQx7ju4XwDjn7nCHTeu7FfxzsM,TRC20 / USDC,0,0.998165866205,100.0,control_no_momentum,,,257.21,score=0.00 momentum=-0%,control
+2026-12-18T14:52:28Z,FAILED,3nng9joPZ4kZEtbC4NcEaMjd4bC8YqFxQAc17BLorDL8,pixel / SOL,0,9.6808855625e-06,0,tx_failed,-0.5,,257.21,"buy reverted, tip lost",mom
+2026-12-18T14:53:29Z,ENTRY,GGwdSAkwAhkc3aLQMjooxy4J21SxEBrL2b8na1yVAwo,e/opt / SOL,0,2.64323347486e-09,100.0,control_no_momentum,,,257.21,score=0.00 momentum=-100%,control
+2026-12-18T14:54:28Z,ENTRY,ATAJD9uQsHe8nUVWbHcfsZVk2N5ckRqV6W8mpioFN67s,Gem / SOL,0,7.79405222589e-06,100.0,research_failed,,,257.21,score=0.00 momentum=45%,mom
+2026-12-18T14:57:29Z,EXIT,9Jx3fBg1ih6q847WpkA4NhzzTybd2Sxqayi3U4ExdPUq,gitworth / SOL,0,5.9756262855e-05,100.0,rug,-100.02,-100.02,257.21,exit_bar=2026-12-18T14:56:00Z,mom
+2026-12-18T14:57:29Z,FAILED,4UBttQKNLirCCaaohq86V1s4DKBp8rg4Yzbc9QXCVr1e,MIMI / SOL,0,1.636395924e-05,0,tx_failed,-0.5,,257.21,"buy reverted, tip lost",mom
+2026-12-18T15:00:31Z,EXIT,ErKZBPhW63Tr1Q9Z3wq9ztGuXT9BMh5ZG3AMpjXXmX5Z,王一博 / SOL,0,4.03587494054e-05,100.0,tp,-100.01,-100.01,257.21,exit_bar=2026-12-18T14:19:00Z,mom
+2026-12-18T15:00:31Z,ENTRY,DZQdWsfv8ZhckUpXwQsbKH6ocCuSGno5vrJa9AdRZ3zG,sol / SOL,0,7.10296256242e-06,100.0,control_no_momentum,,,257.21,score=0.00 momentum=-11%,control
+2026-12-18T15:02:27Z,EXIT,GeQqZZzMYDyd7qHvpWiae7weQuMb1CV1noVgcQTkGL11,pixel / SOL,0,2.15320946815e-05,100.0,timeout,-4.82,-4.82,257.21,exit_bar=2026-12-18T14:59:00Z,control
