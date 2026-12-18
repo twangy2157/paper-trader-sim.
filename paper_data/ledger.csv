@@ -26897,3 +26897,5 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-18T01:51:58Z,FAILED,FrCTazsKkivMxoVhy1C6WY3bmJBiSHPCKbBckEdYBHS2,diamonds / USDC,0,7.61102463945e-06,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",control
 2026-12-18T01:57:03Z,ENTRY,uBBHWHwdNKwJpmRs5tG83a9QfmrcJ2uopzKummHhueP,ROBOT / SOL,0,1.04186406457e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
 2026-12-18T02:18:48Z,ENTRY,4THrsspgcx86ATzY2Qh1cQGk9mSPTUS6Nc556wiqTZ8y,Polsia / SOL,0,2.29095776412e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
+2026-12-18T02:36:11Z,EXIT,A9u1n4ikv5haMTmg1ioqTXAEnC1xhoPHLFNuRmrANv85,OLLIE / SOL,0,2.22754206251e-05,100.0,sl,-100.03,-100.03,357.21,exit_bar=2026-12-18T01:29:00Z,mom
+2026-12-18T02:42:23Z,EXIT,DxbXGMNLNc71roaHC4GQ7uKa7xHW82fTWyGwtoT3NB6b,AGI / SOL,0,1.12693626284e-05,100.0,timeout,-9.05,-9.05,357.21,exit_bar=2026-12-18T02:37:00Z,control
