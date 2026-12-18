@@ -27179,3 +27179,13 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-18T13:58:38Z,EXIT,5cJXER4y8qoVuC95DAhXa9GV4rqzHhypuv6UqPyL1SXd,Loom / SOL,0,1.69177142296e-05,100.0,honeypot,-101.0,-101.0,357.21,exit_bar=2026-12-18T12:59:00Z,control
 2026-12-18T13:58:38Z,ENTRY,ErKZBPhW63Tr1Q9Z3wq9ztGuXT9BMh5ZG3AMpjXXmX5Z,王一博 / SOL,0,2.01793747027e-05,100.0,research_failed,,,357.21,score=0.00 momentum=55%,mom
 2026-12-18T13:58:38Z,ENTRY,GeQqZZzMYDyd7qHvpWiae7weQuMb1CV1noVgcQTkGL11,pixel / SOL,0,2.1744284678e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=4%,control
+2026-12-18T14:00:24Z,EXIT,3HS4MXAe9JP7WFb6i3ujoupvbyY2LYMLawng6v2J35ZS,BALL / SOL,0,6.05405198595e-05,100.0,sl,-100.03,-100.03,357.21,exit_bar=2026-12-18T12:57:00Z,mom
+2026-12-18T14:00:24Z,ENTRY,Gkzo8wyH9AXG43deXmueiYSrkz5xz69DybuJfYBPcBsG,SEMSE / SOL,0,1.34785663585e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
+2026-12-18T14:01:47Z,EXIT,12pcBMuySHWaVmqJdZHaDYuNAgMDH3Brnq9nPGCbkK4j,diamonds / USDC,0,6.5317683963e-06,100.0,timeout,-10.05,-10.05,357.21,exit_bar=2026-12-18T14:00:00Z,control
+2026-12-18T14:01:47Z,ENTRY,EXUc7A2ToehFwcvkGgytHsGHgBFXkDq7gRAnaYFAPkXA,gitworth / SOL,0,2.43745900334e-05,100.0,research_failed,,,357.21,score=0.00 momentum=99%,mom
+2026-12-18T14:03:57Z,EXIT,9jXgfh86f61wBbNxRHvX2JPzBKbN8Sc5Gro8f8P2TBwB,ARLO / SOL,0,1.10749415608e-05,100.0,timeout,-6.39,-6.39,357.21,exit_bar=2026-12-18T14:02:00Z,control
+2026-12-18T14:05:35Z,ENTRY,2xWwpEynhWqArXxyMGg7A1nWRPkTeoCXR7QRA8ma32CH,AVENGERS / SOL,0,6.62116522881e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=9%,control
+2026-12-18T14:06:35Z,ENTRY,2Jt76esFLkrxeBb8TQ7T7JvKynaEtjdfKNqRzN2e717V,DMR / SOL,0,0.00218396630184,100.0,research_failed,,,357.21,score=0.00 momentum=132%,mom
+2026-12-18T14:07:58Z,ENTRY,43aZ8q1hcT8K4q3yuNJRFtqPbGhSYJtXvTwwuXXywsHv,ZGOAT / SOL,0,2.30562675854e-05,100.0,research_failed,,,357.21,score=0.00 momentum=93%,mom
+2026-12-18T14:07:58Z,ENTRY,5foEnNNPuGmSB1tD7gpt5CNZQrn1g9wh137KvsnYt3vW,DOOM / SOL,0,1.58565731387e-05,100.0,research_failed,,,357.21,score=0.00 momentum=54%,mom
+2026-12-18T14:09:29Z,EXIT,2xGMmM4g8doRsYeDDt5acEWb5mQRxU6oStvDJCcEqQdh,diamonds / USDC,0,7.01790185022e-06,100.0,timeout,-9.56,-9.56,357.21,exit_bar=2026-12-18T14:07:00Z,control
