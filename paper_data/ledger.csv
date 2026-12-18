@@ -26880,3 +26880,4 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-17T23:40:47Z,FAILED,9Ep7Kjt5h7MPgcE7hqiwGz4KyPWbWmn4r2ChG8QxLJdV,ARTEX / SOL,0,4.16321105887e-05,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",control
 2026-12-17T23:42:17Z,FAILED,Eov1KSHedetGSzXnrof8LVFwcK8vcwNxVgjsdMimSYzf,USQR / SOL,0,0.253265296729,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",control
 2026-12-17T23:50:24Z,ENTRY,4mfP1T7zDXMbkdsPG5gHnsZSi5mDjSUf13148hHm2XmF,diamonds / USDC,0,8.13278718301e-06,100.0,control_no_momentum,,,357.21,score=0.00 momentum=-2%,control
+2026-12-17T23:53:30Z,EXIT,A9YTLGJ74ETkPzsMNmQhVc1gJkQ3g6SvLyxVNfSYgNpv,E/OPT / SOL,0,1.14897258548e-05,100.0,honeypot,-101.0,-101.0,357.21,exit_bar=2026-12-17T23:51:00Z,control
