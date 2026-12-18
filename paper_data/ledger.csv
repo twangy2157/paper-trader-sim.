@@ -27077,3 +27077,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-18T09:09:40Z,ENTRY,7fGVxiYg7AW7K2kL8NnkpTXdsYauypSAbrMh89RwpFcN,CLICKER / SOL,0,3.24928348678e-05,100.0,research_failed,,,357.21,score=0.00 momentum=190%,mom
 2026-12-18T09:09:40Z,ENTRY,3zCz8HNnxHRTapfYT1ee8RF5JzedqETUFsJ3jtQK1BvD,diamonds / USDC,0,6.64151169329e-06,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
 2026-12-18T09:12:43Z,FAILED,5d7WPnCh135Qkpzdw7pKPmTVu9GQv1Ed4r4YgvKSQipq,GORP / SOL,0,2.27718727214e-05,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",mom
+2026-12-18T09:14:29Z,EXIT,9H5NUruSvvtGZ93W6F35MMf1cbNVAra4RnzRPUXcCHLL,$SAKURA / SOL,0,1.14506686441e-05,100.0,timeout,-9.84,-9.84,357.21,exit_bar=2026-12-18T09:12:00Z,control
+2026-12-18T09:18:57Z,ENTRY,EQuWJz4SYYTw8Wv5esHLWDMmizYmVK1AoreFChKy7GFr,Goat / SOL,0,7.18295973223e-06,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
+2026-12-18T09:18:57Z,ENTRY,5j5b1oo9r9So2YciiyawAUCoNYE2j1VxowvVZobaHNJ5,GiGi / SOL,0,6.99881985978e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=6%,control
+2026-12-18T09:20:29Z,EXIT,8nfTYLQVTvmh8LBX4m7jsajHRETWi3bzUKbi6mT6QTxc,豆豆 / SOL,0,2.79635565979e-07,100.0,rug,-100.68,-100.68,357.21,exit_bar=2026-12-18T08:41:00Z,mom
+2026-12-18T09:22:01Z,EXIT,HHfcAU8yxASCJpjt5UPjrgXV6CLQtjFkY7TYn1VTD2ja,GOBL / SOL,0,1.84146570603e-05,100.0,timeout,-5.63,-5.63,357.21,exit_bar=2026-12-18T09:21:00Z,mom
+2026-12-18T09:23:25Z,ENTRY,DQuf3dsKFyfFRSu72imJjroDYVWcrMk1PdM3PLZZDckv,TCAT / USDC,0,1.63228807375e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=1%,control
