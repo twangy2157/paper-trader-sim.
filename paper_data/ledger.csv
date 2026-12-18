@@ -27210,3 +27210,13 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-18T14:28:42Z,ENTRY,DdRXrdrpV5KSvJ5KHGQaFiNjJ8iEnCJ4Q1TG7YnDUq4c,HATDONKEY / USDC,0,0.000357202478584,100.0,control_no_momentum,,,357.21,score=0.00 momentum=0%,control
 2026-12-18T14:28:42Z,ENTRY,6ZeLCYJD4Dbesb7SNdEKmvcX8YTFL4AxNEW4bqaNEU73,gitworth / SOL,0,9.13212394296e-05,100.0,research_failed,,,357.21,score=0.00 momentum=23%,mom
 2026-12-18T14:30:19Z,ENTRY,ADCCBcyxPCS8CqJcY4m91fVmiXHJvk3FQiTZ37VSvae4,PEPEMAS / SOL,0,2.33458119459e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=-5%,control
+2026-12-18T14:31:50Z,ENTRY,2yh7P7YqdaRqTR42PLppzSBxXZotBrwMuysnBoUs7VTd,ASTRA 6.3 / SOL,0,0.000134515756653,100.0,proven_pool,,,357.21,age=121min,proven
+2026-12-18T14:33:28Z,ENTRY,EE3KT73yE6jGWmJEkhUmgqok3tf9fFJY7umoTQwioeX4,HALO / SOL,0,2.14460409687e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=1%,control
+2026-12-18T14:33:28Z,ENTRY,CMYPDERVWcxaBMJ3uvgZaozp1nnC2PkSR5gkisfjsAzr,RTM / SOL,0,4.67133698209e-05,100.0,research_failed,,,357.21,score=0.00 momentum=189%,mom
+2026-12-18T14:33:28Z,FAILED,GiKoJ1uUgmKaEHyFhmTE7E93wwGLYKACe1vKi2yo1t3G,BYTE / SOL,0,4.09653559321e-05,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",mom
+2026-12-18T14:34:28Z,ENTRY,AQmJpv9sAb5usJ4UZrV92TY6HCHDer52tejZ7c1d7hxS,BALL / SOL,0,0.000117272505402,100.0,research_failed,,,357.21,score=0.00 momentum=106%,mom
+2026-12-18T14:37:46Z,EXIT,G7f1jdYjKheF6PqvDZeCMukpYqXvxJVHLL2gvwdCGhe7,FOX / SOL,0,1.10088984052e-05,100.0,honeypot,-101.0,-101.0,357.21,exit_bar=2026-12-18T14:35:00Z,control
+2026-12-18T14:37:46Z,FAILED,8ajMJUgm5th8yp3bnuh8E6ixWvHpsyBSBvQ431TGreNy,RTM / SOL,0,0.000132792356061,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",mom
+2026-12-18T14:39:41Z,EXIT,2hs26cBZtZVPZafud8A5WqPu1GEWuiNFCcLxjtEZK1pr,e/opt / SOL,0,1.21286363246e-05,100.0,tp,-100.01,-100.01,357.21,exit_bar=2026-12-18T13:52:00Z,mom
+2026-12-18T14:39:41Z,ENTRY,DwnYfTZyGfyVrpEEdE6FBvMfypQypcUM8oLEXihXqVG7,LIPREADER / SOL,1,5.9555547361e-05,100.0,research_passed,,,257.21,score=1.00 momentum=192%,mom
+2026-12-18T14:40:40Z,ENTRY,J4gjmGgVJ5bzzbQgz5jWwRxH3MdQMupqxNceN6uhRgEy,AETHER / SOL,0,1.61207799029e-05,100.0,dip_after_drop,,,257.21,score=0.00 momentum=-32%,dip
