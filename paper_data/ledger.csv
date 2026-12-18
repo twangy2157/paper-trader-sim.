@@ -26887,3 +26887,4 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-18T00:37:44Z,EXIT,6LtapxjsKPxQXaTz2aUN3hVi65h3jQ7izznSYoWcFV6H,E/OP / SOL,0,4.00876777685e-06,100.0,timeout,-8.11,-8.11,357.21,exit_bar=2026-12-18T00:28:00Z,control
 2026-12-18T00:43:28Z,EXIT,3fMaiBkprPR6u6GXDhEicD4ZvGcVKmFNTgAQY6Fi9Via,MCU / SOL,0,0.0051844286312,100.0,timeout,-3.46,-3.46,357.21,exit_bar=2026-12-18T00:41:00Z,control
 2026-12-18T01:09:33Z,EXIT,4mfP1T7zDXMbkdsPG5gHnsZSi5mDjSUf13148hHm2XmF,diamonds / USDC,0,7.64105353207e-06,100.0,timeout,-11.7,-11.7,357.21,exit_bar=2026-12-18T00:51:00Z,control
+2026-12-18T01:17:15Z,FAILED,3i1yy4RvVyDQ5rFPwU2VpAfWoiEDM7xYRS8d7DwoEpU4,psyopcat / SOL,0,5.15481422107e-05,0,tx_failed,-0.5,,357.21,"buy reverted, tip lost",mom
