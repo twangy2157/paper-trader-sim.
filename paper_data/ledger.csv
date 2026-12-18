@@ -26901,3 +26901,10 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-18T02:42:23Z,EXIT,DxbXGMNLNc71roaHC4GQ7uKa7xHW82fTWyGwtoT3NB6b,AGI / SOL,0,1.12693626284e-05,100.0,timeout,-9.05,-9.05,357.21,exit_bar=2026-12-18T02:37:00Z,control
 2026-12-18T03:28:57Z,EXIT,2yisvY2PPDGwFiSMhCxVVHVBhXQApS9HoocuZGNQAvFu,Ollie / SOL,0,6.12950168764e-05,100.0,rug,1.1,1.1,357.21,exit_bar=2026-12-18T02:44:00Z,mom
 2026-12-18T03:32:17Z,EXIT,BvRPDAYvDXSCvqioPEmofx8g9WRppsLk2kR4PjytCNvg,BTCAT / SOL,0,7.47309343274e-05,100.0,sl,-39.87,-39.87,357.21,exit_bar=2026-12-18T01:54:00Z,control
+2026-12-18T04:54:46Z,EXIT,uBBHWHwdNKwJpmRs5tG83a9QfmrcJ2uopzKummHhueP,ROBOT / SOL,0,1.01621486205e-05,100.0,timeout,-7.73,-7.73,357.21,exit_bar=2026-12-18T02:58:00Z,control
+2026-12-18T04:56:29Z,EXIT,4THrsspgcx86ATzY2Qh1cQGk9mSPTUS6Nc556wiqTZ8y,Polsia / SOL,0,2.26531546689e-05,100.0,rug,-4.92,-4.92,357.21,exit_bar=2026-12-18T03:19:00Z,control
+2026-12-18T04:58:11Z,ENTRY,CSToe3Psdr4Q44uLrp3EDCyhZB1Xzcohdo5vdexbuVb9,ZORX / SOL,0,1.0878978283e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=-0%,control
+2026-12-18T04:58:11Z,ENTRY,FyBe3hijohwgSxBekVkPvqXAjXcZPNLpF6cxLoZ3pG9X,宮百萬 / SOL,0,2.27111271652e-05,100.0,control_no_momentum,,,357.21,score=0.00 momentum=-0%,control
+2026-12-18T04:59:36Z,ENTRY,53U2PE37eWha6jssZUeEtUwbo2XczfazakLU625KFcDg,GTFS / SOL,0,0.417509926745,100.0,control_no_momentum,,,357.21,score=0.00 momentum=-0%,control
+2026-12-18T04:59:36Z,ENTRY,5VujLBi1MJjtddZvrjk7Jhtdbi7d4oJyNMLxhCW6b3Lh,雪球宝贝 / SOL,0,1.3099082107e-05,100.0,research_failed,,,357.21,score=0.00 momentum=14%,mom
+2026-12-18T05:04:28Z,ENTRY,3iazwiZeHp8Vwc5f5bQ7KUTsLTJJioDaYsyYtJwiS7rG,BABYPINO / SOL,0,7.10063039935e-06,100.0,research_failed,,,357.21,score=0.00 momentum=20%,mom
