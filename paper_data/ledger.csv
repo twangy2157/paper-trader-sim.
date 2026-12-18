@@ -27417,3 +27417,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-18T22:33:01Z,ENTRY,HpNFmk73KZExnfTWc5RD853cGV4BpARr7aytM6MGJPeZ,SNEK / ANT,0,9.54214509766e-06,100.0,control_no_momentum,,,447.22,score=0.00 momentum=-33%,control
 2026-12-18T22:34:26Z,ENTRY,BvHVnU93YdRVnGVX1TUuao3XLLHWMn5jRfC31geUoK72,NEX Ai / SOL,0,0.000633448314725,100.0,control_no_momentum,,,447.22,score=0.00 momentum=-85%,control
 2026-12-18T22:37:29Z,ENTRY,B9jLyuaFEC4XfQkjWLuEFZsitUkrSXTtxHtNn5m3tkeZ,jesus / SOL,0,1.59765525599e-05,100.0,control_no_momentum,,,447.22,score=0.00 momentum=-47%,control
+2026-12-18T22:43:28Z,FAILED,4scBtNzwqN1gvV77C1hrXGs4tDcozqvLMVjZaBAyQ97c,jesus / SOL,0,2.048627579e-05,0,tx_failed,-0.5,,447.22,"buy reverted, tip lost",mom
+2026-12-18T22:45:00Z,FAILED,BJknqL3bKa2GLtZQhf5kPkUp2F25yataJpz9TSSwzps8,jesus / SOL,0,9.97028565103e-06,0,tx_failed,-0.5,,447.22,"buy reverted, tip lost",mom
+2026-12-18T22:46:25Z,ENTRY,ELZwkhSJ3R5jUtMwuNSHE2XvaRxM68tadpSdVuKa6co9,WoW / SOL,0,1.81263810289e-05,100.0,research_failed,,,447.22,score=0.00 momentum=77%,mom
+2026-12-18T22:51:00Z,ENTRY,FzyVqkqGKtEX2UiU3dwotrBr2p47qNGG1eDzNG5oC6qx,FERN / SOL,0,1.23501736511e-05,100.0,control_no_momentum,,,447.22,score=0.00 momentum=0%,control
