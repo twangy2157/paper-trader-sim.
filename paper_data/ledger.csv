@@ -27518,3 +27518,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-19T01:16:34Z,FAILED,4jFVSCASZYuBu6mqCFogF9JQh4SAK3ff42PZuxB9jFTx,X Money / SOL,0,3.96583880458e-05,0,tx_failed,-0.5,,447.22,"buy reverted, tip lost",mom
 2026-12-19T01:18:13Z,ENTRY,5DTA4fQsFPbbJ1zgaSowfzr7UR16nXT7y6134rZqJGpW,NEURON / SOL,0,0.000107062232825,100.0,research_failed,,,447.22,score=0.00 momentum=216%,mom
 2026-12-19T01:19:38Z,ENTRY,5h8UVpn8fohuHPcDpcPB9vnHA5bEpnC8Bc29s6isQSEz,USFF / SOL,0,0.816605924151,100.0,control_no_momentum,,,447.22,score=0.00 momentum=-1%,control
+2026-12-19T01:25:44Z,ENTRY,2SiJR1yF9F3P2McPopp3GtwTvawvkvGL4MHKv8EU27ff,KUMAMON / SOL,0,6.17085143977e-06,100.0,research_failed,,,447.22,score=0.00 momentum=14%,mom
+2026-12-19T01:28:47Z,ENTRY,6jAFsE8FGxYrSwLbv9YtRy3eDCWGZSqcuAuBJcQDXHMp,Clavicular / SOL,1,4.47429867038e-05,100.0,research_passed,,,347.22,score=0.88 momentum=134%,mom
+2026-12-19T01:30:19Z,ENTRY,9rKmU59HMJ45CAJXe8ShhkkUKnj4kEiWZL6rBCCDPTbd,CATE / SOL,0,0.0127700945726,100.0,control_no_momentum,,,347.22,score=0.00 momentum=0%,control
+2026-12-19T01:31:43Z,ENTRY,5gpuZkV9jXN2t7GYdzGkXXmisPSSZ7KeRzv3C35hAoXR,CLAVICULAR / SOL,0,0.000114591028118,100.0,research_failed,,,347.22,score=0.00 momentum=160%,mom
