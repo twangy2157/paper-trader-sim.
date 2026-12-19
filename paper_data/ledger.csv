@@ -27632,3 +27632,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-19T05:47:44Z,ENTRY,DMNDGYD4w3FFXYGJNwXdcMCj3S1cNSbGjGNnT7b5GYxE,BAWKPAD / SOL,0,1.83620920881e-05,100.0,research_failed,,,393.25,score=0.00 momentum=61%,mom
 2026-12-19T05:49:24Z,FAILED,Gaxy8firESfqrtrKF4Bp8MuSHNiUqzcJm3jcosAGTHn7,Jesus / SOL,0,2.72198321685e-05,0,tx_failed,-0.5,,393.25,"buy reverted, tip lost",mom
 2026-12-19T05:50:49Z,ENTRY,CkzV2NH6H6zrgsbZoZ9cqbY9zT8xZxXQEL77ZPjpeNM7,Santa / SOL,0,9.30767458982e-06,100.0,research_failed,,,393.25,score=0.00 momentum=57%,mom
+2026-12-19T05:52:36Z,FAILED,4dy5njeeYNLhW8N4hJeny4jUXRPAJaBq2FAfQqNpsQEv,$O69 / SOL,0,1.40479152768e-05,0,tx_failed,-0.5,,393.25,"buy reverted, tip lost",control
+2026-12-19T05:55:40Z,ENTRY,C8jdwRZKgx5fa8hiTaGDrTrfsRexGnboeg18JdZfSNcd,HASH / SOL,0,1.37076646838e-05,100.0,research_failed,,,393.25,score=0.00 momentum=104%,mom
+2026-12-19T05:58:45Z,ENTRY,GjnEHymtnJwoAa12o89qWSm85RQnZfUV9gMbUAUJuiH2,IOTA / USDC,0,0.0253255434297,100.0,control_no_momentum,,,393.25,score=0.00 momentum=0%,control
+2026-12-19T06:01:50Z,EXIT,5NDmRtJwLqS7yPadopWimYLSkN6p2h8PnKn64Bm84bMb,TRD / SOL,0,2.40488795925e-05,100.0,rug,-5.38,-5.38,393.25,exit_bar=2026-12-19T06:00:00Z,mom
