@@ -27777,3 +27777,11 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-19T09:23:27Z,FAILED,Fuo8bUFp33AQ2u3R6Y2iK4g3AhYv4uPdfLLHfCmhRft3,Jesus / SOL,0,9.20866870417e-06,0,tx_failed,-0.5,,393.25,"buy reverted, tip lost",mom
 2026-12-19T09:26:31Z,EXIT,2ACSUF2pyWRePjqEcRbcSTFLLsp1Lm3C2Xz1mQSaSBmG,Grok / SOL,0,6.34418484095e-05,100.0,rug,45.95,45.95,393.25,exit_bar=2026-12-19T09:25:00Z,control
 2026-12-19T09:28:04Z,EXIT,6xLMmyuXYwqVtrp1n1WC7ngQPoGjZiCKnCMgmpSpFmV5,MIMI / SOL,0,3.94343085208e-08,100.0,rug,-100.79,-100.79,393.25,exit_bar=2026-12-19T08:30:00Z,mom
+2026-12-19T09:29:35Z,EXIT,vqjLNub6TxLyBhQN1vPdubF2GDiKBtouqkf9jNuDejt,AGI / SOL,0,4.14483674776e-07,100.0,rug,-100.28,-100.28,393.25,exit_bar=2026-12-19T08:30:00Z,mom
+2026-12-19T09:31:15Z,ENTRY,ijEHmjvJAeGvGkTPeC3W8hdJoKGK7eDDKZ7EmvxiQRb,PAXX / SOL,0,7.41962827675e-06,100.0,control_no_momentum,,,393.25,score=0.00 momentum=-0%,control
+2026-12-19T09:32:40Z,EXIT,F5ifupj3kxMPSxLKMMLHkDYgHsLgg5LxcWCygGTmoUv7,SENTRY / SOL,0,9.40499427921e-05,100.0,rug,-100.02,-100.02,393.25,exit_bar=2026-12-19T09:31:00Z,mom
+2026-12-19T09:32:40Z,ENTRY,EQZ38Pe82bLsbgrntSdfGaybukRnWvEiY5pfGwmdYDqz,coal / SOL,0,2.22429352201e-05,100.0,control_no_momentum,,,393.25,score=0.00 momentum=-9%,control
+2026-12-19T09:35:45Z,EXIT,7fkDydWbtwbjv7uZajno2rtnRSY6fz3s21tmsnNcDwPx,penh / SOL,0,3.24188981776e-08,100.0,rug,-100.8,-100.8,393.25,exit_bar=2026-12-19T08:34:00Z,mom
+2026-12-19T09:35:45Z,ENTRY,6smCSHEbBBdCYrAQXK4JXDHfLChJMN9yGbQfwHSKubh2,coal / SOL,0,4.69965545167e-05,100.0,control_no_momentum,,,393.25,score=0.00 momentum=5%,control
+2026-12-19T09:35:45Z,FAILED,9M5XcsZTTv2nyNHgZ39pcVyRCxTyUM86SPoVbTuwEwEC,SQAHG / USDT,0,1.01142493807,0,tx_failed,-0.5,,393.25,"buy reverted, tip lost",control
+2026-12-19T09:38:50Z,ENTRY,2ddrKsA4HJ3fQxfo1YjPunfGri1UD5rFjYxeAyLZG6aA,KANTARO / SOL,0,2.41973616697e-05,100.0,research_failed,,,393.25,score=0.00 momentum=19%,mom
