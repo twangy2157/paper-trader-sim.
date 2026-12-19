@@ -27912,3 +27912,14 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-19T14:26:59Z,ENTRY,5qRqAcz6RHpTdFbkx6BwsiCd2eZp5r4WHwZQYJJgJsZP,PQAI / SOL,0,7.68877450661e-05,100.0,research_failed,,,393.25,score=0.00 momentum=174%,mom
 2026-12-19T14:28:32Z,ENTRY,6X3Mcj6ShbzTwyvgatyMN7C3jMkCEZYPUkh89zwf6Fmd,CONCRETE / SOL,0,0.00131439559351,100.0,research_failed,,,393.25,score=0.00 momentum=2453%,mom
 2026-12-19T14:30:06Z,ENTRY,HAbfrQu7HCnBideFn48mjbDJKJEVYABBRHUyBwvEH5iY,DOG / SOL,0,2.60747523136e-05,100.0,research_failed,,,393.25,score=0.00 momentum=94%,mom
+2026-12-19T14:31:40Z,ENTRY,78jgteedRdwiFXJcsGFXb4cY99qHwbdHjpiXT2m7uyn7,WAVE / SOL,0,6.43581986332e-06,100.0,research_failed,,,393.25,score=0.00 momentum=10%,mom
+2026-12-19T14:31:40Z,ENTRY,Cau7pZziHoNt1LLgJm8nkWyMrVvzu7yYXzUfuKZ51yn1,ZEC / SOL,0,692.450348977,100.0,control_no_momentum,,,393.25,score=0.00 momentum=0%,control
+2026-12-19T14:34:48Z,FAILED,6Q6nE5AXXz3e6dMQaHwXCfmTg7L13VKkFeZWaQZrCj9n,VAR / SOL,0,2.89008966176e-05,0,tx_failed,-0.5,,393.25,"buy reverted, tip lost",control
+2026-12-19T14:34:48Z,ENTRY,3TBaxbZR2ALafSErCf7eczK9YkoVoh8kPvRJD9VUVMfi,VAR / SOL,0,2.95844340251e-05,100.0,control_no_momentum,,,393.25,score=0.00 momentum=7%,control
+2026-12-19T14:34:48Z,ENTRY,AqiapkxXYvXb4B7zTP9DG9NBZ6q8woK3ug3CEMS3GP59,MOCHI / SOL,0,1.01564540296e-05,100.0,control_no_momentum,,,393.25,score=0.00 momentum=0%,control
+2026-12-19T14:34:48Z,ENTRY,BiqJC6mFn33urc5wdD3qBcHYigsvEkVceDGAnfF1XKkp,MACH / USDC,0,8.62679620302e-06,100.0,control_no_momentum,,,393.25,score=0.00 momentum=0%,control
+2026-12-19T14:36:29Z,FAILED,3GmMDRhiApy6o1zKfb5BviySVAPFDjPg49xQJbETp1Pf,PQAI / SOL,0,9.42417396025e-06,0,tx_failed,-0.5,,393.25,"buy reverted, tip lost",mom
+2026-12-19T14:38:03Z,EXIT,3AnDeNamYrYLoDEt2FBk2gei5ubVuNSo14nAogQqbgrB,PIMSH / SOL,0,1.03653387829e-05,100.0,timeout,-7.52,-7.52,393.25,exit_bar=2026-12-19T14:36:00Z,control
+2026-12-19T14:39:29Z,EXIT,GPPt6ZJA7ddSCtXEu153GKGSDv9cBmCQqJiuZHrgmYBS,RENTR / SOL,0,9.61212468017e-05,100.0,rug,-100.02,-100.02,393.25,exit_bar=2026-12-19T14:37:00Z,mom
+2026-12-19T14:39:29Z,FAILED,7gL5bJYBRNU4FKxYDq1NTmR4nsaeXrqzKQRJBT6miaRJ,WHOSRIGHT / SOL,0,0.00236599849696,0,tx_failed,-0.5,,393.25,"buy reverted, tip lost",mom
+2026-12-19T14:41:11Z,EXIT,5AjvwczPaTbezhTAfQzfB2o9JLc3PrW1gMs8G2iEs2oP,INUTILITY / SOL,0,7.08451150664e-05,100.0,timeout,-5.8,-5.8,393.25,exit_bar=2026-12-19T14:39:00Z,control
