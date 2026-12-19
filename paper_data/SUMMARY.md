@@ -2,14 +2,14 @@
 
 SIMULATION ONLY. No real trades.
 
-Updated 2026-12-19T06:13:35Z. Bankroll cash (research-selected trades): 393.2470205887738. Open positions: 22. Pools on watchlist: 30.
+Updated 2026-12-19T06:24:16Z. Bankroll cash (research-selected trades): 393.2470205887738. Open positions: 18. Pools on watchlist: 35.
 
 | group | n | win | avg | CI | P&L $ |
 |---|---|---|---|---|---|
 | research-picked | 33 | 30% | -18.2% | -39 to 4 | -607 |
 | momentum, not picked | 5838 | 14% | -60.5% | -62 to -59 | -353588 |
 | all momentum | 5871 | 14% | -60.2% | -62 to -59 | -354195 |
-| control | 6533 | 7% | -19.1% | -20 to -18 | -125653 |
+| control | 6538 | 7% | -19.1% | -20 to -18 | -125696 |
 | dip buy | 66 | 26% | -13.8% | -27 to 1 | -917 |
 | proven pools | 205 | 24% | -41.5% | -48 to -34 | -8519 |
 
@@ -17,21 +17,21 @@ What-if exit rules on the SAME trades. Cells: avg return (trades, win rate).
 
 | exit rule | momentum | control | dip | proven |
 |---|---|---|---|---|
-| base_sl30_tp100 | -60% (5850, 14%) | -19% (6533, 7%) | -14% (66, 26%) | -41% (205, 24%) |
-| wide_sl50_tp100 | -60% (5850, 15%) | -19% (6533, 7%) | -12% (66, 30%) | -42% (205, 24%) |
-| sl30_tp50 | -63% (5850, 16%) | -19% (6533, 8%) | -17% (66, 33%) | -42% (205, 24%) |
-| sl50_tp50 | -63% (5850, 17%) | -19% (6533, 8%) | -16% (66, 38%) | -42% (205, 25%) |
-| no_stop_tp100 | -60% (5850, 15%) | -20% (6533, 7%) | -13% (66, 30%) | -42% (205, 25%) |
+| base_sl30_tp100 | -60% (5850, 14%) | -19% (6538, 7%) | -14% (66, 26%) | -41% (205, 24%) |
+| wide_sl50_tp100 | -60% (5850, 15%) | -19% (6538, 7%) | -12% (66, 30%) | -42% (205, 24%) |
+| sl30_tp50 | -63% (5850, 16%) | -19% (6538, 8%) | -17% (66, 33%) | -42% (205, 24%) |
+| sl50_tp50 | -63% (5850, 17%) | -19% (6538, 8%) | -16% (66, 38%) | -42% (205, 25%) |
+| no_stop_tp100 | -60% (5850, 15%) | -20% (6538, 7%) | -13% (66, 30%) | -42% (205, 25%) |
 
 Verdict: check the CI column: only a lower bound above 0 is evidence.
 
-Pools seen: 169046. Outcomes:
+Pools seen: 169073. Outcomes:
 
-- missed_window: 105674
-- low_liquidity: 31354
-- proven_liquidity_gone: 14571
+- missed_window: 105687
+- low_liquidity: 31364
+- proven_liquidity_gone: 14574
 - no_momentum: 6588
-- research_failed: 5848
+- research_failed: 5849
 - simulated failed buy: 2272
 - proven_low_volume: 2111
 - proven_price_collapsed_or_parabolic: 224
