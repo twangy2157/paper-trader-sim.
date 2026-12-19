@@ -27577,3 +27577,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-19T02:54:42Z,EXIT,FmgBu6L227pUdbLWV7zUJx9i7rFkseke66F2KjzGQwj9,$MORN / SOL,0,5.84305261124e-05,100.0,timeout,-3.83,-3.83,393.25,exit_bar=2026-12-19T02:52:00Z,control
 2026-12-19T02:56:21Z,ENTRY,FbmS8rDYymZJrKEB43D6D7bzpfnKKFZ5qpvgxHLK4g7T,CLAVICULAR / SOL,0,0.000137315094653,100.0,research_failed,,,393.25,score=0.00 momentum=82%,mom
 2026-12-19T02:57:46Z,ENTRY,354Dddkw1QmanNPMJwHLNivNvnhiCisSWfF8h7wPawqa,FALCON / SOL,0,0.000115736191473,100.0,control_no_momentum,,,393.25,score=0.00 momentum=-0%,control
+2026-12-19T03:00:48Z,ENTRY,BmpTnaVeZ5ZJKRrEMQc8BgQ23K1Czwu74dDM2i7orFgD,恶魔小猫 / SOL,0,6.88109499843e-05,100.0,research_failed,,,393.25,score=0.00 momentum=35%,mom
+2026-12-19T03:02:27Z,ENTRY,Hj64dpSYhyKKdTnYvobkaB6Sy3rLxbaHYWHSV9k1fQ9v,DONUT / SOL,0,0.000115267913478,100.0,research_failed,,,393.25,score=0.00 momentum=2062%,mom
+2026-12-19T03:03:59Z,ENTRY,Ar8Ah65QXQztDqNm5cSCAJEZodaCp9tWiTqvZaZqAb2U,TRD / SOL,0,0.00266433874088,100.0,research_failed,,,393.25,score=0.00 momentum=40%,mom
+2026-12-19T03:05:31Z,ENTRY,CyR73P1Sv8boR34o63xUsFvqeMsL6au5a2wLEoEEfCnE,RICHARD / SOL,0,4.46799549778e-05,100.0,control_no_momentum,,,393.25,score=0.00 momentum=4%,control
+2026-12-19T03:08:27Z,ENTRY,DPW46sPZuxYg8UT6istoyh9R2B11woQotCWApQ7bKpmb,TRD / SOL,0,1.12419226728e-05,100.0,research_failed,,,393.25,score=0.00 momentum=109%,mom
