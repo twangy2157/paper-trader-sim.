@@ -27532,3 +27532,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-19T01:41:00Z,EXIT,Mn7JLdemhDUdohsbRv1YKJuggM8Sf1Yy6F87TRJULTN,$FNNM / SOL,0,1.57421078889e-05,100.0,timeout,-5.97,-5.97,347.22,exit_bar=2026-12-19T01:38:00Z,control
 2026-12-19T01:41:00Z,ENTRY,3vdDDpDua2DPi254vb7Zi6bF4rWPwr88JyTQNjKrrkxz,GTFS / SOL,0,0.0330209904225,100.0,control_no_momentum,,,347.22,score=0.00 momentum=2%,control
 2026-12-19T01:42:25Z,ENTRY,HTeyfu1qpCb2JaTgDbwWuXqLwcGQ9KP8Fg2qBFe9xVve,MITSUKI / SOL,0,9.64533633661e-05,100.0,research_failed,,,347.22,score=0.00 momentum=111%,mom
+2026-12-19T01:48:31Z,ENTRY,FHXPobrnnSxEHwQRSgguuJYF6vfJVDGn7r65Jp853YgZ,FNRMPT / SOL,0,7.38753942543e-06,100.0,control_no_momentum,,,347.22,score=0.00 momentum=0%,control
+2026-12-19T01:50:09Z,ENTRY,87EUN7yCn9wC8mv5NJQTMnT6KsCFM18LJhnkwT3wWJtn,GEMINI HELIUM / SOL,0,4.7115737315e-05,100.0,research_failed,,,347.22,score=0.00 momentum=71%,mom
+2026-12-19T01:51:34Z,ENTRY,FmgBu6L227pUdbLWV7zUJx9i7rFkseke66F2KjzGQwj9,$MORN / SOL,0,5.86839366923e-05,100.0,control_no_momentum,,,347.22,score=0.00 momentum=0%,control
+2026-12-19T01:53:13Z,EXIT,FkCz92L4fTL8CtnHgfgMS5G7qkaRTRk1yNXQQGCrYDuh,BAWK / SOL,0,5.51356258753e-09,100.0,rug,-100.95,-100.95,347.22,exit_bar=2026-12-19T00:53:00Z,mom
