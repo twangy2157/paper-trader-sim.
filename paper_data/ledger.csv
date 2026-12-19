@@ -27731,3 +27731,12 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-19T08:18:19Z,ENTRY,F3N5fUNXSm6YYgqtu9GKst5qFpDwPs94PHcxL7YyKggL,JRNL2 / SOL,0,6.43249799975e-06,100.0,control_no_momentum,,,393.25,score=0.00 momentum=0%,control
 2026-12-19T08:19:45Z,EXIT,3bdJNNFk7iNmZyyYoNZS3q7n9ZY2cDzL484cnJhsZeuP,LIPLIGHT / SOL,0,9.94838531063e-06,100.0,timeout,-9.19,-9.19,393.25,exit_bar=2026-12-19T08:18:00Z,control
 2026-12-19T08:21:24Z,EXIT,5dNLLtrkC4PmwZZq8bEhdBo1WysVXjbHnFbZmpThUsPz,ORBO / SOL,0,9.36001970528e-06,100.0,timeout,-8.01,-8.01,393.25,exit_bar=2026-12-19T08:20:00Z,control
+2026-12-19T08:24:36Z,ENTRY,2ACSUF2pyWRePjqEcRbcSTFLLsp1Lm3C2Xz1mQSaSBmG,Grok / SOL,0,4.19781122402e-05,100.0,control_no_momentum,,,393.25,score=0.00 momentum=0%,control
+2026-12-19T08:26:16Z,ENTRY,6xLMmyuXYwqVtrp1n1WC7ngQPoGjZiCKnCMgmpSpFmV5,MIMI / SOL,0,1.45885533353e-05,100.0,research_failed,,,393.25,score=0.00 momentum=108%,mom
+2026-12-19T08:27:41Z,EXIT,Fddh9NzyKK7Vpm66GnPZa4E7TsvaEtUyRjHq7TLg25sK,diamonds / USDC,0,6.33312369152e-06,100.0,timeout,-12.73,-12.73,393.25,exit_bar=2026-12-19T08:26:00Z,control
+2026-12-19T08:27:41Z,FAILED,FjUT5TpjcuXJKsYMfgaEjtuXUPbF9Gms5UEvghTQgGoz,USFF / SOL,0,2.90211095808,0,tx_failed,-0.5,,393.25,"buy reverted, tip lost",control
+2026-12-19T08:27:41Z,ENTRY,vqjLNub6TxLyBhQN1vPdubF2GDiKBtouqkf9jNuDejt,AGI / SOL,0,1.55079112677e-05,100.0,research_failed,,,393.25,score=0.00 momentum=161%,mom
+2026-12-19T08:29:21Z,EXIT,FAz2krcR8WEp5KPL2PfcsfV7qugV3CxiMr2i5K5nQuZt,wlp / SOL,0,1.41480937811e-05,100.0,timeout,-9.07,-9.07,393.25,exit_bar=2026-12-19T08:26:00Z,control
+2026-12-19T08:30:46Z,ENTRY,F5ifupj3kxMPSxLKMMLHkDYgHsLgg5LxcWCygGTmoUv7,SENTRY / SOL,0,7.54983954444e-05,100.0,research_failed,,,393.25,score=0.00 momentum=575%,mom
+2026-12-19T08:32:19Z,EXIT,5Ki4rcy6WLBDSg5CgAtHa74aLaizkN3S5uMHUA5nqWMY,GEMINI HEL / SOL,0,0.00022820504759,100.0,timeout,66.08,66.08,393.25,exit_bar=2026-12-19T08:31:00Z,proven
+2026-12-19T08:33:44Z,ENTRY,7fkDydWbtwbjv7uZajno2rtnRSY6fz3s21tmsnNcDwPx,penh / SOL,0,1.62060072317e-05,100.0,research_failed,,,393.25,score=0.00 momentum=48%,mom
