@@ -28058,3 +28058,11 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-19T22:02:39Z,ENTRY,3RwgFReyN557wLR48NERo7AftBVDGjgBv4Puh9DkkKDU,DINO / SOL,0,8.96382943353e-06,100.0,control_no_momentum,,,393.25,score=0.00 momentum=0%,control
 2026-12-19T22:02:39Z,ENTRY,2rdZAbPp8868BWPB6UmGBws7Vz8PAwDfajP66vMwnq94,TMD / SOL,0,0.000139267435734,100.0,research_failed,,,393.25,score=0.00 momentum=140%,mom
 2026-12-19T22:05:33Z,ENTRY,mKp6W7Lc9DWyZPXSBUsZgvhLNmJrVQaL3fkAuKrBC7s,DMR / SOL,0,4.29155761228e-05,100.0,research_failed,,,393.25,score=0.00 momentum=39%,mom
+2026-12-19T22:10:04Z,ENTRY,7wVN2zmWUmoorP3iQZmkAXkyHmUD3b1sNJ4Ph1jjUNJ7,BUG / SOL,0,7.07556112657e-05,100.0,research_failed,,,393.25,score=0.00 momentum=161%,mom
+2026-12-19T22:11:27Z,ENTRY,5Vqu22CowXfJMV44kpgeQwqaiEkN4q26gENmrfyMw4rS,SCHRO / SOL,0,7.90718967703e-05,100.0,control_no_momentum,,,393.25,score=0.00 momentum=5%,control
+2026-12-19T22:12:57Z,FAILED,2gjDkp2e4dVRj5z2RSeobvrHvT6udHoQfeEQSzGWoUhe,Pincer1 / SOL,0,1.03739961897e-05,0,tx_failed,-0.5,,393.25,"buy reverted, tip lost",mom
+2026-12-19T22:14:28Z,ENTRY,9Cef2DA6MQsGk4RpL4ehRqsq5cnESfSUATK7tG3LM7hQ,LAIRED / SOL,0,7.71728072828e-06,100.0,control_no_momentum,,,393.25,score=0.00 momentum=-59%,control
+2026-12-19T22:14:28Z,ENTRY,EUtXTKb6kPUEPQhvdfQKn3pY381Bz5u9a4wxnwHLMJfC,DECLAUDE / SOL,0,4.80028073789e-05,100.0,research_failed,,,393.25,score=0.00 momentum=60%,mom
+2026-12-19T22:17:29Z,EXIT,2RhVRkRgJxZWFeJTz9qgJjECE2cWTufzGrNHCU9XEXMz,2026 / SOL,0,4.89693227542e-09,100.0,rug,-100.96,-100.96,393.25,exit_bar=2026-12-19T21:19:00Z,mom
+2026-12-19T22:17:29Z,ENTRY,4Tff4kyHXFBjNCQfc16mhyAPaGFeq37zTFztckLwt2fk,UGR / SOL,0,0.00239843156232,100.0,control_no_momentum,,,393.25,score=0.00 momentum=0%,control
+2026-12-19T22:19:00Z,ENTRY,CFvnvoWhvPob7CNEtY8EPyXU8bJS6XdisvGaAxqbNVLw,MELANIA PEACE / SOL,0,1.23918640504e-06,100.0,control_no_momentum,,,393.25,score=0.00 momentum=-96%,control
