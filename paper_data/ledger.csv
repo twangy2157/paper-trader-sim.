@@ -28070,3 +28070,11 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-19T22:23:29Z,ENTRY,4KXiNWRX8k4vAcu9KTQgzzhYB2odTBjCbjNZyWSmLaWb,COAL / SOL,0,2.5542727436e-05,100.0,control_no_momentum,,,393.25,score=0.00 momentum=-3%,control
 2026-12-19T22:29:18Z,ENTRY,GLfBXrHgVVu9VeigzQEQc3S12DKp8iTWPcmobBiEbqin,INUTILITY / SOL,0,0.000107384979646,100.0,research_failed,,,393.25,score=0.00 momentum=93%,mom
 2026-12-19T22:29:18Z,ENTRY,B9XT6FypjShM4bV7RsMKEqLarsWAcos8x2JTVN25STFR,CHUD / SOL,0,4.06445771373e-05,100.0,control_no_momentum,,,393.25,score=0.00 momentum=0%,control
+2026-12-19T22:30:47Z,ENTRY,6ftpyPJv3sXGxE6ZnuFFVwH9dF7jK9b6dtExLG3XmT7i,ENVOY / USDC,0,5.51871759341e-06,100.0,control_no_momentum,,,393.25,score=0.00 momentum=-36%,control
+2026-12-19T22:33:41Z,ENTRY,8kLqYwY8CbdCw2Lm1HqLfBwpHbD89MkRBqAbGbKgwqyd,Santa / SOL,0,1.0218447782e-05,100.0,research_failed,,,393.25,score=0.00 momentum=76%,mom
+2026-12-19T22:33:41Z,ENTRY,98bPz5krf4A1Q29MM6VMbUMk85TxknrM27je9TFyQzhJ,Panther / SOL,0,9.21304399711e-06,100.0,control_no_momentum,,,393.25,score=0.00 momentum=0%,control
+2026-12-19T22:35:19Z,ENTRY,4kbdBZavKM6EciybAPHWPF9jUoH6fLg6wH5dBPJq6wGa,SATOSHA / SOL,0,1.10356581435e-05,100.0,control_no_momentum,,,393.25,score=0.00 momentum=-0%,control
+2026-12-19T22:36:42Z,ENTRY,7FXVViczwqA4ciuSPMcmAYK2PXhBNAaAq4ZKJXtpDmAh,HUXDLE / SOL,0,1.85912340117e-06,100.0,control_no_momentum,,,393.25,score=0.00 momentum=0%,control
+2026-12-19T22:38:20Z,EXIT,CZYFwkM9YfCGmrV4gG3G4BghBoRFG6BBcwgqrwg7zLpm,Pincer1 / SOL,0,5.48200825977e-05,100.0,timeout,16.89,16.89,393.25,exit_bar=2026-12-19T22:36:00Z,control
+2026-12-19T22:39:43Z,EXIT,Qd68QXYHw991yuEi7pLmXofqFvsZQJSWfrX9L8eFqFc,QLB / SOL,0,2.16736697371e-05,100.0,timeout,-5.26,-5.26,393.25,exit_bar=2026-12-19T22:36:00Z,mom
+2026-12-19T22:39:43Z,ENTRY,BgipFw4n815GdYPQr8RcRTAVS9TNAJcdN6PAqAQBvgDw,DECLAUDE / SOL,0,0.000111959430971,100.0,research_failed,,,393.25,score=0.00 momentum=52%,mom
