@@ -28050,3 +28050,11 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-19T21:53:45Z,ENTRY,4ES7wiCEUdhsbv7M2FsTW9akyaKTT6cjjQHRvvQxQuwp,FOLIO / SOL,0,2.94972149242e-05,100.0,control_no_momentum,,,393.25,score=0.00 momentum=7%,control
 2026-12-19T21:56:46Z,ENTRY,3un6PcsLDPrixrvU8hxC9rkUViE3S1MWe94DTLSihadH,VAR / SOL,0,2.9679652985e-05,100.0,control_no_momentum,,,393.25,score=0.00 momentum=5%,control
 2026-12-19T21:56:46Z,ENTRY,6GBj1xMoW2qubRtBaMoR3gDJUwyhHDrgseJzweRy6HVb,VAR / SOL,0,2.91561803171e-05,100.0,control_no_momentum,,,393.25,score=0.00 momentum=5%,control
+2026-12-19T21:59:38Z,FAILED,BJ2XE5Z12e9z7WeasciVpS5YKpTFgncV3so1jbiVNsMj,GROOM / SOL,0,1.99017274677e-05,0,tx_failed,-0.5,,393.25,"buy reverted, tip lost",control
+2026-12-19T21:59:38Z,ENTRY,BRcfzEFo418XdqVMQKz8g8e72i8X2uorLxaLQsSNwunt,SANTA / SOL,0,7.73756960867e-06,100.0,control_no_momentum,,,393.25,score=0.00 momentum=0%,control
+2026-12-19T21:59:38Z,ENTRY,EH8tPRY1VqnAK7P4UhB7beueNBjhfAD8cgXGXkFdcSjQ,SANTAPEPE / SOL,0,2.31203906921e-05,100.0,control_no_momentum,,,393.25,score=0.00 momentum=0%,control
+2026-12-19T22:01:16Z,FAILED,FT6tqNHwm2UX3MaZuTQ3oCTP3vLUBMvtnmxPPAq9ZuVf,TMD / SOL,0,1.98935256238e-05,0,tx_failed,-0.5,,393.25,"buy reverted, tip lost",control
+2026-12-19T22:01:16Z,ENTRY,2Gi2BfJRAjnwKHfxDpoVkpLH7Vf3WvNbGxwoG4XjqdKt,drauramp / SOL,0,1.6947996765e-05,100.0,control_no_momentum,,,393.25,score=0.00 momentum=0%,control
+2026-12-19T22:02:39Z,ENTRY,3RwgFReyN557wLR48NERo7AftBVDGjgBv4Puh9DkkKDU,DINO / SOL,0,8.96382943353e-06,100.0,control_no_momentum,,,393.25,score=0.00 momentum=0%,control
+2026-12-19T22:02:39Z,ENTRY,2rdZAbPp8868BWPB6UmGBws7Vz8PAwDfajP66vMwnq94,TMD / SOL,0,0.000139267435734,100.0,research_failed,,,393.25,score=0.00 momentum=140%,mom
+2026-12-19T22:05:33Z,ENTRY,mKp6W7Lc9DWyZPXSBUsZgvhLNmJrVQaL3fkAuKrBC7s,DMR / SOL,0,4.29155761228e-05,100.0,research_failed,,,393.25,score=0.00 momentum=39%,mom
