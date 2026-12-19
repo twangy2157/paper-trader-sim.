@@ -28001,3 +28001,12 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-19T17:01:50Z,ENTRY,BgT247TX5SuYrc5PbJ58ooQ6S627DEpuFf45ogkP3SyK,SQUATTERCO / SOL,0,0.167916778013,100.0,research_failed,,,393.25,score=0.00 momentum=427789%,mom
 2026-12-19T17:01:50Z,ENTRY,9WL1qiVS4tMMiryKgKT7YviDmaEB3XPRHhBK5b2gBByS,WHOSRIGHT / SOL,0,4.40993329066e-05,100.0,control_no_momentum,,,393.25,score=0.00 momentum=10%,control
 2026-12-19T17:03:32Z,ENTRY,AcFGKbbKanyVBwM4EQiD3hgSagiudu7V677x1axMpxic,INUTILITY / SOL,0,2.03700880791e-05,100.0,research_failed,,,393.25,score=0.00 momentum=38%,mom
+2026-12-19T17:05:12Z,FAILED,4k7WhuzBBgtJMYvK8P1hCrTaDcQQZapsGhTLhRHLsnYG,CIF / SOL,0,2.543795984e-05,0,tx_failed,-0.5,,393.25,"buy reverted, tip lost",mom
+2026-12-19T17:05:12Z,ENTRY,DXpHfsjkDKJFGXaMHHEkWZrNLLV1LwCsj8Q5TgcQ66Xv,fg / SOL,0,8.78077865361e-06,100.0,control_no_momentum,,,393.25,score=0.00 momentum=0%,control
+2026-12-19T17:06:39Z,ENTRY,BfhoWkccaaEjrUw6TvnLQCLiHUbgz87gh72Yk4qFY1uT,Banthropic / SOL,0,2.3002433596e-05,100.0,control_no_momentum,,,393.25,score=0.00 momentum=0%,control
+2026-12-19T17:08:20Z,EXIT,6NQKtBukCaF8ZdLhdn2EcKAEP7trHiEkAhJwVSdKnUW6,kiti / SOL,0,6.47588863386e-05,100.0,rug,-2.38,-2.38,393.25,exit_bar=2026-12-19T17:06:00Z,mom
+2026-12-19T17:09:47Z,ENTRY,JBY6y27yzW38jLt1zV6i32tkQ8mdjgrLr9CqjEiDuku4,underdog / SOL,0,1.85769709142e-05,100.0,research_failed,,,393.25,score=0.00 momentum=31%,mom
+2026-12-19T17:11:21Z,EXIT,F9X1jUhEQ2q1FYUMZUGnTXzn1bWkRAwpiC6nWJ5HFqEE,Anthropic / SOL,0,1.17268856338e-06,100.0,rug,-98.43,-98.43,393.25,exit_bar=2026-12-19T16:21:00Z,mom
+2026-12-19T17:12:47Z,EXIT,2k1Kf2TWFqeG5ksy86hhVgiA37hi5NqGDZFFLdg9cqX7,snowball / SOL,0,0.000177205111474,100.0,rug,-100.04,-100.04,393.25,exit_bar=2026-12-19T16:28:00Z,control
+2026-12-19T17:12:47Z,FAILED,Ah2k1v8dHAWDxtBW75RSDoqhGcmuFXQtYjdy2PcTWx5m,SQUATTERCOIN / SOL,0,2.46475158806e-05,0,tx_failed,-0.5,,393.25,"buy reverted, tip lost",control
+2026-12-19T17:14:29Z,ENTRY,B4EMHS6X6ykGn6NEM6bGTqL3bYVTQ56NTnjjCxZBFW43,SUPERSNO / SOL,0,7.44780248522e-06,100.0,research_failed,,,393.25,score=0.00 momentum=16%,mom
