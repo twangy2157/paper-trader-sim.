@@ -2,14 +2,14 @@
 
 SIMULATION ONLY. No real trades.
 
-Updated 2026-12-19T12:52:16Z. Bankroll cash (research-selected trades): 393.2470205887738. Open positions: 21. Pools on watchlist: 38.
+Updated 2026-12-19T13:02:31Z. Bankroll cash (research-selected trades): 393.2470205887738. Open positions: 20. Pools on watchlist: 30.
 
 | group | n | win | avg | CI | P&L $ |
 |---|---|---|---|---|---|
 | research-picked | 33 | 30% | -18.2% | -39 to 4 | -607 |
 | momentum, not picked | 5887 | 14% | -60.6% | -62 to -59 | -357087 |
 | all momentum | 5920 | 14% | -60.3% | -62 to -59 | -357694 |
-| control | 6581 | 7% | -19.1% | -20 to -18 | -126181 |
+| control | 6582 | 7% | -19.1% | -20 to -18 | -126221 |
 | dip buy | 66 | 26% | -13.8% | -27 to 1 | -917 |
 | proven pools | 207 | 25% | -40.3% | -48 to -33 | -8361 |
 
@@ -17,17 +17,17 @@ What-if exit rules on the SAME trades. Cells: avg return (trades, win rate).
 
 | exit rule | momentum | control | dip | proven |
 |---|---|---|---|---|
-| base_sl30_tp100 | -60% (5899, 14%) | -19% (6581, 7%) | -14% (66, 26%) | -40% (207, 25%) |
-| wide_sl50_tp100 | -60% (5899, 15%) | -19% (6581, 7%) | -12% (66, 30%) | -41% (207, 25%) |
-| sl30_tp50 | -63% (5899, 15%) | -19% (6581, 8%) | -17% (66, 33%) | -41% (207, 25%) |
-| sl50_tp50 | -63% (5899, 17%) | -19% (6581, 8%) | -16% (66, 38%) | -41% (207, 26%) |
-| no_stop_tp100 | -60% (5899, 15%) | -19% (6581, 7%) | -13% (66, 30%) | -41% (207, 26%) |
+| base_sl30_tp100 | -60% (5899, 14%) | -19% (6582, 7%) | -14% (66, 26%) | -40% (207, 25%) |
+| wide_sl50_tp100 | -60% (5899, 15%) | -19% (6582, 7%) | -12% (66, 30%) | -41% (207, 25%) |
+| sl30_tp50 | -63% (5899, 15%) | -19% (6582, 8%) | -17% (66, 33%) | -41% (207, 25%) |
+| sl50_tp50 | -63% (5899, 17%) | -19% (6582, 8%) | -16% (66, 38%) | -41% (207, 26%) |
+| no_stop_tp100 | -60% (5899, 15%) | -19% (6582, 7%) | -13% (66, 30%) | -41% (207, 26%) |
 
 Verdict: check the CI column: only a lower bound above 0 is evidence.
 
-Pools seen: 170148. Outcomes:
+Pools seen: 170177. Outcomes:
 
-- missed_window: 106266
+- missed_window: 106295
 - low_liquidity: 31583
 - proven_liquidity_gone: 14722
 - no_momentum: 6636

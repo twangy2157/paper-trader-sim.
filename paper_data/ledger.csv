@@ -27860,3 +27860,4 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-19T12:49:59Z,FAILED,CS2EMSCcvrVgnoZoXz7ohdUM8b6hNrCT4zAgyonBdaVf,INUTILITY / SOL,0,1.90083237083e-05,0,tx_failed,-0.5,,393.25,"buy reverted, tip lost",control
 2026-12-19T12:49:59Z,ENTRY,HvBja6TxjVdiJ5enQ3uqnbxVSxP2esadravjsqb7ng5t,NIMO / SOL,0,1.82709521761e-05,100.0,control_no_momentum,,,393.25,score=0.00 momentum=2%,control
 2026-12-19T12:49:59Z,FAILED,BshDF89qsLufLTTdeZUwSFp7Emcb769H8MBJogzjyuSF,INUTILITY / SOL,0,1.74357128925e-05,0,tx_failed,-0.5,,393.25,"buy reverted, tip lost",control
+2026-12-19T13:02:01Z,EXIT,Fkz8BruaWMiWfQioW7UY2aGAwBUYeyQ1sAYvzUKBGYvn,Aerial / SOL,0,9.35399031995e-06,100.0,sl,-40.61,-40.61,393.25,exit_bar=2026-12-19T12:15:00Z,control
