@@ -27636,3 +27636,10 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-19T05:55:40Z,ENTRY,C8jdwRZKgx5fa8hiTaGDrTrfsRexGnboeg18JdZfSNcd,HASH / SOL,0,1.37076646838e-05,100.0,research_failed,,,393.25,score=0.00 momentum=104%,mom
 2026-12-19T05:58:45Z,ENTRY,GjnEHymtnJwoAa12o89qWSm85RQnZfUV9gMbUAUJuiH2,IOTA / USDC,0,0.0253255434297,100.0,control_no_momentum,,,393.25,score=0.00 momentum=0%,control
 2026-12-19T06:01:50Z,EXIT,5NDmRtJwLqS7yPadopWimYLSkN6p2h8PnKn64Bm84bMb,TRD / SOL,0,2.40488795925e-05,100.0,rug,-5.38,-5.38,393.25,exit_bar=2026-12-19T06:00:00Z,mom
+2026-12-19T06:03:36Z,ENTRY,GpzBjsuGXrRBEr9YZYerjuGknoi2MaJBDUBiemrDRS3J,SXSN / SOL,0,2.85682660245e-05,100.0,control_no_momentum,,,393.25,score=0.00 momentum=-0%,control
+2026-12-19T06:05:16Z,EXIT,8gw9vn12QQuHmLxDmGeVKS9TE4iyk6ZUJQm4HBd6g3DS,MayhemApe / SOL,0,6.73994289304e-06,100.0,timeout,-9.8,-9.8,393.25,exit_bar=2026-12-19T06:03:00Z,control
+2026-12-19T06:06:41Z,ENTRY,DiowXbwZbDvMguR7ABhgvK2jEqdbqosGMThYrPGkVwuc,TRENCHES / SOL,0,5.74423256521e-05,100.0,research_failed,,,393.25,score=0.00 momentum=551%,mom
+2026-12-19T06:06:41Z,ENTRY,CyqjD9EBbsuhM7n5M7Z19fR2QBYDehGzLyGxc97WsouL,ABCDEFGHIJKLMNOPQRSTUVWXYZ / GOOGLx,0,6.30278507721e-05,100.0,research_failed,,,393.25,score=0.00 momentum=240%,mom
+2026-12-19T06:09:46Z,ENTRY,4XNnGPDe1jKzMw8J5ernpPh4jwREsKvzP14W5g2VXBVy,KLING4.5 / SOL,0,7.17444040408e-05,100.0,control_no_momentum,,,393.25,score=0.00 momentum=-8%,control
+2026-12-19T06:09:46Z,FAILED,A9Vfc8ytZn4TmLvJncwiNSr1ZpzWRryKpaeDU7FQ2sde,BTC / SOL,0,3.24602317797e-05,0,tx_failed,-0.5,,393.25,"buy reverted, tip lost",mom
+2026-12-19T06:12:44Z,EXIT,utjuFoHoFWJY8MHYtC26sqNkNnPCR2xaVVpji4UeQoP,LDR / SOL,0,1.26206688215e-05,100.0,tp,91.1,91.1,393.25,exit_bar=2026-12-19T05:36:00Z,control
