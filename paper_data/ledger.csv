@@ -27818,3 +27818,5 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-19T10:19:01Z,FAILED,GyjUoQUmJ9GFfGPtPxHeVZS6m3KwvNMMkpkw5TRVXzG2,WOODY / SOL,0,8.48419621738e-06,0,tx_failed,-0.5,,393.25,"buy reverted, tip lost",control
 2026-12-19T10:20:27Z,ENTRY,AejhcNX4bKtxH8Scm2D5v4ZcPrtyMDncrmegy3YbrFSQ,DAISY / SOL,0,0.000125412229569,100.0,research_failed,,,393.25,score=0.00 momentum=107%,mom
 2026-12-19T10:22:00Z,EXIT,4GDJTD1rqyk4XLaGkkDQskpGdw98Jhpva5kpEk6Zv39a,Equilibrium / SOL,0,1.75587277726e-05,100.0,rug,-4.16,-4.16,393.25,exit_bar=2026-12-19T10:20:00Z,control
+2026-12-19T10:23:32Z,EXIT,ByJtNdqot7kUigD9c5sGKHaQ44JdQyqVuCypCrhq5aKf,AUXC / USDT,0,1.01114390129,100.0,timeout,-12.66,-12.66,393.25,exit_bar=2026-12-19T10:20:00Z,control
+2026-12-19T10:25:05Z,EXIT,5PKsXiJrXyWAayPjUSo71NBed5XfpEmF4vfogWvZsnN3,Santa / SOL,0,6.77511403868e-05,100.0,tp,92.45,92.45,393.25,exit_bar=2026-12-19T07:24:00Z,proven
