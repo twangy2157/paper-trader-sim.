@@ -27616,3 +27616,6 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-19T05:13:30Z,ENTRY,KhTcfhNNvhVV1Ymc7jAHu2hr62AsnQrjy71J4Zt2dRt,RRR / SOL,0,6.9427997959e-06,100.0,control_no_momentum,,,393.25,score=0.00 momentum=0%,control
 2026-12-19T05:15:10Z,EXIT,6twfHS3LfmkaM1iRJNeY5NYBHGCuTtDA2KhVkEeC1t1w,QUOTA / SOL,0,9.18648422047e-05,100.0,tp,90.46,90.46,393.25,exit_bar=2026-12-19T04:17:00Z,mom
 2026-12-19T05:16:35Z,ENTRY,5WrMFeKLLC9XxjZj3zmYWQSxW3aPbu7T3ApUxMjUoAQ4,GOFUNDME / SOL,0,5.78049846533e-08,100.0,control_no_momentum,,,393.25,score=0.00 momentum=0%,control
+2026-12-19T05:19:48Z,ENTRY,EBFAWzfmPWjEiLdJUBJNcymyUi7LAhLPYgYgPJVCPhFk,Pokemoey11 / SOL,0,1.27103163822e-05,100.0,control_no_momentum,,,393.25,score=0.00 momentum=-0%,control
+2026-12-19T05:21:28Z,ENTRY,FHCZELMcuvHMEPH8ydTzUsxyAMgapKrQVTHRjqYo948b,OTTER / SOL,0,2.15714095348e-05,100.0,control_no_momentum,,,393.25,score=0.00 momentum=0%,control
+2026-12-19T05:25:58Z,ENTRY,4Q3ry6vMiaQKDURr27DN8AhmqQia4htLsdERPanbUJjp,SAVPIR / SOL,0,1.06531462667e-05,100.0,research_failed,,,393.25,score=0.00 momentum=48%,mom
