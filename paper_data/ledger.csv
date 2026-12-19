@@ -28039,3 +28039,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-19T21:30:57Z,EXIT,5wXaVzMeMXVDDXcSWmzwUVt2SBs4YKox8Uknbjc7m5FB,Fenekidor / SOL,0,4.42091271651e-05,100.0,timeout,-4.79,-4.79,393.25,exit_bar=2026-12-19T18:28:00Z,control
 2026-12-19T21:35:29Z,ENTRY,CZYFwkM9YfCGmrV4gG3G4BghBoRFG6BBcwgqrwg7zLpm,Pincer1 / SOL,0,4.54641750233e-05,100.0,control_no_momentum,,,393.25,score=0.00 momentum=4%,control
 2026-12-19T21:35:29Z,ENTRY,Qd68QXYHw991yuEi7pLmXofqFvsZQJSWfrX9L8eFqFc,QLB / SOL,0,2.19300997917e-05,100.0,research_failed,,,393.25,score=0.00 momentum=70%,mom
+2026-12-19T21:38:36Z,ENTRY,A3b9bDGyYapxSGbT4aMNdXxyUHHxWKPeXm2A5SeYWHBL,Bullieve / SOL,0,6.60780472932e-05,100.0,research_failed,,,393.25,score=0.00 momentum=633%,mom
+2026-12-19T21:41:37Z,FAILED,4k7VypTKvghHpVTAhJkQvQiJVm3xrkDLpmNTpr6BHLdJ,Imago / SOL,0,1.29256038942e-05,0,tx_failed,-0.5,,393.25,"buy reverted, tip lost",control
+2026-12-19T21:44:37Z,ENTRY,7M7Fff9Wre9Gpbj9Hb3JdRsTW8ZwEScJ48bsWeBykXkq,Pincer1 / SOL,0,5.10869470281e-05,100.0,research_failed,,,393.25,score=0.00 momentum=11%,mom
+2026-12-19T21:47:38Z,ENTRY,EL7xWEfZZRirGdSmH5kKAgcCBNvyhiz8NqKZrs7Vw4D8,goldcoin / GLDx,0,3.90516017764e-05,100.0,research_failed,,,393.25,score=0.00 momentum=84%,mom
