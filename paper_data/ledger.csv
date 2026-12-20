@@ -28523,3 +28523,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-20T12:55:15Z,ENTRY,EsVqgrryyKnEmiX7bbxFaaE6DFr8Le6Q1jnXf22rGyJt,MIGROD / SOL,0,0.000115221920001,100.0,research_failed,,,353.51,score=0.00 momentum=197%,mom
 2026-12-20T12:56:38Z,ENTRY,BKNACG56ZJy3ZXFYsFkPA6aFC6YhvRNtFGmKZWxEyqKM,OKKX / USDC,0,1.00936283706,100.0,control_no_momentum,,,353.51,score=0.00 momentum=0%,control
 2026-12-20T12:59:33Z,EXIT,HwaS6xmXkBkbCWzGpFvayxce6X9KXKKCWVAdpCFbDF4p,Billion / SOL,0,2.46268274332e-05,100.0,rug,-4.52,-4.52,353.51,exit_bar=2026-12-20T12:58:00Z,control
+2026-12-20T13:01:17Z,EXIT,Bh11Zs9xh5j4BFAtVvZ6yKpuTyMVKUG1yGbrvGn1TrLC,Fox / SOL,0,1.72887243345e-05,100.0,timeout,-5.77,-5.77,353.51,exit_bar=2026-12-20T13:00:00Z,control
+2026-12-20T13:02:41Z,ENTRY,FduSZznSYEZptcjn8peQf69Pe13hixFx2cqvjKFsgzDf,TENEO / SOL,0,2.93926657561e-05,100.0,control_no_momentum,,,353.51,score=0.00 momentum=4%,control
+2026-12-20T13:02:41Z,FAILED,8gVRZzP58w27BYyt6gSDyeNM9ppojBZZvCB24fgHZFy3,TENEO / SOL,0,2.89690595967e-05,0,tx_failed,-0.5,,353.51,"buy reverted, tip lost",control
+2026-12-20T13:04:19Z,ENTRY,3X8nex1vCvzaXwT9MZs9AHVymT2pWNazraNAttGxP5oU,ZENITH / SOL,0,5.14564815677e-05,100.0,research_failed,,,353.51,score=0.00 momentum=34%,mom
+2026-12-20T13:10:22Z,EXIT,BbU4igLhZjYPe92ABy71gRvhKEj5yZ3f1oqjPw4URhcB,TIF / SOL,0,2.83433338317e-05,100.0,timeout,-7.49,-7.49,353.51,exit_bar=2026-12-20T13:09:00Z,control
