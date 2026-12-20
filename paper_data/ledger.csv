@@ -28172,3 +28172,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-20T00:55:15Z,EXIT,DJTRVC9WRmRNp2aZUe2zZn2HQgzg8SGcvc4VGGqru3b4,Ren / SOL,0,2.76760848439e-05,100.0,sl,-39.17,-39.17,293.25,exit_bar=2026-12-19T23:57:00Z,mom
 2026-12-20T00:56:38Z,FAILED,FjYa6GtH9evQtCRWseX667RfPNDeBNALpkfNeWpxfeXu,Jade / SOL,0,2.36052622149e-05,0,tx_failed,-0.5,,293.25,"buy reverted, tip lost",mom
 2026-12-20T00:56:38Z,ENTRY,6YzQTtVW7DdghnsahDeZXPvPvS8gwCQaATG52Edo4Kvh,Ksssts / SOL,0,2.10692679243e-05,100.0,control_no_momentum,,,293.25,score=0.00 momentum=0%,control
+2026-12-20T00:59:46Z,EXIT,4Kdbuy3ZKsJuEpGp7iRgTJTzETd3us3iBDK3MPeS4cC8,Noban / SOL,0,9.06428158121e-06,100.0,timeout,-8.8,-8.8,293.25,exit_bar=2026-12-20T00:58:00Z,control
+2026-12-20T01:01:17Z,EXIT,xbM7zsXEC9FC7xr5DHckscFTd9C46nMAvvuT4GCtc5Q,RICK / SOL,0,7.11558903618e-06,100.0,timeout,-9.46,-9.46,293.25,exit_bar=2026-12-20T00:58:00Z,control
+2026-12-20T01:02:33Z,EXIT,39Be4Kzf2hxAw36ZYCW71ndWURJzUcoTm2vgjDmVpH1j,HBAR / SOL,0,0.0151049584874,100.0,timeout,-3.23,-3.23,293.25,exit_bar=2026-12-20T01:00:00Z,control
+2026-12-20T01:02:33Z,ENTRY,8YqheBEubak3AKxihSVmG2Sa8A6qPoAJb9KJz28sQWHx,bro / SOL,0,2.15246160932e-05,100.0,control_no_momentum,,,293.25,score=0.00 momentum=-1%,control
+2026-12-20T01:04:11Z,EXIT,29h5a1tSjXJ3nQcGP3YtzMDLzxaeKDccoRH1q6PUUufK,YIELDER / USDC,0,5.43059467312e-06,100.0,timeout,-9.65,-9.65,293.25,exit_bar=2026-12-20T01:01:00Z,control
+2026-12-20T01:05:28Z,ENTRY,7yu1H3URegJKmNF1uRjiBcvNDcibw9D9CQsZRcXhdGtf,TENEO / SOL,0,2.9260995425e-05,100.0,control_no_momentum,,,293.25,score=0.00 momentum=-13%,control
