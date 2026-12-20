@@ -28301,3 +28301,13 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-20T06:09:36Z,ENTRY,7GQjKAaWWtj9zS6pyuxYVuyZC4swinfk4sg7Pe2CFRBn,PENGUIN / SOL,0,7.30745148688e-06,100.0,control_no_momentum,,,359.25,score=0.00 momentum=-0%,control
 2026-12-20T06:11:15Z,ENTRY,F6wQcHHiDJTLiNMqYGT5wgt8YLVcGavshyZCYhLb541r,活出个羊 / SOL,0,0.000134902257656,100.0,research_failed,,,359.25,score=0.00 momentum=86%,mom
 2026-12-20T06:12:40Z,ENTRY,BsHY2aZPhN3THRTkAZT8mLELkxoMx2jBo1LcukhaaU5U,HUG / SOL,0,1.01464109422e-05,100.0,research_failed,,,359.25,score=0.00 momentum=56%,mom
+2026-12-20T06:14:24Z,ENTRY,4uxjYSn9sbnyhRg8JUDzkX6t7QRfByJEgBVpFjLy6Ec4,LAMPORT / SOL,0,4.60243558949e-05,100.0,control_no_momentum,,,359.25,score=0.00 momentum=5%,control
+2026-12-20T06:15:56Z,FAILED,7AX4nXDQqjYuUZMacTiFn5wtRnLrzjtvyaqpsqgAGqGm,BNI / SOL,0,1.09119001004e-05,0,tx_failed,-0.5,,359.25,"buy reverted, tip lost",mom
+2026-12-20T06:15:56Z,ENTRY,BcwFEUxrNV3ujVfNgdX4cN8RPdYGt8Xp3Msz4aiUZmGr,Pro / SOL,0,4.22623404273e-05,100.0,control_no_momentum,,,359.25,score=0.00 momentum=-0%,control
+2026-12-20T06:17:28Z,EXIT,95FjPUaJnDQuJyCFFdo4ug8LffA7j8f7GSvYwutdgmVh,WIZARD / SOL,0,9.69276056663e-06,100.0,timeout,-7.85,-7.85,359.25,exit_bar=2026-12-20T06:16:00Z,control
+2026-12-20T06:18:59Z,ENTRY,37LRXn7tWq4UpcNAJpx77TGJ8TCjhDWVbdrBaLU4mMKJ,LUNAR / SOL,0,5.51392925306e-05,100.0,control_no_momentum,,,359.25,score=0.00 momentum=1%,control
+2026-12-20T06:20:31Z,EXIT,4pF74iMtnNFrLVoP8owx2MJZVhpLSGm5r98deSvehjML,FCR / SOL,0,0.089607201561,100.0,timeout,-6.27,-6.27,359.25,exit_bar=2026-12-20T06:18:00Z,control
+2026-12-20T06:20:31Z,ENTRY,4GpBHoh5aNct99fgWwH6pDY9FXnjRrPWFyd5EMqQvNw8,SANTARALLY / SOL,0,6.98492405647e-05,100.0,research_failed,,,359.25,score=0.00 momentum=25%,mom
+2026-12-20T06:22:10Z,EXIT,sYQLWFRqyGZBrzjUVRSVw16pkKM22jkRrJEm5DaoePb,CLAUDN'T / SOL,0,4.59746753068e-05,100.0,rug,6.95,6.95,359.25,exit_bar=2026-12-20T06:18:00Z,control
+2026-12-20T06:23:34Z,EXIT,q7TU7mnp9X29oY5e52vZtTgj7tfqvguM66aaiV3ygQ6,NOSAAS / SOL,0,0.000214467145877,100.0,rug,-100.02,-100.02,359.25,exit_bar=2026-12-20T06:20:00Z,mom
+2026-12-20T06:23:34Z,ENTRY,5uDkdnrWGf5rAhvj4WVeeqCqq6hFN6hm3f9q9UHcyJkS,Vanta / SOL,0,2.78479247896e-05,100.0,research_failed,,,359.25,score=0.00 momentum=132%,mom
