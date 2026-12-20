@@ -28165,3 +28165,10 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-20T00:44:28Z,ENTRY,F4p4qZ5Fot8eNBP7XMEeYaeZRtfvnUkTNePMMew38oif,CONNOR / NVDAx,0,1.79331017007e-05,100.0,control_no_momentum,,,293.25,score=0.00 momentum=-43%,control
 2026-12-20T00:45:58Z,EXIT,3a1iqYT5V3zuZRYjxq3xY9muUtkKQeH6CrNf3Q6wxLMN,BORN / SOL,0,1.10155046839e-05,100.0,timeout,-6.4,-6.4,293.25,exit_bar=2026-12-20T00:44:00Z,control
 2026-12-20T00:45:58Z,ENTRY,3aSqsCckPXHYMTXKV2hXmj8Mb7cxibnSWEfanqaKP6JK,$Shs / SOL,0,2.66889616641e-05,100.0,control_no_momentum,,,293.25,score=0.00 momentum=0%,control
+2026-12-20T00:47:36Z,EXIT,8EDioa6m5UmgotDENj6JdT6svhpE4VLMGrviiVVLrGPb,OSTR / SOL,0,0.000380914093406,100.0,tp,-100.01,-100.01,293.25,exit_bar=2026-12-19T23:57:00Z,mom
+2026-12-20T00:47:36Z,ENTRY,AR2Rwtv7zLgzT1A9piwpjpsPuPYgpgtPjEvFvSPQchff,tekwolf / SOL,0,1.85212000237e-05,100.0,control_no_momentum,,,293.25,score=0.00 momentum=-0%,control
+2026-12-20T00:50:36Z,EXIT,DHV82uuNysnfqE2EajsWGQ9qmQ3hivSfCsZ9diUedbL2,STELLAR / USDC,0,0.12072006404,100.0,timeout,-2.81,-2.81,293.25,exit_bar=2026-12-20T00:49:00Z,control
+2026-12-20T00:52:14Z,EXIT,8MaRFhzPrFTVo74mSqa1ckraDzzBtqFehErenyHWkhag,KWGLP / SOL,0,8.80827692692e-06,100.0,timeout,-8.39,-8.39,293.25,exit_bar=2026-12-20T00:49:00Z,control
+2026-12-20T00:55:15Z,EXIT,DJTRVC9WRmRNp2aZUe2zZn2HQgzg8SGcvc4VGGqru3b4,Ren / SOL,0,2.76760848439e-05,100.0,sl,-39.17,-39.17,293.25,exit_bar=2026-12-19T23:57:00Z,mom
+2026-12-20T00:56:38Z,FAILED,FjYa6GtH9evQtCRWseX667RfPNDeBNALpkfNeWpxfeXu,Jade / SOL,0,2.36052622149e-05,0,tx_failed,-0.5,,293.25,"buy reverted, tip lost",mom
+2026-12-20T00:56:38Z,ENTRY,6YzQTtVW7DdghnsahDeZXPvPvS8gwCQaATG52Edo4Kvh,Ksssts / SOL,0,2.10692679243e-05,100.0,control_no_momentum,,,293.25,score=0.00 momentum=0%,control
