@@ -28632,3 +28632,10 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-20T15:35:43Z,ENTRY,4WLfVhtftjEKchgV9EoMgCn5FTw6Cr1o2WN7fGrpE7rW,CSM / SOL,0,8.49553152807e-05,100.0,proven_pool,,,353.51,age=127min,proven
 2026-12-20T15:37:22Z,EXIT,GPDqkbqaQh48d2bDW7EuTFKbbBpfU4jYQVzbmZkoNoWD,SLOP / SOL,0,8.48622264329e-06,100.0,timeout,-9.26,-9.26,353.51,exit_bar=2026-12-20T15:35:00Z,control
 2026-12-20T15:38:46Z,EXIT,8PPTadttWspBFxL7844nsJsX21hTTyv3RSDy7kZAvM4S,SAGE / SOL,0,5.99714156849e-05,100.0,sl,-100.03,-100.03,353.51,exit_bar=2026-12-20T14:37:00Z,mom
+2026-12-20T15:40:24Z,ENTRY,8w341an9XY13z56ca97pyKvyqTM5a3ZBR6T8WyTzFuiE,FRT / SOL,0,7.24810758587e-05,100.0,research_failed,,,353.51,score=0.00 momentum=143%,mom
+2026-12-20T15:41:48Z,ENTRY,5dmjtdnWTATmx5ASMSptD3zz4mhJv6uqWWWzWqqxJtgz,BANANA / SOL,0,1.96403100626e-05,100.0,control_no_momentum,,,353.51,score=0.00 momentum=0%,control
+2026-12-20T15:44:57Z,ENTRY,GV3N1wuk1rhz2D1BCKocwq1DnDhonnXeUoXy4YsQAhYp,HALH / SOL,0,8.59614729183e-06,100.0,control_no_momentum,,,353.51,score=0.00 momentum=0%,control
+2026-12-20T15:46:28Z,ENTRY,2GSeFfKQ9unqy2rzXRayfk2QnrnVcngVNPb7dzLBD2xy,SOLA / SOL,0,2.28942899031e-05,100.0,control_no_momentum,,,353.51,score=0.00 momentum=-0%,control
+2026-12-20T15:47:58Z,FAILED,9DCHJ8iVvGcz4GTrp9mEHUH3mRnauBEscgEZUyYuSUN2,PUMPMAS / SOL,0,7.53436251452e-06,0,tx_failed,-0.5,,353.51,"buy reverted, tip lost",control
+2026-12-20T15:49:29Z,EXIT,7KGkLhDg6ubFCfcznFxWi6e5eE9nv2AYewZJ2MNSdUUM,HYPE / USDC,0,65.945050083,100.0,timeout,-3.06,-3.06,353.51,exit_bar=2026-12-20T15:48:00Z,control
+2026-12-20T15:49:29Z,ENTRY,G2XhS1GsJTPXp12g4byhVMLhvxgGnFgyjbCBEjZupTCj,ZUNES / SOL,0,2.95341310149e-05,100.0,research_failed,,,353.51,score=0.00 momentum=67%,mom
