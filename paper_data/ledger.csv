@@ -28210,3 +28210,13 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-20T01:54:28Z,ENTRY,ALJzUak8SqDUWUGtkAXvAPtje3t3AHPwL7q3TC1WQSdb,梁杰财 / SOL,0,6.03013803806e-05,100.0,control_no_momentum,,,359.25,score=0.00 momentum=5%,control
 2026-12-20T01:59:13Z,EXIT,6YzQTtVW7DdghnsahDeZXPvPvS8gwCQaATG52Edo4Kvh,Ksssts / SOL,0,2.08152881542e-05,100.0,timeout,-5.33,-5.33,359.25,exit_bar=2026-12-20T01:57:00Z,control
 2026-12-20T02:00:37Z,ENTRY,HtehVNPpKxr3qFQJaWFnfpa793ycqGcHCq6qbNXormt1,UCAKE / SOL,0,4.33169095556e-05,100.0,research_failed,,,359.25,score=0.00 momentum=62%,mom
+2026-12-20T02:02:20Z,FAILED,4pBZ4CLu9kEWZN4dk22FF1T5NWbBbnoAwA79twQMzaix,LOLCOIN / SOL,0,1.91416910078e-05,0,tx_failed,-0.5,,359.25,"buy reverted, tip lost",mom
+2026-12-20T02:03:44Z,ENTRY,76QJXjHW5yEHbqxXVLmyhK58m53q7NbnbWK75ok46E7R,ABF / SOL,0,0.00267821858064,100.0,control_no_momentum,,,359.25,score=0.00 momentum=3%,control
+2026-12-20T02:03:44Z,ENTRY,8sUnQQXq81CRnVipyka8H6WcSJRUEHWwByHRajPovnxk,LOLCOIN / SOL,0,1.6749380724e-05,100.0,control_no_momentum,,,359.25,score=0.00 momentum=-5%,control
+2026-12-20T02:03:44Z,ENTRY,DDL5GHFXJcJJ2m1sq5T96ThKpdoYva1tQYMVAJcCyhW6,CRAZYRAC / SOL,0,1.83290421046e-05,100.0,control_no_momentum,,,359.25,score=0.00 momentum=0%,control
+2026-12-20T02:05:21Z,EXIT,8YqheBEubak3AKxihSVmG2Sa8A6qPoAJb9KJz28sQWHx,bro / SOL,0,4.30492321864e-05,100.0,tp,85.75,85.75,359.25,exit_bar=2026-12-20T01:21:00Z,control
+2026-12-20T02:06:44Z,ENTRY,GvLYysaf6TpTk31XhD5K9dZCrZYS2TnvPCoiaBGsKmkb,COGE / SOL,0,9.83955373387e-06,100.0,control_no_momentum,,,359.25,score=0.00 momentum=0%,control
+2026-12-20T02:06:44Z,ENTRY,7uTzaVq6a9u13C9cPWU5MLa7aVNhU7NzHM5DbJzfwziP,LIP / SOL,0,8.75091490134e-06,100.0,control_no_momentum,,,359.25,score=0.00 momentum=0%,control
+2026-12-20T02:08:22Z,EXIT,7yu1H3URegJKmNF1uRjiBcvNDcibw9D9CQsZRcXhdGtf,TENEO / SOL,0,3.21171111309e-05,100.0,timeout,4.41,4.41,359.25,exit_bar=2026-12-20T02:06:00Z,control
+2026-12-20T02:09:45Z,ENTRY,ApPvNKYuPrbKcGFQgPuzEqLtJ5ZwASRSVibtF9R83TVu,TFD / SOL,0,0.000139641167744,100.0,research_failed,,,359.25,score=0.00 momentum=357%,mom
+2026-12-20T02:11:16Z,EXIT,AXuzmYscC6mmWRZkpFZCMUoDtNVCTsuXjpZtr7BwbZHX,copy / SOL,0,1.28183750313e-05,100.0,sl,-36.61,-36.61,359.25,exit_bar=2026-12-20T01:16:00Z,control
