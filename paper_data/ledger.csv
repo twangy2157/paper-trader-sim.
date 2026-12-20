@@ -28288,3 +28288,6 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-20T05:37:34Z,ENTRY,F1koHK5rbmXnta7cTcJFS44qGQfAdzGV2qfH47xesuUF,PAXOZOBO / SOL,0,2.80921703483e-05,100.0,research_failed,,,359.25,score=0.00 momentum=11%,mom
 2026-12-20T05:40:37Z,ENTRY,6Y3VQdEineQP4zojzmjXE8pn75uxY5MpNjjmEMrNCfQy,BITCOIN / SOL,0,2.02054784605e-09,100.0,control_no_momentum,,,359.25,score=0.00 momentum=0%,control
 2026-12-20T05:40:37Z,ENTRY,E9YHg8s3DvpkpioUaVuoqX35G2AqcMt4sNVfa84AztsH,FOX / SOL,0,8.69131071028e-06,100.0,control_no_momentum,,,359.25,score=0.00 momentum=0%,control
+2026-12-20T05:42:22Z,FAILED,9NeWAMVeWDamT5fYQKsMghz6pry4Y8Uus14fbTqr543z,RATTLE / SOL,0,9.1662171276e-06,0,tx_failed,-0.5,,359.25,"buy reverted, tip lost",mom
+2026-12-20T05:43:47Z,ENTRY,CwvXoqYddTMiiW87KV7hJoBKm97m35Ww7SbJKde5xenD,USPR / SOL,0,5.80682132515e-05,100.0,research_failed,,,359.25,score=0.00 momentum=16%,mom
+2026-12-20T05:49:47Z,EXIT,3G1nZPBTA443rgsdwWLfTJhGM2EFt6NFFbLJuqwYxrwt,XMASCOIN / SOL,0,0.00605812419424,100.0,tp,-100.01,-100.01,359.25,exit_bar=2026-12-20T05:19:00Z,mom
