@@ -28353,3 +28353,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-20T07:23:28Z,EXIT,4GpBHoh5aNct99fgWwH6pDY9FXnjRrPWFyd5EMqQvNw8,SANTARALLY / SOL,0,8.15420778417e-05,100.0,rug,-100.02,-100.02,259.25,exit_bar=2026-12-20T07:21:00Z,mom
 2026-12-20T07:25:00Z,EXIT,5uDkdnrWGf5rAhvj4WVeeqCqq6hFN6hm3f9q9UHcyJkS,Vanta / SOL,0,3.87163009339e-05,100.0,rug,-100.02,-100.02,259.25,exit_bar=2026-12-20T07:24:00Z,mom
 2026-12-20T07:27:49Z,ENTRY,FSpxvzVVKdpf5x6xukc325Ru34iLoxvm12S7UsGyaseN,POOP / SOL,0,1.05972446296e-05,100.0,research_failed,,,259.25,score=0.00 momentum=91%,mom
+2026-12-20T07:29:34Z,FAILED,BpbR3JZBt8wLa8YSY4diwx8W76kRumrtvcwktYfUcNUV,SAMU / SOL,0,1.35146069396e-05,0,tx_failed,-0.5,,259.25,"buy reverted, tip lost",mom
+2026-12-20T07:31:12Z,EXIT,Bkc43QFg6X4enQEdPnZrmNRhJpGNVF65UeeadUwdrDDZ,ROGENTS / SOL,0,4.4027320443e-05,100.0,sl,-100.03,-100.03,259.25,exit_bar=2026-12-20T06:34:00Z,mom
+2026-12-20T07:34:16Z,ENTRY,5fVaZ1g1GBqi3bJVjCGQuWajfUJu1HaBRAUw4AnpVoLy,POOP / SOL,0,1.65354837518e-05,100.0,control_no_momentum,,,259.25,score=0.00 momentum=8%,control
+2026-12-20T07:35:48Z,ENTRY,65oUBkgGnxnaBfefNRGEYQ2dcKeL1BVA5jYDvqKbkmEX,SANTARALLY / SOL,0,6.69947207898e-05,100.0,research_failed,,,259.25,score=0.00 momentum=99%,mom
+2026-12-20T07:37:19Z,ENTRY,CxJLatMjwfZdq8fxL8qQoQNH5wpzxPYfSebLcX8UYbBC,LOLCOIN / SOL,0,1.45467261333e-05,100.0,research_failed,,,259.25,score=0.00 momentum=40%,mom
+2026-12-20T07:38:44Z,ENTRY,Bmk8fRCqVoJzDspe6o17NV2o6dw9tjEvwgM9daiDRhxY,Larpmas / SOL,0,2.01208734242e-05,100.0,research_failed,,,259.25,score=0.00 momentum=50%,mom
