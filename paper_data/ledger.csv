@@ -28554,3 +28554,13 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-20T13:39:32Z,ENTRY,711ew35vjhd6dK3Q4bMMAkkMLnyTAaWPumVTUZawmAcB,pumpers / SOL,0,1.56928033478e-05,100.0,control_no_momentum,,,353.51,score=0.00 momentum=0%,control
 2026-12-20T13:41:03Z,FAILED,BtbBEXhz4dvzjqGH3kMCNegJb6fSp2AMz8QMMs8XFrwy,BOB / SOL,0,6.36867453262e-05,0,tx_failed,-0.5,,353.51,"buy reverted, tip lost",control
 2026-12-20T13:42:26Z,ENTRY,AfAy2bTNTAWyqJYfpDQUvY4PezcEkV5F5oPY3RSXKKNL,INSTAR / SOL,0,1.41329974334e-07,100.0,control_no_momentum,,,353.51,score=0.00 momentum=-99%,control
+2026-12-20T13:45:27Z,FAILED,8eQqwWhT7H3GJo6r8EcfDBYkkAUBVddkazL4ea8jsUUF,Matrioshka / SOL,0,7.34643926005e-05,0,tx_failed,-0.5,,353.51,"buy reverted, tip lost",control
+2026-12-20T13:46:58Z,ENTRY,EUYVMFveoKAD7uwcSWjd7C4Urn84VokVm9o99JCJzzPY,WAVE / SOL,0,0.00303082631861,100.0,research_failed,,,353.51,score=0.00 momentum=72%,mom
+2026-12-20T13:46:58Z,ENTRY,JB3Vm2c3QATvGDoJNT7wyXZ1HcdQ2TZ8FBq45NXabuE,BOB / SOL,0,1.96728885151e-05,100.0,control_no_momentum,,,353.51,score=0.00 momentum=-57%,control
+2026-12-20T13:48:29Z,ENTRY,FiUFRk6A9jekyBPRYXWKC1v7ZqFxyhayrxE61UZ2EqAq,USFF / SOL,0,1.32721533917,100.0,control_no_momentum,,,353.51,score=0.00 momentum=1%,control
+2026-12-20T13:50:00Z,EXIT,7EdE67Fx4JB9cnappgYg3y1FDgeXgSyQ75eg93gPvFD3,善绵绵 / SOL,0,0.00533745838441,100.0,tp,93.7,93.7,353.51,exit_bar=2026-12-20T13:22:00Z,mom
+2026-12-20T13:51:23Z,EXIT,839oLGgPzh9Nuv3kpuPrvBS6LnT7ixztLYpUDC6YNTyB,PHYLLO / SOL,0,0.000103042928087,100.0,rug,-100.02,-100.02,353.51,exit_bar=2026-12-20T13:49:00Z,mom
+2026-12-20T13:52:47Z,EXIT,9Xnz2b5dxUBBZiKgeXC1rvmUgTc1j2CxkKnuAsUBJyho,re / SOL,0,7.54949624971e-06,100.0,timeout,-9.57,-9.57,353.51,exit_bar=2026-12-20T13:51:00Z,control
+2026-12-20T13:52:47Z,ENTRY,FTEn8MQYCGaj5cri6ESnGz3Fb6XWrkzMxRqQZFzmP6g8,FOXETTE / SOL,0,2.56841285884e-05,100.0,control_no_momentum,,,353.51,score=0.00 momentum=-0%,control
+2026-12-20T13:52:47Z,ENTRY,C8LHrG2mXh353csPyUmLEai2HaA9eJ2i8vKQLxkY87ah,$CCP / SOL,0,1.24260853359e-05,100.0,control_no_momentum,,,353.51,score=0.00 momentum=0%,control
+2026-12-20T13:52:47Z,ENTRY,DtMLhvqnzDVKnrwKNhrvPBeTfcmmTWXWBj6ahodBYL3q,MITT / SOL,0,1.4804792087e-05,100.0,control_no_momentum,,,353.51,score=0.00 momentum=-0%,control
