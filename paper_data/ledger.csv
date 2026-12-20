@@ -28441,3 +28441,13 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-20T09:25:49Z,EXIT,7Eq2Ki5ikoxr9ix999gzGD2HSJ4JpxqcLbUyfK6Tow1N,ZENITH / SOL,0,1.56028359066e-05,100.0,timeout,-6.03,-6.03,353.51,exit_bar=2026-12-20T09:24:00Z,mom
 2026-12-20T09:25:49Z,ENTRY,6HSssrmqNmuDrC7DP4rEPHwfRvMrQRHREViEvfaQwbeU,FOLIO / SOL,0,2.90228757014e-05,100.0,control_no_momentum,,,353.51,score=0.00 momentum=4%,control
 2026-12-20T09:25:49Z,ENTRY,C7AJhAPCSwzXXNGvv7rjWJbUfjA35wDej9VQyAjoSKaC,FOLIO / SOL,0,2.90459365166e-05,100.0,control_no_momentum,,,353.51,score=0.00 momentum=6%,control
+2026-12-20T09:27:34Z,FAILED,HnXcdZtcVwN3hhdF8ceeUxBJHA5D5EUtiKSQfoHhHYzK,CSM / SOL,0,2.83174754949e-05,0,tx_failed,-0.5,,353.51,"buy reverted, tip lost",control
+2026-12-20T09:27:34Z,ENTRY,Aw54aKLaCzDNBDVRh3iA6QsaFNKxt9q6TySJt7Z3FnpV,CSM / SOL,0,2.89672227497e-05,100.0,control_no_momentum,,,353.51,score=0.00 momentum=7%,control
+2026-12-20T09:27:34Z,ENTRY,5AE41yyBYTNWRHREerchLPWMpNUT8Sz4AzxGMMGhmJ4j,Vanta / SOL,0,5.40805908948e-05,100.0,control_no_momentum,,,353.51,score=0.00 momentum=-1%,control
+2026-12-20T09:29:13Z,EXIT,GfjsHL4vpec7MN39eAAsv3Vwa1wsyY5d9QgeZDE9EAVS,PANDA / SOL,0,6.5259745184e-06,100.0,timeout,-10.0,-10.0,353.51,exit_bar=2026-12-20T09:28:00Z,mom
+2026-12-20T09:30:38Z,FAILED,BZE3YodyrrzpTqrbJjeH6vUrkSDE5yL9yU9RTeEp34yE,OLDC / USDT,0,1.00113845362,0,tx_failed,-0.5,,353.51,"buy reverted, tip lost",control
+2026-12-20T09:32:17Z,EXIT,5M3RrfihFUAzL2XmqwZMftYftDWV2KA8iytBkhqin1YB,Xmas Bear / SOL,0,1.90740993108e-05,100.0,sl,-100.02,-100.02,353.51,exit_bar=2026-12-20T08:57:00Z,mom
+2026-12-20T09:33:41Z,ENTRY,6os8VtYHjPH6kaFPEiXh4jK2LG1m4Sy9gFeypGRvuuUP,Mstrnb / SOL,0,1.25330528703e-05,100.0,control_no_momentum,,,353.51,score=0.00 momentum=0%,control
+2026-12-20T09:33:41Z,ENTRY,GFF2FXuyQ1AG7wbay2Gy7pKWnLHmwb7WDQ6FugQbLVpu,coin / SOL,0,2.33665659896e-05,100.0,research_failed,,,353.51,score=0.00 momentum=57%,mom
+2026-12-20T09:35:20Z,EXIT,3Qnt4zx4VGeJpZv31q6ePktu2bwEHR3mg7623xUQ2ZD6,ABF / SOL,0,0.000120596287168,100.0,tp,-75.57,-75.57,353.51,exit_bar=2026-12-20T09:15:00Z,control
+2026-12-20T09:36:45Z,ENTRY,DYGpzhAdZBbM2hRC6QpjkLxH7pnz7LgF8ZZz2akHZmDb,catmas / SOL,0,3.78395812041e-05,100.0,control_no_momentum,,,353.51,score=0.00 momentum=-6%,control
