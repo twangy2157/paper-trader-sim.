@@ -28737,3 +28737,10 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-20T22:16:24Z,ENTRY,D9N8GZMGfqnMx4VrRiQbTzk62w9F96gRLQgaDTuBEYtC,FROGBOY / SOL,0,2.31216244761e-05,100.0,control_no_momentum,,,353.51,score=0.00 momentum=0%,control
 2026-12-20T22:20:41Z,ENTRY,DQrT8XftWDJVN678SPSRNYZsP6ziKEzYagU5Uw9paeWa,HUG / SOL,0,1.19604468783e-05,100.0,research_failed,,,353.51,score=0.00 momentum=63%,mom
 2026-12-20T22:23:43Z,ENTRY,A1Vx7h6pNe9ynqDjWxdtiu6XYMgADoA5CNUr7Fphkphp,HOOD / SOL,0,0.372123058654,100.0,research_failed,,,353.51,score=0.00 momentum=4943913%,mom
+2026-12-20T22:26:50Z,ENTRY,23xomJ4TA3zjPG8rzJQLkoeQE9r717MQrqSBdoACUF65,GRANT / SOL,1,4.65921208034e-05,100.0,research_passed,,,253.51,score=0.77 momentum=65%,mom
+2026-12-20T22:26:50Z,ENTRY,8yXfQktrmQtwnZHffDw3YZ85igsYHHwtiHVwTPd6ccws,Grokhelix / SOL,0,0.00818283038603,100.0,control_no_momentum,,,253.51,score=0.00 momentum=1%,control
+2026-12-20T22:28:28Z,ENTRY,7eLBHkoq33WH6Te4uWs4gSvgPQdGFwNX5vmN8Pxuo8XD,Gemini / SOL,0,4.19719188018e-05,100.0,research_failed,,,253.51,score=0.00 momentum=42%,mom
+2026-12-20T22:29:59Z,ENTRY,AMmWqX4sMZCAAmP6oDL3f4KZaLWf2nGJszAwa9mZs2SM,OpenTick / SOL,0,7.68792303301e-06,100.0,research_failed,,,253.51,score=0.00 momentum=16%,mom
+2026-12-20T22:29:59Z,ENTRY,4R9Sc1LwTdfHn6EnwLHMT53sm1bmzMkGpheEYEvXg6gV,Iridium / SOL,0,1.10977054271e-05,100.0,control_no_momentum,,,253.51,score=0.00 momentum=-35%,control
+2026-12-20T22:33:02Z,EXIT,9qwtHZUaz5bY5mS8fcfuZoVMyYMnfwjCKnS7oCckbewe,ETHCH / SOL,0,2.45680335143e-05,100.0,timeout,-7.57,-7.57,253.51,exit_bar=2026-12-20T22:32:00Z,control
+2026-12-20T22:35:56Z,ENTRY,C22M6TxHdsKQhmb3MZEnpi7GE12nL8UhFEBGTEBPBBgr,Wanwan / SOL,0,0.000302792395481,100.0,research_failed,,,253.51,score=0.00 momentum=329%,mom
