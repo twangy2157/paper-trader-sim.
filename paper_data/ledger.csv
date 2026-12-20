@@ -28537,3 +28537,11 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-20T13:19:28Z,EXIT,Bhyw6747zSbuZCrsU4YW8SoZabiKsTF34nsenBwYvUNh,TSLA1000 / SOL,0,0.000120355008105,100.0,rug,-100.02,-100.02,353.51,exit_bar=2026-12-20T13:17:00Z,mom
 2026-12-20T13:19:28Z,ENTRY,aV9mC9HqYVm58FLUzRB89ThGcHZrTMXWvvPG1Ft9Tc2,DOR / SOL,0,2.55541340524e-05,100.0,control_no_momentum,,,353.51,score=0.00 momentum=3%,control
 2026-12-20T13:21:08Z,EXIT,B84rwqhkc6Guv16HvTgz9pPdjv9EYHaBUZB3223EcEXm,XPAY / SOL,0,1.19265368655e-06,100.0,honeypot,-101.0,-101.0,353.51,exit_bar=2026-12-20T12:49:00Z,control
+2026-12-20T13:22:39Z,EXIT,AYCenfVSavGy8gFhLEBeX525qXC2dctV6b8aCoayoJ27,XPAY / SOL,0,3.14007393266e-05,100.0,rug,-100.02,-100.02,353.51,exit_bar=2026-12-20T13:20:00Z,control
+2026-12-20T13:22:39Z,ENTRY,BbqqmaaN1mTyYW9eaWVWk28eu1RLE3ypRfB659WcDCaK,MogBattles / SOL,0,2.06673573014e-05,100.0,control_no_momentum,,,353.51,score=0.00 momentum=-3%,control
+2026-12-20T13:25:41Z,ENTRY,6UUS7QbwS2beXg4ECp8sauNX9HL4h4kKmPTh6VQbA1f7,Alladin / SOL,0,1.87749955773e-05,100.0,control_no_momentum,,,353.51,score=0.00 momentum=0%,control
+2026-12-20T13:25:41Z,ENTRY,4EFmr7wJMuaGCMUy6KH8Z3JgCCZxUjT2f78scvMVw24z,OTTER / SOL,0,9.44058863342e-06,100.0,control_no_momentum,,,353.51,score=0.00 momentum=0%,control
+2026-12-20T13:25:41Z,ENTRY,2dD1HbuoNUq7FxdRhg7FPMzKEPqUF9gpzmNEYXJ9L7yd,BOB / SOL,0,1.24603756901e-05,100.0,control_no_momentum,,,353.51,score=0.00 momentum=0%,control
+2026-12-20T13:27:18Z,EXIT,FTgmFUBSnDLJYLyhzvi4txUvus5hrNTEV5WBgDFkYaXe,GUNGUN / SOL,0,9.91730154853e-05,100.0,timeout,20.57,20.57,353.51,exit_bar=2026-12-20T13:25:00Z,control
+2026-12-20T13:31:44Z,FAILED,D3VidsHEMu3yeTqZKdvEKkkXpBSVANgUoDBQYcogSoy8,Santa / SOL,0,2.07359495456e-05,0,tx_failed,-0.5,,353.51,"buy reverted, tip lost",mom
+2026-12-20T13:31:44Z,ENTRY,4cVNn8tsASPWkKWhmA7Yu26Hn9WycfMetSo7wN47unMn,SolGames / SOL,0,2.77096781935e-05,100.0,control_no_momentum,,,353.51,score=0.00 momentum=5%,control
