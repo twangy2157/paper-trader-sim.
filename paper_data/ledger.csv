@@ -28751,3 +28751,5 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-20T22:43:29Z,ENTRY,917uJ8N6yK74yq1NmkZnaAfcUGfgotFq1uAdBrSXUzr3,INSTAR / SOL,0,2.58710508721e-05,100.0,research_failed,,,253.51,score=0.00 momentum=406%,mom
 2026-12-20T22:45:00Z,EXIT,B39Qsv6BMv8uPigXYk8vBkuJSyNumN8gddTbzb2nZkVo,$CCOW / SOL,0,8.06411870065e-06,100.0,timeout,-11.41,-11.41,253.51,exit_bar=2026-12-20T22:43:00Z,control
 2026-12-20T22:46:24Z,ENTRY,6uUv4hsHM6znqzgLKQxSFXwG54DCpWxJHnVe2TBpdN5e,MCAIFEE / SOL,0,1.71515445154e-05,100.0,research_failed,,,253.51,score=0.00 momentum=60%,mom
+2026-12-20T22:47:55Z,EXIT,iay4N83uSGQhju1x6aG5vHtM1RuBMQB9T16bchE5djk,HOPPY / SOL,0,2.00162533609e-08,100.0,rug,-100.95,-100.95,253.51,exit_bar=2026-12-20T22:08:00Z,control
+2026-12-20T22:52:27Z,ENTRY,HTg1CzTgURZFYhrEM8UekawSXC3FmYPVhCyPkhg6kHcG,BetOnBlak / SOL,0,7.10808598949e-06,100.0,control_no_momentum,,,253.51,score=0.00 momentum=0%,control
