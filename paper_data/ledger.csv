@@ -28333,3 +28333,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-20T06:53:49Z,ENTRY,Dz4VAik3jdsxoZhTDkbkzEgFidiJeDSJQDVzfebF92L3,$SPTL / SOL,0,9.38861408646e-06,100.0,control_no_momentum,,,259.25,score=0.00 momentum=0%,control
 2026-12-20T06:53:49Z,ENTRY,DyiqFzVfCu49hvtmq8NrKTqTatCpG1J9vhEUSLoGM7NL,GET PAID / SOL,0,1.15006285601e-05,100.0,research_failed,,,259.25,score=0.00 momentum=314%,mom
 2026-12-20T06:55:28Z,FAILED,2XgvycJe1NpPiT8xyopSyvEnveQaQP5NeQ6WfrWNsUvT,ROGENTS / SOL,0,9.90343936058e-06,0,tx_failed,-0.5,,259.25,"buy reverted, tip lost",mom
+2026-12-20T06:58:31Z,ENTRY,HQSUdtaPodQ2vFHLNrjJ3VC7BRmtZCEzBT83utSkXGX,INSTARPEPE / SOL,0,8.51918779018e-05,100.0,research_failed,,,259.25,score=0.00 momentum=327%,mom
+2026-12-20T07:00:10Z,ENTRY,Bxe3fjcmaPbwX9s9PqwT7mq7shpAHy8EqT5HCbycWWiY,AGE / SOL,0,0.000110487098727,100.0,proven_pool,,,259.25,age=124min,proven
+2026-12-20T07:01:34Z,FAILED,BPxPvZz5zUymauF89bk1MrRNjnCjNKucHGp36vMUdEQQ,WHOSRIGHT / SOL,0,0.00293449393658,0,tx_failed,-0.5,,259.25,"buy reverted, tip lost",mom
+2026-12-20T07:03:13Z,EXIT,6mmRw2U663XnDirGSaLqTdk9GFUsZWS1jBYtKapBqaRr,FIBONACCI / SOL,0,2.6315376517e-05,100.0,rug,-100.02,-100.02,259.25,exit_bar=2026-12-20T07:01:00Z,mom
+2026-12-20T07:04:38Z,ENTRY,F7C8EYvhXbbVhg5UMC8kfAa6cwNQmieW2S3ZrgnGwWAx,TOGI / SOL,0,4.61242861348e-07,100.0,control_no_momentum,,,259.25,score=0.00 momentum=4%,control
+2026-12-20T07:04:38Z,ENTRY,J3XF6mEmKs2XvcjQjEg6FHrqnw1jFGBgq8zJ6KpezyQV,INSTAR / SOL,0,0.00250822037178,100.0,research_failed,,,259.25,score=0.00 momentum=50%,mom
