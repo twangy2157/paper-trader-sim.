@@ -28727,3 +28727,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-20T21:48:43Z,EXIT,BXi45WEpbFYE8vMVKBaRi3ZkBpkxx4GzDko85msoHcc8,CATE / SOL,0,1.81291635093e-05,100.0,tp,-99.98,-99.98,353.51,exit_bar=2026-12-20T17:55:00Z,mom
 2026-12-20T21:50:21Z,EXIT,Atpmg4Rdvh9jusyBgZ24uWgsocWQUg11CC7meTdGzZ1f,STELLAR / USDC,0,0.0322233129369,100.0,timeout,-2.86,-2.86,353.51,exit_bar=2026-12-20T18:33:00Z,control
 2026-12-20T21:51:45Z,FAILED,23o5uNMKqEQHnZthZWjrZJs3XnzjKGF5AJ12dy224m4M,CRAZYPEN / SOL,0,1.33784834576e-05,0,tx_failed,-0.5,,353.51,"buy reverted, tip lost",control
+2026-12-20T21:56:24Z,ENTRY,B8kVV9WTqtQiWgDKgBfHyC1DfLhtXqpgxCEaV7FY27Yc,Rentr / SOL,0,8.7101235254e-06,100.0,research_failed,,,353.51,score=0.00 momentum=27%,mom
+2026-12-20T21:59:26Z,FAILED,2efetfdWv7KDKnEoQr4sME5o53h1cBSAhznQQp3fud2b,INSTRC / SOL,0,1.2400042018e-05,0,tx_failed,-0.5,,353.51,"buy reverted, tip lost",control
+2026-12-20T22:00:56Z,ENTRY,ANZDRNLRHVcY7D6DU5JGmJNtBmsc6RfNnyaQoX53oeaQ,DICK / SOL,0,7.52211149745e-06,100.0,control_no_momentum,,,353.51,score=0.00 momentum=-2%,control
+2026-12-20T22:02:27Z,ENTRY,8PUaoYPBq5oQdiUEBmw3wwQmHcdFTZWBQABPvfFNooJ6,Crust / SOL,0,2.17166870941e-05,100.0,research_failed,,,353.51,score=0.00 momentum=147%,mom
+2026-12-20T22:03:58Z,ENTRY,CJHmp1Lo7VYqBQmBuZe9hpFRYuSwhHTkTiiC98MBcm2c,DIDP / USDC,0,8.46978418146e-06,100.0,control_no_momentum,,,353.51,score=0.00 momentum=-11%,control
