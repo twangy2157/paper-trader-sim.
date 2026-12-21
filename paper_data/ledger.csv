@@ -29323,3 +29323,11 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-21T20:16:28Z,EXIT,D8RKnWUQeCs8E2a9cPyvUCBGVgrw8e2o9GEjcnGB7AVJ,SPX6900 / SOL,0,4.0543109502e-05,100.0,timeout,-5.79,-5.79,308.84,exit_bar=2026-12-21T20:15:00Z,control
 2026-12-21T20:17:59Z,ENTRY,Bn5JZ5TnYPbhs4ARuAWj257mEh8RbEv9HfJ7rW2yjC8F,PUMPC / SOL,0,0.000128108942314,100.0,research_failed,,,308.84,score=0.00 momentum=31%,mom
 2026-12-21T20:19:30Z,FAILED,2kLAmyp57SWg6aMUQwfSCA3BTZEvNkCwEuSMuroA3NJY,toma / SOL,0,6.72847202871e-06,0,tx_failed,-0.5,,308.84,"buy reverted, tip lost",control
+2026-12-21T20:21:08Z,ENTRY,79iqdDcmUwjY6UDowY6UCyiusSFiHKGqT2428a7hvkNm,Bears / SOL,0,2.08920250365e-05,100.0,research_failed,,,308.84,score=0.00 momentum=69%,mom
+2026-12-21T20:22:32Z,ENTRY,GCJHtBc8wZfmnhbfDnqe4XpFYW8ph1o1eLSj6sykraok,SOLC / SOL,0,8.80391411896e-06,100.0,research_failed,,,308.84,score=0.00 momentum=58%,mom
+2026-12-21T20:24:02Z,EXIT,F6mEihUar1NH3efGGVka6REa2Nxu7jM446M8bVwrhy9t,PUMPC / SOL,0,3.50074087562e-06,100.0,rug,-98.52,-98.52,308.84,exit_bar=2026-12-21T19:48:00Z,mom
+2026-12-21T20:25:26Z,ENTRY,7b1AGPx6aPrLgdmmzbAHV4sxdF8NQrn1UcwdbtEA4cZM,Santa Clau / SOL,0,4.24251974224e-05,100.0,research_failed,,,308.84,score=0.00 momentum=27%,mom
+2026-12-21T20:26:57Z,EXIT,DCxMqb8Fku8q5Pz2Cqmj4bBmRhzxjcmGkUYWZLpNoNui,Aura / SOL,0,3.15262700995e-05,100.0,timeout,-4.54,-4.54,308.84,exit_bar=2026-12-21T20:25:00Z,control
+2026-12-21T20:26:57Z,ENTRY,8kyUb3scpYD9xHupxmYT3VkbiSjmkKBu2AQkrbke1h8y,Cheese / SOL,0,1.75394856448e-05,100.0,research_failed,,,308.84,score=0.00 momentum=38%,mom
+2026-12-21T20:28:27Z,EXIT,7Wt2wvDxYwEGBJESgejGoBwWadX1kz4htQEx5diAoxB3,SPUD / SOL,0,1.10751681405e-05,100.0,timeout,-10.15,-10.15,308.84,exit_bar=2026-12-21T20:26:00Z,control
+2026-12-21T20:28:27Z,FAILED,DjByEVr8TwFpVSxZNxtgh4pU2mySBjBYHYvqpoTD8kwz,BetOnBlak / SOL,0,1.702377793e-05,0,tx_failed,-0.5,,308.84,"buy reverted, tip lost",mom
