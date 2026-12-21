@@ -29267,3 +29267,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-21T18:43:23Z,EXIT,HixAfgoA6337oLW7SnjDQEWqq76K8szahKRENTZqDY2x,INKSZN / SOL,0,2.26353075284e-05,100.0,rug,-0.41,-0.41,308.84,exit_bar=2026-12-21T18:41:00Z,control
 2026-12-21T18:43:23Z,ENTRY,7fhQg1mhNRzT7uPDRZcsvbUusdnfBGD58Q1eFAR4kAas,HUXR / SOL,0,1.07723711743e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=-0%,control
 2026-12-21T18:44:46Z,ENTRY,C7Hiqwfr4B8eAZS3CUjR9DzwyJXRCiRaFVEj8ukCP2VG,Declaude / SOL,0,0.0017500995594,100.0,control_no_momentum,,,308.84,score=0.00 momentum=4%,control
+2026-12-21T18:50:42Z,ENTRY,AjzhnVkHSodaa9ytHpZRDWnQ3ptMi62k8ZysNbVWwMzQ,SKYE / SOL,0,4.01374950664e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=3%,control
+2026-12-21T18:52:20Z,EXIT,HiZC6pGvk5RtPNsju71rMCj9uvfRCXj3XwXaT1ZQdQXK,$twrkrz / SOL,0,1.43633324498e-05,100.0,timeout,-6.34,-6.34,308.84,exit_bar=2026-12-21T18:50:00Z,control
+2026-12-21T18:53:44Z,ENTRY,7Z8pYEjK5X4LM5sM3mU1dS9k29XHDMMfSaNPbCcZRXJ9,圣诞节 / SOL,0,1.97223147477e-05,100.0,research_failed,,,308.84,score=0.00 momentum=56%,mom
+2026-12-21T18:55:22Z,ENTRY,6kbvc7U3D8dQwWrJWMSPv8JehnghsQfkJrkMYacrTrEX,해치 / SOL,0,0.000144518603508,100.0,research_failed,,,308.84,score=0.00 momentum=149%,mom
