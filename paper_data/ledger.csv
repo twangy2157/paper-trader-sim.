@@ -29078,3 +29078,10 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-21T09:38:00Z,EXIT,4wWi76rrWocu7dB1hcj7PfkcMffqbqitvic8hbbUgNDU,beer / SOL,0,1.81078744847e-05,100.0,timeout,-5.67,-5.67,308.84,exit_bar=2026-12-21T09:36:00Z,mom
 2026-12-21T09:39:25Z,EXIT,h2KvmuWRbSBAyNsF6CtJzcmWLX6cZRQwnFudcuGRCvq,go / SOL,0,7.17789478989e-06,100.0,timeout,-12.55,-12.55,308.84,exit_bar=2026-12-21T09:37:00Z,control
 2026-12-21T09:40:50Z,FAILED,Fci2rN6Bktd9EKxdJEHentJjdweXqcFcjygbBnMxqvPK,MIRIN / SOL,0,2.15570314497e-05,0,tx_failed,-0.5,,308.84,"buy reverted, tip lost",mom
+2026-12-21T09:44:08Z,EXIT,Hqm7zncWrV1g8aM3RCoLZBNXvXYJtFLFqpTd9WbgRAhJ,GR3G / SOL,0,1.26929156097e-05,100.0,timeout,-8.45,-8.45,308.84,exit_bar=2026-12-21T09:42:00Z,control
+2026-12-21T09:45:33Z,ENTRY,DYUDVaNVszaA3Nyc7LmqfFwLxkbrFHDAB7w6emwnbhPm,ZIPKO / SOL,0,6.22932397573e-05,100.0,research_failed,,,308.84,score=0.00 momentum=28%,mom
+2026-12-21T09:47:12Z,EXIT,7fHm4paEsCW9ARLwm3wcv5RsvhUfo2Liuf2rQZWekE7t,FAMITSU / SOL,0,1.21847049948e-05,100.0,timeout,-12.72,-12.72,308.84,exit_bar=2026-12-21T09:46:00Z,control
+2026-12-21T09:50:16Z,EXIT,ArbBvSYnWEj4nBGK8qcKYYJ1o1Lvf49g1rS6zeknXuKh,REDDIT / SOL,0,5.79396071286e-06,100.0,timeout,-9.8,-9.8,308.84,exit_bar=2026-12-21T09:49:00Z,control
+2026-12-21T09:51:41Z,EXIT,53oRncWSZ9cMRrzzqd2Xz5N6ueNnLdYArQR8m64qu7DC,BLOCK / SOL,0,1.23787481039e-05,100.0,timeout,-9.84,-9.84,308.84,exit_bar=2026-12-21T09:49:00Z,control
+2026-12-21T09:51:41Z,FAILED,73TD8rPjx29gsweZz3ZUvJnPRDnCUy7xVTDjuWK7kZ59,SPIDER / SOL,0,1.4930885584e-05,0,tx_failed,-0.5,,308.84,"buy reverted, tip lost",control
+2026-12-21T09:53:20Z,ENTRY,3CuEQwLDRq6wepeHo1NvVz8gZ83iCUcEb17jhJp9gV8L,NOVA / SOL,0,2.93319525951e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=0%,control
