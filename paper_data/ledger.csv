@@ -29143,3 +29143,12 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-21T15:36:40Z,ENTRY,C7q6dbzXqMW5Xh6DcwhCN64JHJZ6NLVR6W1KR9c4ANiL,CTOLY / SOL,0,2.20302834953e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=-0%,control
 2026-12-21T15:38:17Z,ENTRY,DQRtsP935Ekfdq7pqzFKyLxyweKVXbS5oM9oNJRLvCiP,FILES / SOL,0,8.15013114265e-06,100.0,control_no_momentum,,,308.84,score=0.00 momentum=0%,control
 2026-12-21T15:39:41Z,ENTRY,2kKoWjp5NpFvXk4omHB4nMqSjBko5x7DGfyLAeVfmFV2,kiti / SOL,0,6.02953909018e-05,100.0,research_failed,,,308.84,score=0.00 momentum=14%,mom
+2026-12-21T15:45:58Z,ENTRY,AEsC3z7qFwQVbW1DLKco9oFS8Ma9GhRqspSVjcCYUPgm,P27 / SOL,0,0.574345291657,100.0,control_no_momentum,,,308.84,score=0.00 momentum=2%,control
+2026-12-21T15:45:58Z,ENTRY,EPi1ZvqDEu1M9HesbSrXkxmYNEq6PiP4YGZpewWcCWY3,ADA / SOL,0,7.3468766281e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=2%,control
+2026-12-21T15:45:58Z,ENTRY,EngBaXyBVecKobW4dEBmrFiNyXuiC3KYa5moF6FSfFa4,GRAM / USDC,0,0.730905399608,100.0,control_no_momentum,,,308.84,score=0.00 momentum=-0%,control
+2026-12-21T15:47:28Z,ENTRY,Crkgr4jxsHes71v8t4UG1XwcgtwKCJLx8iCsWZfiQ3pH,POLARBEARS / SOL,0,1.8616454783e-05,100.0,research_failed,,,308.84,score=0.00 momentum=113%,mom
+2026-12-21T15:48:59Z,ENTRY,Auk2LyqSPMG67oVsK8VAF5worZLUXo8U8wn5mNWyaYGY,NEONI / SOL,0,0.0168131602919,100.0,control_no_momentum,,,308.84,score=0.00 momentum=0%,control
+2026-12-21T15:50:29Z,FAILED,A8EjZfRkQNfWYnvwWk9RyZu2ts2ZM4ASyZjGAGHGGRX8,平安夜 / SOL,0,2.13519256702e-05,0,tx_failed,-0.5,,308.84,"buy reverted, tip lost",mom
+2026-12-21T15:52:00Z,ENTRY,BLPqqryhfGCNJE4FA353K8BctQqnYZVe4P82paybEBcS,EMBERVANE / SOL,0,6.0151566169e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=0%,control
+2026-12-21T15:52:00Z,ENTRY,3TKDb8HEgMnow9DLkyJrdWHchWtXp2bGbLhVJb6i4bhY,TENEO / SOL,0,2.94380663004e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=7%,control
+2026-12-21T15:52:00Z,ENTRY,3egAkYmC21kvz8k8sPNKoV9zv5SoEKEY9vvHcFdwZ5D1,TENEO / SOL,0,2.83703056431e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=7%,control
