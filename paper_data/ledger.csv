@@ -29130,3 +29130,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-21T15:05:59Z,ENTRY,CtWZqhL4QGabMuQBjbEfvjUcCPJ7NfQQAamrCFzQk2R3,VRTX / SOL,0,0.0171173131793,100.0,control_no_momentum,,,308.84,score=0.00 momentum=1%,control
 2026-12-21T15:08:08Z,EXIT,52oMiuGMPRWWnZBZGr5qTVkZohMgbZsi3NmnoqgaY9fY,EMBERVANE / SOL,0,1.25029655562e-05,100.0,rug,-100.02,-100.02,308.84,exit_bar=2026-12-21T11:42:00Z,mom
 2026-12-21T15:09:32Z,ENTRY,4ZWDxryaXcSHnRcLVLtSxXfQBBDhGa9MnERbaZNn6q6B,ADA / SOL,0,2.38625089745e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=4%,control
+2026-12-21T15:16:59Z,ENTRY,5MWsgqTThXxTzYDZHJ8e3aHCb2jcbtaw76M1AmQvTsFi,$BREAD / SOL,0,1.0754731522e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=-0%,control
+2026-12-21T15:16:59Z,ENTRY,9fDhnrPftiagihGYa4YuQ8hF52xGpmVxtyedopEZ9yRn,SHIBETOS / SOL,0,1.5349038028e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=-20%,control
+2026-12-21T15:18:29Z,ENTRY,CPsqY3eLG1tAEGYYmxMa5fyPaHJ2Dz5wnf7aReAbecrZ,CI / FRONTIER,0,5.65126961368e-06,100.0,control_no_momentum,,,308.84,score=0.00 momentum=-75%,control
+2026-12-21T15:21:23Z,ENTRY,3bAxTxVJ9aSvbiGyMhv5biaBHtRDGAe6tr7zRbc54JZH,CHIMP / SOL,0,9.31694940085e-06,100.0,control_no_momentum,,,308.84,score=0.00 momentum=-0%,control
