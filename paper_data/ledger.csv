@@ -28806,3 +28806,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-21T00:18:58Z,ENTRY,C5UJbSh6D8fna2yMgTmwEwZYzfhMqqnoGKzcN4z3ikBb,INSTAR / SOL,0,1.57937486767e-05,100.0,research_failed,,,308.84,score=0.00 momentum=49%,mom
 2026-12-21T00:20:28Z,ENTRY,D18cx6kM7byEdYDb4KV53jhi84pxFnXMVQ4eSdBkgLKb,broke / SOL,0,1.27238606821e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=0%,control
 2026-12-21T00:21:59Z,ENTRY,84hYMAB8nuPX2uqrg7izp7hB4f1C1Ljka8hC5GWiP6jt,MARIEANNE / SOL,0,0.000114336134361,100.0,research_failed,,,308.84,score=0.00 momentum=1504%,mom
+2026-12-21T00:23:37Z,EXIT,3q1R1fDXm3sSqD4cH93SeVLTFbjiTxqAVP3TgKktXQvx,PEMP / SOL,0,8.0470387284e-05,100.0,rug,-100.02,-100.02,308.84,exit_bar=2026-12-21T00:22:00Z,mom
+2026-12-21T00:26:38Z,ENTRY,6CAzLuWHy8a4vYtMKGN6LDbBKTo2Csda98wejrS2Vw93,WHALE / SOL,0,1.66527603212e-05,100.0,research_failed,,,308.84,score=0.00 momentum=168%,mom
+2026-12-21T00:28:16Z,ENTRY,GBAHsZtpBoAc2nuR4fytY63Wtsk3o5ueAzHDnZWQEPjy,FatBird / SOL,0,7.85905694977e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=6%,control
+2026-12-21T00:32:27Z,ENTRY,G4n1ELEymfykCt9Ey8eUH7obrPifDFGQUicFxiS4emXt,Wanwan / SOL,0,2.29090650566e-05,100.0,research_failed,,,308.84,score=0.00 momentum=63%,mom
