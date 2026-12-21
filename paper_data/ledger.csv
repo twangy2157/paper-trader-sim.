@@ -29028,3 +29028,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-21T08:10:39Z,ENTRY,AXTgam6yWYQFm9DCjL9fixdgXRchXybmo5SznkTv4emx,67 / SOL,0,1.48771096271e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=0%,control
 2026-12-21T08:12:17Z,EXIT,AZDKCDSaqejHvQzcVZtCmYqmkw1gDsGfrEav43YNXxou,SI / SOL,0,4.4475177222e-08,100.0,timeout,-9.03,-9.03,308.84,exit_bar=2026-12-21T08:11:00Z,control
 2026-12-21T08:13:43Z,ENTRY,55J8nhVpjBEpqBJFhtQfXgeaMVbwnUbPYdZWFtPSLSSf,TOAST / USDC,0,7.71669445438e-06,100.0,control_no_momentum,,,308.84,score=0.00 momentum=-0%,control
+2026-12-21T08:19:58Z,EXIT,35S2okQ4ivcpZ2uST8uTeTGmJ78dSqTMZf9iqQqZgbTg,CSM / SOL,0,5.337753171e-05,100.0,timeout,24.46,24.46,308.84,exit_bar=2026-12-21T08:18:00Z,proven
+2026-12-21T08:21:30Z,EXIT,Dnf9B7biXJo5gTfJphhyhR1Rx6tWVfqaLXSiysTFdp2g,Quant / SOL,0,1.75075140703e-05,100.0,rug,-5.39,-5.39,308.84,exit_bar=2026-12-21T08:19:00Z,control
+2026-12-21T08:23:09Z,EXIT,HtNmCixSmswrPCbSzRi4cbsALupazk7imFqbHjj8CAGJ,Datacat / SOL,0,1.67122078259e-05,100.0,tp,91.89,91.89,308.84,exit_bar=2026-12-21T07:36:00Z,mom
+2026-12-21T08:26:13Z,EXIT,7UnBUTKpnmnHmuuET1sHuyx9FDC8GGHfuJgemnYwpb8u,TIMOTHÉE / SOL,0,6.12527458022e-05,100.0,rug,-100.02,-100.02,308.84,exit_bar=2026-12-21T08:25:00Z,mom
