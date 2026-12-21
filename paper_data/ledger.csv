@@ -29255,3 +29255,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-21T18:15:57Z,EXIT,HxTXLSzhV3EfhRxS8QhfGKnRc9iv61ZVUGs6xB6tboyY,VAR / SOL,0,3.13434607919e-05,100.0,timeout,9.72,9.72,308.84,exit_bar=2026-12-21T18:14:00Z,control
 2026-12-21T18:15:57Z,FAILED,69qVtGWHBHbWWDf4HC2cJ9tDoDzVTdGGWX3CP8mfCXXX,OKSG / USDT,0,1.00158731527,0,tx_failed,-0.5,,308.84,"buy reverted, tip lost",control
 2026-12-21T18:20:29Z,EXIT,2xKLHMxu1UN38hXMAEiXoeCC4psJZBL81tT7NefukzR4,Lilo&amp;Mia / SOL,0,6.79748158341e-06,100.0,timeout,-12.36,-12.36,308.84,exit_bar=2026-12-21T18:19:00Z,control
+2026-12-21T18:26:26Z,EXIT,3EZJtDoiRUhfjpSkk443aDZxXLb51y9kE5zjAtkSyEKr,USFF / SOL,0,0.189664783974,100.0,rug,-100.02,-100.02,308.84,exit_bar=2026-12-21T18:25:00Z,proven
+2026-12-21T18:27:57Z,ENTRY,4WaY7zq1QrtVJxesEGVsvthEJqKshERcXdaVGLUxsjR8,Dream / SOL,0,0.00241415187664,100.0,research_failed,,,308.84,score=0.00 momentum=116%,mom
+2026-12-21T18:32:30Z,ENTRY,Dp5EisuPpXgdGeD5GfBJcnhcowP8k2owqa1R5Hdbfq2u,Cheese / SOL,0,8.21693506567e-05,100.0,research_failed,,,308.84,score=0.00 momentum=802%,mom
+2026-12-21T18:34:09Z,ENTRY,H6JEPSNQXPho7tDJVGf3Zxxx69SpF9g6DQvurVEehTk5,dvk / SOL,0,1.13264517206e-05,100.0,research_failed,,,308.84,score=0.00 momentum=31%,mom
