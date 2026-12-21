@@ -29097,3 +29097,5 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-21T10:11:44Z,FAILED,EfWJ7eMvbob3TQsRbFcqxDifVBa65BJ93VpbZ1eP3w5k,MIRIN / SOL,0,4.27117374631e-05,0,tx_failed,-0.5,,308.84,"buy reverted, tip lost",mom
 2026-12-21T10:13:23Z,ENTRY,6dztZRKdNANPDrEYaMHpBQmSnhuEVMkAJCNq99hRpP8F,Midnight / SOL,0,0.012554681379,100.0,control_no_momentum,,,308.84,score=0.00 momentum=-0%,control
 2026-12-21T10:14:48Z,ENTRY,3qKWJPt6M2zcd4D8nUXW6rVNYiX5146Yw5Xr6K19uUga,Luddite / SOL,0,6.20018184488e-05,100.0,research_failed,,,308.84,score=0.00 momentum=58%,mom
+2026-12-21T10:21:19Z,EXIT,aeiDidDDWzQvaGTaxv6zYd2tgdRZDtUgGtEaP85vXv9,$HELP / SOL,0,6.89906251662e-06,100.0,timeout,-12.27,-12.27,308.84,exit_bar=2026-12-21T10:20:00Z,control
+2026-12-21T10:24:22Z,EXIT,8hFk9veYuPgEYdKXXMJ7R9RX7JJwmMzEHRwUFva2hLsD,CRAB / SOL,0,1.2575058021e-05,100.0,timeout,-6.77,-6.77,308.84,exit_bar=2026-12-21T10:23:00Z,control
