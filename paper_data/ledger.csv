@@ -28826,3 +28826,13 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-21T00:59:28Z,EXIT,3KkjmHia3WSie4FQukpnD84bEE39fuS4agrZvQki1Ba7,FMUSK / SOL,0,0.228160926479,100.0,timeout,-9.89,-9.89,308.84,exit_bar=2026-12-21T00:56:00Z,mom
 2026-12-21T01:00:59Z,ENTRY,2Ysy2yczg8WenJcv5sFWzTBCBji9LECn8EytGZVPgiiS,DICE / SOL,0,1.33517538864e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=-0%,control
 2026-12-21T01:04:08Z,ENTRY,6kyQT3EYYhgnoSZsoE37q5WUC3U3Jrkn3Xeuhg42Hh9W,MIRA / SOL,0,2.82146146968e-05,100.0,research_failed,,,308.84,score=0.00 momentum=51%,mom
+2026-12-21T01:05:38Z,EXIT,7ky5RACqeDaQAC7HAheP6A3C8s2ejCxEyHq39UuwhK1c,GARY / SOL,0,0.000133960063768,100.0,tp,-100.01,-100.01,308.84,exit_bar=2026-12-21T00:11:00Z,control
+2026-12-21T01:05:38Z,ENTRY,9eiFkMiYSarbTSZjGg98ajUi337Tf3Hbjm49SNLbBBuF,SOLANA / SOL,0,0.000122854785172,100.0,research_failed,,,308.84,score=0.00 momentum=187%,mom
+2026-12-21T01:08:33Z,EXIT,CXQWpQw9796EQAmVB6iketdZd7BPhnKuxaNVznEJ2Qfc,BARN / SOL,0,1.42424881096e-05,100.0,timeout,-6.69,-6.69,308.84,exit_bar=2026-12-21T01:07:00Z,control
+2026-12-21T01:08:33Z,FAILED,HAgpTdGqpyVjkk3YvhwocKWfBBXZGYUdwq9scYrYAQ3v,BRLA / SOL,0,7.84569988992e-06,0,tx_failed,-0.5,,308.84,"buy reverted, tip lost",control
+2026-12-21T01:08:33Z,ENTRY,Hw8DW9PHT4ZHbCcUjHS114BLEHiVxHxVELgS7RkMgWXQ,JERA / WBTC,0,3.44384911561e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=2%,control
+2026-12-21T01:10:11Z,ENTRY,At6DxQ86Pny6jZasvzaNvzb54oyvQFouxp5puwyZ6grL,SPACEX GIFT / SOL,0,2.99054807494e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=1%,control
+2026-12-21T01:11:27Z,ENTRY,2zW5TqQFtRQRK6mmAvDmm4xGUKNMCiMBd3pxJbd6k432,FOLIO / SOL,0,2.88290746695e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=5%,control
+2026-12-21T01:11:27Z,ENTRY,463UVdT9spbjD9xjv6ZyqC4CFR4VZXJAccZfX6dg2CEN,EAGL / SOL,0,9.5245403173e-06,100.0,control_no_momentum,,,308.84,score=0.00 momentum=0%,control
+2026-12-21T01:12:57Z,ENTRY,6sg5cLYeAWx8ra33i9gkC4PYoR7eEXbNJEvedJunC99s,Dariolong / SOL,0,5.34287329697e-05,100.0,research_failed,,,308.84,score=0.00 momentum=75%,mom
+2026-12-21T01:14:28Z,ENTRY,5JrookVv5VQ247fifi15SEDx9DKSUPudYprZ2Bujo1bJ,ROBO / SOL,0,6.76405466536e-05,100.0,research_failed,,,308.84,score=0.00 momentum=14%,mom
