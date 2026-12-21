@@ -28892,3 +28892,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-21T02:36:27Z,ENTRY,1o21DQm3ZzyNnrwgJccJNadAXgvcixKvD7p5c4cfj5F,Electrician / SOL,0,3.91478892023e-07,100.0,control_no_momentum,,,308.84,score=0.00 momentum=5%,control
 2026-12-21T02:37:57Z,EXIT,H5Tive596LRgtMY9cX1AjGHYLYQ1qVJ6HvmjXXHPyBuU,BEACH / SOL,0,3.86348772383e-05,100.0,tp,87.48,87.48,308.84,exit_bar=2026-12-21T02:02:00Z,control
 2026-12-21T02:39:29Z,EXIT,8ywkNUUwW7hmwNT3qWGmPvc81WnRNoLzQN4PKgC72p4b,CHARLOT / SOL,0,7.67753712404e-06,100.0,timeout,-9.0,-9.0,308.84,exit_bar=2026-12-21T02:36:00Z,control
+2026-12-21T02:41:07Z,EXIT,F4R8HvmRQbRb37N6w5LRAmEsdBpZKycC4nXvf9KXjuCp,Jesus / SOL,0,3.30122264862e-05,100.0,tp,92.2,92.2,308.84,exit_bar=2026-12-21T02:29:00Z,mom
+2026-12-21T02:42:30Z,FAILED,6Hp4mkT4KsLZkDNkgFcsXfR7Jd83f7wfwtzF1vnJfEkS,PQS / SOL,0,8.55368087635e-06,0,tx_failed,-0.5,,308.84,"buy reverted, tip lost",mom
+2026-12-21T02:44:08Z,ENTRY,DYKTJV4kn6eHZ8WnvELya9vA1UXu3vhVb2XvjPo2Jxek,SORA / SOL,0,1.49202090885e-05,100.0,research_failed,,,308.84,score=0.00 momentum=51%,mom
+2026-12-21T02:45:32Z,ENTRY,G3NwV2uunCGxJ9FKgxxiCXWq7QvDRK4WZ6QBWtKd1rPn,QDC / SOL,0,8.66704559942e-06,100.0,control_no_momentum,,,308.84,score=0.00 momentum=0%,control
+2026-12-21T02:47:03Z,FAILED,EUvib4bGPY3CnVeMBoJfTPrKX9j8wDMwvPVB1jRBW2oH,ECX / SOL,0,5.76514444088e-05,0,tx_failed,-0.5,,308.84,"buy reverted, tip lost",mom
+2026-12-21T02:48:26Z,EXIT,DduUSkCUNTLtu3k1TptyrUXmMKQfo1qTdzDyNHmzpdop,P27 / SOL,0,0.0307924791964,100.0,timeout,-2.05,-2.05,308.84,exit_bar=2026-12-21T02:47:00Z,control
