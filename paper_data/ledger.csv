@@ -29389,3 +29389,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-22T02:01:37Z,ENTRY,2XoJKVKW5zqkwGsdrNoDChgSpwSaFiswwX38Qp7e1sKr,SANTAPILL / SOL,0,9.24171648019e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=-12%,control
 2026-12-22T02:03:15Z,ENTRY,6Hfy7FVpTPbecTw5F4MAbkDhd6YXMyotsA4RDY3bJsVX,FUN / SOL,0,4.59262608103e-05,100.0,research_failed,,,308.84,score=0.00 momentum=26%,mom
 2026-12-22T02:04:38Z,ENTRY,CTNiba3GXNA4RBp8vF6P2dUaFA7tbHbQjRVCqux2HHKV,CCAT / SOL,0,1.44176714322e-07,100.0,control_no_momentum,,,308.84,score=0.00 momentum=-99%,control
+2026-12-22T02:09:17Z,EXIT,C619cQreju4qoGhqCrtQVe6cuAi4kXKY38c3ztH3T2uV,COFFEE / SOL,0,2.05167722568e-05,100.0,timeout,-5.44,-5.44,308.84,exit_bar=2026-12-22T02:08:00Z,control
+2026-12-22T02:10:33Z,ENTRY,HKkVUv9EtjMpppdo9GajyKjGJ53hv7keJkyb9wMfdMEe,DOGE PAID / SOL,0,6.9231353893e-06,100.0,control_no_momentum,,,308.84,score=0.00 momentum=0%,control
+2026-12-22T02:13:27Z,EXIT,BCaUsHHsuN4ue3wzDZcgb46eeTy6UaPceEcEjUgtoqP7,Pilly / SOL,0,6.34662570009e-05,100.0,rug,0.68,0.68,308.84,exit_bar=2026-12-22T02:12:00Z,mom
+2026-12-22T02:13:27Z,ENTRY,EQDFTPsbg3kiTFsE2Lv56qZ7dgN3VeKfUkmdYneogQZE,BITCOIN / WBTC,0,8.90312007883e-06,100.0,control_no_momentum,,,308.84,score=0.00 momentum=-84%,control
