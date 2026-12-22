@@ -29472,3 +29472,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-22T04:18:30Z,ENTRY,8KBHwPoh8Ku9AwmL5MfgJqWeuPnE9D4Be1j8rJdE1797,cayenne / SOL,0,1.32038335121e-05,100.0,research_failed,,,308.84,score=0.00 momentum=56%,mom
 2026-12-22T04:20:08Z,EXIT,55KMghKNUrVCcns6H2DJvgLDgsLmCaVJkvPSGuSa163p,ADA / SOL,0,7.68859912936e-05,100.0,timeout,-24.2,-24.2,308.84,exit_bar=2026-12-22T04:18:00Z,control
 2026-12-22T04:20:08Z,ENTRY,DRYJy4Moq9DDaxpXDybsFt1FkXPCKErQ6FDqWQogVxWs,LSD / SOL,0,1.22603411697e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=0%,control
+2026-12-22T04:24:32Z,ENTRY,2DTjNfURmY4vJCFF3xMnMo6aE42jccGpELY9Nke3zRXp,HMMAA7 / SOL,0,8.3525340153e-06,100.0,control_no_momentum,,,308.84,score=0.00 momentum=0%,control
+2026-12-22T04:24:32Z,ENTRY,6N7CV4vnxrnqvWYs9StyFLvJ6zWt6RjUJVaipYpkHswi,INFERX / SOL,0,3.07498536452e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=-3%,control
+2026-12-22T04:27:26Z,FAILED,4fANdhTaV239FivfTjXYcJcS9TH5qaJJvjne9EBF2AfC,chan / SOL,0,4.48803014266e-05,0,tx_failed,-0.5,,308.84,"buy reverted, tip lost",mom
+2026-12-22T04:28:56Z,ENTRY,CT5mWZZ9DYHy2syHb2egrerFhaCccwKRjuqQJk5Y7VWj,BRSPROUT / Bonk,0,5.21565736562e-06,100.0,control_no_momentum,,,308.84,score=0.00 momentum=0%,control
+2026-12-22T04:30:27Z,EXIT,6em9NkR5BDrSdbx2NDRwcGRuSvom34nCpBeVwPyQymU8,POSTY / SOL,0,5.15859094619e-09,100.0,timeout,-3.53,-3.53,308.84,exit_bar=2026-12-22T04:29:00Z,control
+2026-12-22T04:31:57Z,FAILED,9RSkHAeUvVYsNFxzc5LHVwJu3ESB9x3Qwob1kERvnG1W,USFF / SOL,0,0.316524298805,0,tx_failed,-0.5,,308.84,"buy reverted, tip lost",control
