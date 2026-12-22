@@ -29662,3 +29662,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-22T16:49:16Z,ENTRY,DwFGvroFLP9i5Fv8nwJ3DXAc5JzKbPxK2vkwfESnaz77,Katon / SOL,0,1.06800916702e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=-2%,control
 2026-12-22T16:59:58Z,ENTRY,CUYMAXAQJG9WLnGyj3dJgcjKrjVqvx9ceRKqNHqJbNed,SOLC / SOL,0,2.06215285866e-08,100.0,control_no_momentum,,,308.84,score=0.00 momentum=-100%,control
 2026-12-22T17:01:31Z,ENTRY,DDoEusu3fBZ96N5WxpMYUjtmLL7GKtvYev2UFRrKQhsH,Datacat / SOL,0,1.19083704506e-05,100.0,research_failed,,,308.84,score=0.00 momentum=80%,mom
+2026-12-22T17:03:18Z,EXIT,CzWZm9Jfi35E7y3GkL15hoq73vzvjcadqDzxN2eg9vmS,SOLC / SOL,0,2.02458961673e-08,100.0,rug,-100.92,-100.92,308.84,exit_bar=2026-12-22T16:03:00Z,mom
+2026-12-22T17:04:44Z,ENTRY,H9u8annszyN1KRQiRfJjo9uhqptsaQ2ynjDfQ8mk5ZnR,Grinch / SOL,0,1.01834493695e-05,100.0,research_failed,,,308.84,score=0.00 momentum=66%,mom
+2026-12-22T17:07:49Z,ENTRY,8id2eQDgFXYgdh7FF5ELS9hoSN2XUX6e9WrcRRqNWfdr,LNCH / GLDx,0,5.94108997383e-06,100.0,research_failed,,,308.84,score=0.00 momentum=38%,mom
+2026-12-22T17:11:02Z,EXIT,3UCbz3wwW9BrB1rqH1rWf4CcSczpnyh99K6E2j6KSgRg,SAVPIR / SOL,0,9.57420268887e-06,100.0,timeout,-7.96,-7.96,308.84,exit_bar=2026-12-22T17:09:00Z,control
