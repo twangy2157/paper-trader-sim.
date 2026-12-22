@@ -29660,3 +29660,5 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-22T16:44:31Z,EXIT,6Hz4KEhTaLwhBgu17sjSmFexwmNh3T7f2iqEcwdo5NEL,ETCHES / USDC,0,5.29464523436e-06,100.0,timeout,-9.8,-9.8,308.84,exit_bar=2026-12-22T16:40:00Z,control
 2026-12-22T16:47:36Z,EXIT,4xHWuHxYYbtyqr5afkg1SnFVonBRhjK7eZU8CD4P5Diq,MRBEAST / SOL,0,2.25015342091e-05,100.0,rug,-100.02,-100.02,308.84,exit_bar=2026-12-22T16:46:00Z,mom
 2026-12-22T16:49:16Z,ENTRY,DwFGvroFLP9i5Fv8nwJ3DXAc5JzKbPxK2vkwfESnaz77,Katon / SOL,0,1.06800916702e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=-2%,control
+2026-12-22T16:59:58Z,ENTRY,CUYMAXAQJG9WLnGyj3dJgcjKrjVqvx9ceRKqNHqJbNed,SOLC / SOL,0,2.06215285866e-08,100.0,control_no_momentum,,,308.84,score=0.00 momentum=-100%,control
+2026-12-22T17:01:31Z,ENTRY,DDoEusu3fBZ96N5WxpMYUjtmLL7GKtvYev2UFRrKQhsH,Datacat / SOL,0,1.19083704506e-05,100.0,research_failed,,,308.84,score=0.00 momentum=80%,mom
