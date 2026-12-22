@@ -29703,3 +29703,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-22T18:05:21Z,FAILED,9spaiYj2mYqt1rEnSBSYFWzHr3w6K5w2Tpi7Zv2r4yo7,RUSH / USDC,0,6.24146872676e-05,0,tx_failed,-0.5,,308.84,"buy reverted, tip lost",mom
 2026-12-22T18:06:47Z,EXIT,H9u8annszyN1KRQiRfJjo9uhqptsaQ2ynjDfQ8mk5ZnR,Grinch / SOL,0,2.03668987391e-05,100.0,tp,92.87,92.87,308.84,exit_bar=2026-12-22T17:32:00Z,mom
 2026-12-22T18:06:47Z,ENTRY,D91NQF8Y13iZD6sxPyD5idkoEBHaPaQjmqjyJdEjEX3G,Melvin / SOL,0,2.27860550001e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=-0%,control
+2026-12-22T18:10:01Z,EXIT,8id2eQDgFXYgdh7FF5ELS9hoSN2XUX6e9WrcRRqNWfdr,LNCH / GLDx,0,4.16693845507e-06,100.0,timeout,-34.41,-34.41,308.84,exit_bar=2026-12-22T18:08:00Z,mom
+2026-12-22T18:11:27Z,ENTRY,9wVRHcFReNtbXABcoTZBfykD87GmVqioLsJPzTECM26F,Qavvi / SOL,0,1.44794982726e-05,100.0,research_failed,,,308.84,score=0.00 momentum=152%,mom
+2026-12-22T18:13:00Z,ENTRY,EWuaxgg3q1CoDgnDpd915En7EBgh1zNba38ZP9Zisp92,Grinch / SOL,0,2.20810331182e-05,100.0,research_failed,,,308.84,score=0.00 momentum=335%,mom
+2026-12-22T18:17:31Z,ENTRY,7u6p9XpmLyq4Dc9mWHdjzfSXAfx4eShcipxp57Gy1zcs,Qavvi / SOL,0,0.000199342238517,100.0,research_failed,,,308.84,score=0.00 momentum=54%,mom
