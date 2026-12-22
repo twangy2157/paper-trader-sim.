@@ -29707,3 +29707,6 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-22T18:11:27Z,ENTRY,9wVRHcFReNtbXABcoTZBfykD87GmVqioLsJPzTECM26F,Qavvi / SOL,0,1.44794982726e-05,100.0,research_failed,,,308.84,score=0.00 momentum=152%,mom
 2026-12-22T18:13:00Z,ENTRY,EWuaxgg3q1CoDgnDpd915En7EBgh1zNba38ZP9Zisp92,Grinch / SOL,0,2.20810331182e-05,100.0,research_failed,,,308.84,score=0.00 momentum=335%,mom
 2026-12-22T18:17:31Z,ENTRY,7u6p9XpmLyq4Dc9mWHdjzfSXAfx4eShcipxp57Gy1zcs,Qavvi / SOL,0,0.000199342238517,100.0,research_failed,,,308.84,score=0.00 momentum=54%,mom
+2026-12-22T18:19:19Z,EXIT,BveAwaxAzceR7ecdarwU6JSGDT75MFGv6GgeyqJvFcMj,Cheese / SOL,0,0.000107497906838,100.0,tp,-100.01,-100.01,308.84,exit_bar=2026-12-22T17:26:00Z,mom
+2026-12-22T18:25:30Z,EXIT,8QSXc78FXHsCHPffs3YijiwM6wvVUqAg5w1tACG62iHM,Daichan / SOL,0,9.21243129082e-09,100.0,rug,-100.9,-100.9,308.84,exit_bar=2026-12-22T17:35:00Z,mom
+2026-12-22T18:27:10Z,EXIT,FEKurNjAiRkJ6AECuV9Wzcq4uFHSp1NDFA8EhwjgrXtv,MELVIN / SOL,0,2.19588854614e-09,100.0,rug,-100.99,-100.99,308.84,exit_bar=2026-12-22T17:26:00Z,mom
