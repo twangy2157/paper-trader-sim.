@@ -2,14 +2,14 @@
 
 SIMULATION ONLY. No real trades.
 
-Updated 2026-12-22T13:58:31Z. Bankroll cash (research-selected trades): 308.84023255762156. Open positions: 10. Pools on watchlist: 28.
+Updated 2026-12-22T14:09:09Z. Bankroll cash (research-selected trades): 308.84023255762156. Open positions: 4. Pools on watchlist: 43.
 
 | group | n | win | avg | CI | P&L $ |
 |---|---|---|---|---|---|
 | research-picked | 36 | 28% | -19.1% | -39 to 1 | -691 |
-| momentum, not picked | 6222 | 14% | -60.1% | -62 to -59 | -374555 |
-| all momentum | 6258 | 14% | -59.9% | -61 to -58 | -375246 |
-| control | 7014 | 7% | -19.0% | -20 to -18 | -133763 |
+| momentum, not picked | 6224 | 14% | -60.1% | -62 to -59 | -374755 |
+| all momentum | 6260 | 14% | -59.9% | -61 to -58 | -375446 |
+| control | 7019 | 7% | -19.0% | -20 to -18 | -133783 |
 | dip buy | 67 | 25% | -14.1% | -27 to -0 | -951 |
 | proven pools | 224 | 25% | -40.9% | -48 to -34 | -9184 |
 
@@ -17,21 +17,21 @@ What-if exit rules on the SAME trades. Cells: avg return (trades, win rate).
 
 | exit rule | momentum | control | dip | proven |
 |---|---|---|---|---|
-| base_sl30_tp100 | -60% (6237, 14%) | -19% (7014, 7%) | -14% (67, 25%) | -41% (224, 25%) |
-| wide_sl50_tp100 | -60% (6237, 15%) | -19% (7014, 7%) | -12% (67, 30%) | -41% (224, 25%) |
-| sl30_tp50 | -63% (6237, 15%) | -19% (7014, 8%) | -17% (67, 33%) | -41% (224, 25%) |
-| sl50_tp50 | -62% (6237, 17%) | -19% (7014, 8%) | -16% (67, 37%) | -42% (224, 26%) |
-| no_stop_tp100 | -60% (6237, 15%) | -19% (7014, 8%) | -13% (67, 30%) | -42% (224, 26%) |
+| base_sl30_tp100 | -60% (6239, 14%) | -19% (7019, 7%) | -14% (67, 25%) | -41% (224, 25%) |
+| wide_sl50_tp100 | -60% (6239, 15%) | -19% (7019, 7%) | -12% (67, 30%) | -41% (224, 25%) |
+| sl30_tp50 | -63% (6239, 15%) | -19% (7019, 8%) | -17% (67, 33%) | -41% (224, 25%) |
+| sl50_tp50 | -62% (6239, 17%) | -19% (7019, 8%) | -16% (67, 37%) | -42% (224, 26%) |
+| no_stop_tp100 | -60% (6239, 15%) | -19% (7019, 8%) | -13% (67, 30%) | -42% (224, 26%) |
 
 Verdict: check the CI column: only a lower bound above 0 is evidence.
 
-Pools seen: 179702. Outcomes:
+Pools seen: 179728. Outcomes:
 
-- missed_window: 111342
-- low_liquidity: 33900
+- missed_window: 111360
+- low_liquidity: 33907
 - proven_liquidity_gone: 15862
 - no_momentum: 7064
-- research_failed: 6226
+- research_failed: 6227
 - simulated failed buy: 2421
 - proven_low_volume: 2216
 - proven_price_collapsed_or_parabolic: 239
