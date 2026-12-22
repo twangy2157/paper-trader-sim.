@@ -29642,3 +29642,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-22T16:14:45Z,EXIT,89PhD151SzYymZyLsA7123FhrmxJqxqy9JC1oXnWAQwd,ICE / USDC,0,1.37876648212e-05,100.0,timeout,-7.24,-7.24,308.84,exit_bar=2026-12-22T16:12:00Z,control
 2026-12-22T16:16:25Z,EXIT,mkDPgPGfMkJPUetHhsfNaRt756zPiyFJhBtxsPPTstd,BDNS / SOL,0,9.75399799334e-05,100.0,timeout,-4.89,-4.89,308.84,exit_bar=2026-12-22T16:15:00Z,mom
 2026-12-22T16:17:58Z,ENTRY,5BvZ2XLW8ooQpwGbBWf5ysrVwATi8jgVFNr8xRAHvVjg,SOLC / SOL,0,9.29010390354e-06,100.0,research_failed,,,308.84,score=0.00 momentum=66%,mom
+2026-12-22T16:19:39Z,ENTRY,9c9cQH2H4qiwjywwZsQUGbPoeHJLVcbwv9xYcVdRwLRg,CHIP LOCK / SOL,0,5.0473391071e-05,100.0,research_failed,,,308.84,score=0.00 momentum=54%,mom
+2026-12-22T16:19:39Z,FAILED,GwzkcuRGPemoCdFrccDNxiVn95sMbSbQ9H8beNFPzz7D,Daichan / SOL,0,1.50453293011e-05,0,tx_failed,-0.5,,308.84,"buy reverted, tip lost",control
+2026-12-22T16:24:24Z,EXIT,BSHU1Sida4i31fdy6SS9t9xW7DeR6nJEP2HmW7J4wRdW,Grinch / SOL,0,3.58991239563e-05,100.0,tp,-100.01,-100.01,308.84,exit_bar=2026-12-22T15:28:00Z,mom
+2026-12-22T16:25:50Z,EXIT,8rBbtwrhTq23g4VTFmreXFYBSDKeF2fE87xuThCrcg9q,CAT / cbBTC,0,5.01053515465e-06,100.0,timeout,-10.13,-10.13,308.84,exit_bar=2026-12-22T16:24:00Z,control
+2026-12-22T16:29:02Z,ENTRY,5VM8ReBHDwnyno7EY4DcjSToqGQkUsSymPso1L3GX7LG,RICK / SOL,0,1.4979698496e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=0%,control
