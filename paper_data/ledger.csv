@@ -29592,3 +29592,11 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-22T14:54:14Z,ENTRY,6EYUgLr5E1ydvTFq3b4VikTPj2jbxyQT4cLysbHmUAed,Grinch / SOL,0,6.91112409097e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=-12%,control
 2026-12-22T14:54:14Z,ENTRY,ex2eX2nuNMjXXpSZiFhaLmWNjgR2qhXw1gAWi37w4CE,BER / SOL,0,2.20735106189e-05,100.0,research_failed,,,308.84,score=0.00 momentum=172%,mom
 2026-12-22T14:57:20Z,EXIT,AXpZ3dyP67nvF7xHMwqPRx3WGrBWdPo7x2iwjYxrBzRC,Grinch / SOL,0,2.35394174962e-05,100.0,tp,-100.01,-100.01,308.84,exit_bar=2026-12-22T14:22:00Z,mom
+2026-12-22T15:05:04Z,EXIT,3eMwuziRNtZ3Q4h83pU6gy6FroVvBEUdiPDdFiaB14N5,Grinch / SOL,0,6.94171173664e-08,100.0,rug,-100.33,-100.33,308.84,exit_bar=2026-12-22T14:16:00Z,mom
+2026-12-22T15:05:04Z,FAILED,7ByGjamL7iQEib1LZiGmmrrsGY824UzdmeodTLq5e4mw,Misha / SOL,0,5.34499990992e-05,0,tx_failed,-0.5,,308.84,"buy reverted, tip lost",control
+2026-12-22T15:06:30Z,ENTRY,CaiQmJwXTyqmaSCr4eXtNEKSYbhDrnBK2rsRXFvEk8q2,Cheesemas / SOL,0,5.3494277523e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=1%,control
+2026-12-22T15:06:30Z,ENTRY,6qKbkFYv8DaR6RmxVSNzbC4jStssa62NBV4tZyYZqpRa,Grinch / SOL,0,0.000116674906026,100.0,research_failed,,,308.84,score=0.00 momentum=798%,mom
+2026-12-22T15:08:10Z,ENTRY,GnQUsTs8BfoMzEecq59YWgSLaqgHPeYHRDumjKcEeeQC,FROGBOY / SOL,0,0.00213200397805,100.0,research_failed,,,308.84,score=0.00 momentum=109%,mom
+2026-12-22T15:09:36Z,ENTRY,39Ae68jcY9CApupgJpxWCCyYgAGJ3HjYp9MyAYBdm56n,VERIS / SOL,0,5.94628543045e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=6%,control
+2026-12-22T15:11:15Z,ENTRY,89PhD151SzYymZyLsA7123FhrmxJqxqy9JC1oXnWAQwd,ICE / USDC,0,1.41001266117e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=0%,control
+2026-12-22T15:12:41Z,FAILED,Eub8mBkjEUjSNcotA6NQVM5x6ABSyrTtRWLStEacnqFw,Grinch / SOL,0,2.86676210806e-05,0,tx_failed,-0.5,,308.84,"buy reverted, tip lost",mom
