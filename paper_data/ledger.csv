@@ -29442,3 +29442,6 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-22T03:36:28Z,ENTRY,4bfe5zUvD1125scnx5vFU9V9irhUT3iQLd37qVdvg2g7,SPEPE / SOL,0,3.15767113385e-05,100.0,research_failed,,,308.84,score=0.00 momentum=102%,mom
 2026-12-22T03:37:58Z,ENTRY,J85CyFPc3Ci4SCZtJ2iEBobrL5bMbKjNu4jGebUDxjUw,ghstt / SOL,0,6.88403768599e-06,100.0,control_no_momentum,,,308.84,score=0.00 momentum=0%,control
 2026-12-22T03:39:29Z,EXIT,Cat2NtCKDcgtFdD9JiKXnv3X6ADLDaaX7DLKYScqz7wb,$AURA / SOL,0,7.74843864959e-06,100.0,rug,-88.28,-88.28,308.84,exit_bar=2026-12-22T02:43:00Z,control
+2026-12-22T03:41:07Z,EXIT,BCwTPAq6VD6axQtht2kx31qAE6wkofEqLyvxFZ1fnmbj,GNB / SOL,0,3.83495024552e-06,100.0,sl,-64.41,-64.41,308.84,exit_bar=2026-12-22T02:51:00Z,control
+2026-12-22T03:48:18Z,ENTRY,FPFWiqSm4oUSsUzN7KwwmbaB1ndy6Bnj5K5xs61fZdk1,STARBUCKS / SOL,0,5.65334829756e-05,100.0,research_failed,,,308.84,score=0.00 momentum=85%,mom
+2026-12-22T03:49:42Z,ENTRY,FDv1FcoLXAv76cwodzYfm8ntQZsSdNBN2nCxi4bSxxHf,OKKG / USDT,0,0.999731288677,100.0,control_no_momentum,,,308.84,score=0.00 momentum=-0%,control
