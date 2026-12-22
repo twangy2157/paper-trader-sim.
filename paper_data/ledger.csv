@@ -29691,3 +29691,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-22T17:42:15Z,ENTRY,GAMtmaaFnzKDusvYFmHKCync4wDw4YAu1WoucTupUeC1,L2E / SOL,0,2.27343259539e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=0%,control
 2026-12-22T17:45:21Z,ENTRY,9y6JdeyMKnHjpuaU5uedP5cR815PZ8JUULyDFCxu5BGz,DOOYET / SOL,0,1.08936394533e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=0%,control
 2026-12-22T17:45:21Z,ENTRY,BcS3otXiYnwPH7rvMXRZnX6M2n27DGwg37Ka3LDxPUSD,MFB / SOL,0,1.71071753203e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=0%,control
+2026-12-22T17:46:55Z,ENTRY,AWMiW1SGdFHavVr82hirGxZHN6yyXecGu5EKqdbpeCaf,McDonald / SOL,0,6.98214122383e-06,100.0,control_no_momentum,,,308.84,score=0.00 momentum=0%,control
+2026-12-22T17:48:27Z,FAILED,Fz378soB9DfR3VefMwDvVSS236m3rACWfhBH7HYQDJsM,WIKIVERSE / SOL,0,4.01039660921e-05,0,tx_failed,-0.5,,308.84,"buy reverted, tip lost",mom
+2026-12-22T17:51:25Z,EXIT,DwFGvroFLP9i5Fv8nwJ3DXAc5JzKbPxK2vkwfESnaz77,Katon / SOL,0,1.04822797276e-05,100.0,timeout,-6.57,-6.57,308.84,exit_bar=2026-12-22T17:50:00Z,control
+2026-12-22T17:51:25Z,ENTRY,AUtcQruFGJgUss8WaStAtnsPhA5paBESMuSBBRE4wJke,WIKIVERSE / SOL,0,9.67743305515e-05,100.0,research_failed,,,308.84,score=0.00 momentum=30%,mom
+2026-12-22T17:52:58Z,ENTRY,4WyJQb8B1qw6J4a5f7v9j2Kc85yDjPxgvuWBXF8G6NVo,PELICAN / ANT,0,1.04968597675e-05,100.0,research_failed,,,308.84,score=0.00 momentum=81%,mom
