@@ -29349,3 +29349,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-22T00:39:02Z,EXIT,Bn5JZ5TnYPbhs4ARuAWj257mEh8RbEv9HfJ7rW2yjC8F,PUMPC / SOL,0,1.09466031097e-06,100.0,rug,-100.16,-100.16,308.84,exit_bar=2026-12-21T20:30:00Z,mom
 2026-12-22T00:40:26Z,EXIT,79iqdDcmUwjY6UDowY6UCyiusSFiHKGqT2428a7hvkNm,Bears / SOL,0,2.31050393938e-07,100.0,rug,-99.92,-99.92,308.84,exit_bar=2026-12-21T20:48:00Z,mom
 2026-12-22T00:40:26Z,ENTRY,HK4c12quH9PRu7tF8rj9xqPAEWgiyaGxR2UnRvqk5RQM,evilsanta / SOL,0,1.17195943003e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=0%,control
+2026-12-22T00:42:04Z,EXIT,GCJHtBc8wZfmnhbfDnqe4XpFYW8ph1o1eLSj6sykraok,SOLC / SOL,0,1.76078282379e-05,100.0,tp,-100.01,-100.01,308.84,exit_bar=2026-12-21T21:02:00Z,mom
+2026-12-22T00:43:27Z,EXIT,7b1AGPx6aPrLgdmmzbAHV4sxdF8NQrn1UcwdbtEA4cZM,Santa Clau / SOL,0,1.09660589542e-06,100.0,rug,-98.48,-98.48,308.84,exit_bar=2026-12-21T20:38:00Z,mom
+2026-12-22T00:44:58Z,EXIT,8kyUb3scpYD9xHupxmYT3VkbiSjmkKBu2AQkrbke1h8y,Cheese / SOL,0,2.58879958249e-07,100.0,rug,-100.41,-100.41,308.84,exit_bar=2026-12-21T21:09:00Z,mom
+2026-12-22T00:50:47Z,ENTRY,Bp3igqnKUtcCHpAnuPFazHb5qzrG12j4ymvXboiAcRep,LAND / SOL,0,1.04399246301e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=0%,control
