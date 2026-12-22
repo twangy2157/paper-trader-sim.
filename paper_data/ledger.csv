@@ -29445,3 +29445,11 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-22T03:41:07Z,EXIT,BCwTPAq6VD6axQtht2kx31qAE6wkofEqLyvxFZ1fnmbj,GNB / SOL,0,3.83495024552e-06,100.0,sl,-64.41,-64.41,308.84,exit_bar=2026-12-22T02:51:00Z,control
 2026-12-22T03:48:18Z,ENTRY,FPFWiqSm4oUSsUzN7KwwmbaB1ndy6Bnj5K5xs61fZdk1,STARBUCKS / SOL,0,5.65334829756e-05,100.0,research_failed,,,308.84,score=0.00 momentum=85%,mom
 2026-12-22T03:49:42Z,ENTRY,FDv1FcoLXAv76cwodzYfm8ntQZsSdNBN2nCxi4bSxxHf,OKKG / USDT,0,0.999731288677,100.0,control_no_momentum,,,308.84,score=0.00 momentum=-0%,control
+2026-12-22T03:51:26Z,ENTRY,J6S532TYyERwvP6448xUY5JhwnTa3ip7k4LKQp4rek53,ARTBLOOM / SOL,0,2.01384578385e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=-19%,control
+2026-12-22T03:52:57Z,ENTRY,8SFPQx8NjC3op2n5ydDqeoSVGXpZR4yWCFAqJ7doenzU,BRNDVKN / SOL,0,8.90973011275e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=0%,control
+2026-12-22T03:54:27Z,ENTRY,FBx2psLh3ncddeLz9QEEhh7DEeo8ySaBvGobYXLuxxgy,RAYC / SOL,0,3.32611697642e-05,100.0,research_failed,,,308.84,score=0.00 momentum=89%,mom
+2026-12-22T03:55:58Z,ENTRY,4736khaCxHq6hBF5c7T8grbnx3RdoeZ5oQzYSYKMAdyE,USQR / SOL,0,0.0860631183123,100.0,control_no_momentum,,,308.84,score=0.00 momentum=0%,control
+2026-12-22T03:57:28Z,ENTRY,GCoQxBc4Y2ABMFAdpAkz4jTUJGXNpLq2h6a9jEaJN3wU,Ligma / SOL,0,1.38059213042e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=-52%,control
+2026-12-22T03:58:58Z,EXIT,69fiWB69omd872JY9doUWkipGXyyCQ8BL392zjkhaYSN,悟空 / SOL,0,8.05043260336e-08,100.0,rug,-100.68,-100.68,308.84,exit_bar=2026-12-22T02:57:00Z,mom
+2026-12-22T03:58:58Z,ENTRY,3v2tAwov8Y6hbHkag9PN29rRmfKJjpBEY6soCPGJYJen,RAYC / SOL,0,1.67352649701e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=-4%,control
+2026-12-22T04:00:29Z,EXIT,9AzDyB3MdGvKyZEqKUZ48SKJ2zj3Ebrz559cKcZutMqC,P27 / SOL,0,0.951964204439,100.0,timeout,-2.06,-2.06,308.84,exit_bar=2026-12-22T03:59:00Z,control
