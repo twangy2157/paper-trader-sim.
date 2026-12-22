@@ -29488,3 +29488,14 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-22T04:41:14Z,FAILED,8wXMNfmBQFidAZ8Ma57MKUDUoVQfoyTne9AHoo9h1k1b,QLEAP / SOL,0,6.52090278993e-06,0,tx_failed,-0.5,,308.84,"buy reverted, tip lost",control
 2026-12-22T04:42:38Z,ENTRY,CEjLw35CyLTFR23WcD5upg2nx4MbZVWVYm6x6x3o6C4r,VAR / SOL,0,2.78970249395e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=3%,control
 2026-12-22T04:42:38Z,ENTRY,B3KL2yvxMXrUSDigqhEjuG89C7g7VENMPWXJmiAPMAU3,VAR / SOL,0,2.78486806024e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=5%,control
+2026-12-22T04:44:22Z,ENTRY,FHEj4ACU1WttabtQfKpxQg6pcZZY2SMhKqp4VK2gfytC,fyh / SOL,0,4.01526296188e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=-1%,control
+2026-12-22T04:44:22Z,ENTRY,8Cnhv5AaAP4QHvCN4tqwPR55LoK5dHPSFWLDAsyzh3ZX,ROONY / WBTC,0,7.1625816521e-06,100.0,control_no_momentum,,,308.84,score=0.00 momentum=-13%,control
+2026-12-22T04:45:46Z,ENTRY,FJ6uGm7qgq3hpMekJkFBFZEAho2NZpJpyhEAqHA7Mgzv,RCHWHS / SOL,0,1.00373193472e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=0%,control
+2026-12-22T04:45:46Z,ENTRY,C2PwgVaH66MNsx9ZUgfkVfC4XCxCqc1GbH7W5mtsgoZw,XUEQIU / SOL,0,1.26909467836e-05,100.0,research_failed,,,308.84,score=0.00 momentum=60%,mom
+2026-12-22T04:47:16Z,ENTRY,6o9TKbGjbFrtDvBV9TnxMo4jn1uAzNzYcfbeDdJrXfbR,ACS / SOL,0,1.19289477258e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=-1%,control
+2026-12-22T04:48:33Z,ENTRY,6A9RYrEZRpw3rS7xdjAuvtrcfTS3urkNfPzbmDKWH1oY,圣诞奶龙 / SOL,0,2.5356883517e-05,100.0,research_failed,,,308.84,score=0.00 momentum=82%,mom
+2026-12-22T04:48:33Z,ENTRY,5bGscVKPAddtQ1v5sVwUp53dL4rzJzeaercpa3MJEjwP,INUX / SOL,0,1.39372170856e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=0%,control
+2026-12-22T04:48:33Z,ENTRY,FAuL8wRNAKHfjgQYCxLZdEsfN1EUu7o73DPNkRHMNh7p,up / SOL,0,6.86279495079e-06,100.0,control_no_momentum,,,308.84,score=0.00 momentum=4%,control
+2026-12-22T04:50:11Z,EXIT,FPFWiqSm4oUSsUzN7KwwmbaB1ndy6Bnj5K5xs61fZdk1,STARBUCKS / SOL,0,1.09381681224e-06,100.0,rug,-99.11,-99.11,308.84,exit_bar=2026-12-22T03:49:00Z,mom
+2026-12-22T04:51:27Z,EXIT,FDv1FcoLXAv76cwodzYfm8ntQZsSdNBN2nCxi4bSxxHf,OKKG / USDT,0,1.000905435,100.0,timeout,-3.27,-3.27,308.84,exit_bar=2026-12-22T04:50:00Z,control
+2026-12-22T04:52:58Z,ENTRY,5XfKmdSQJ3919tfX5uZF6C4AjWwuXrBeUyftN3SakNrj,HYPERCAN / SOL,0,7.79631816002e-06,100.0,control_no_momentum,,,308.84,score=0.00 momentum=-22%,control
