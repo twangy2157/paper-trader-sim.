@@ -29365,3 +29365,12 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-22T01:26:56Z,ENTRY,J3M1w6BtUT9rsFvs5Y8pEKFFTMvh3uTnkhvnbPpWDkpx,MO48 / SOL,0,1.06165255451e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=0%,control
 2026-12-22T01:31:28Z,EXIT,CvFQXCTJ52bGFX97bksoBDhW6QeXQHFEpocoNachZm5L,Pilly / SOL,0,2.36375658358e-05,100.0,timeout,-3.32,-3.32,308.84,exit_bar=2026-12-22T01:30:00Z,control
 2026-12-22T01:31:28Z,ENTRY,9R8BzaLvcMcLMF7KqsUPBZTtLk7BgWUXyeGoxPck15rf,LAMP / USDC,0,5.20953026835e-06,100.0,control_no_momentum,,,308.84,score=0.00 momentum=0%,control
+2026-12-22T01:34:30Z,EXIT,TaeC49fep59wgAj2VNa3DRUvgxwiRv1VUwssrRPAeAb,CHRISTMA / SOL,0,1.94667724314e-05,100.0,timeout,-8.21,-8.21,308.84,exit_bar=2026-12-22T01:33:00Z,control
+2026-12-22T01:34:30Z,ENTRY,8gLFQEnTZZna2EjfqSCUm6wz7AUcQLxBxax6FgvTRu5G,Pilly / SOL,0,2.32281846353e-05,100.0,research_failed,,,308.84,score=0.00 momentum=140%,mom
+2026-12-22T01:36:09Z,ENTRY,BhJPuzRYFHWpa2sS5J63pTjouqkErFMECjVjmcSrtub1,bears / SOL,0,1.27917534796e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=0%,control
+2026-12-22T01:36:09Z,ENTRY,9p2nCPJNP7zDjip5kVm9nYGbJPjw1HHZpLH3T2VQHKTC,CLAWS / SOL,0,0.00112154592777,100.0,control_no_momentum,,,308.84,score=0.00 momentum=4%,control
+2026-12-22T01:37:32Z,ENTRY,8mUQBgWjmYKbToduCLrBsDoC81UP8bK3gjDyXCZDQXvc,SANTA / SOL,0,4.18039935987e-05,100.0,research_failed,,,308.84,score=0.00 momentum=56%,mom
+2026-12-22T01:37:32Z,ENTRY,G6ekgEym9wRKJC5dt4MwbrKh4paqNHYYPfRY5QjfNyWA,COFFEE / SOL,0,8.26198407957e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=0%,control
+2026-12-22T01:39:03Z,ENTRY,7bAX1tpnnEyecUYjMeAjhncdAH4SpVuDhgRFju5hm3He,Gift Box / SOL,0,1.86782115091e-05,100.0,research_failed,,,308.84,score=0.00 momentum=54%,mom
+2026-12-22T01:43:28Z,EXIT,HK4c12quH9PRu7tF8rj9xqPAEWgiyaGxR2UnRvqk5RQM,evilsanta / SOL,0,1.1466079454e-05,100.0,timeout,-7.15,-7.15,308.84,exit_bar=2026-12-22T01:41:00Z,control
+2026-12-22T01:43:28Z,ENTRY,HeVPtEqtyWQrN5X6REyvMp4MLq2G3e5TsMXARg8Lpo8k,pumpduck / SOL,0,1.35628242867e-05,100.0,research_failed,,,308.84,score=0.00 momentum=62%,mom
