@@ -29666,3 +29666,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-22T17:04:44Z,ENTRY,H9u8annszyN1KRQiRfJjo9uhqptsaQ2ynjDfQ8mk5ZnR,Grinch / SOL,0,1.01834493695e-05,100.0,research_failed,,,308.84,score=0.00 momentum=66%,mom
 2026-12-22T17:07:49Z,ENTRY,8id2eQDgFXYgdh7FF5ELS9hoSN2XUX6e9WrcRRqNWfdr,LNCH / GLDx,0,5.94108997383e-06,100.0,research_failed,,,308.84,score=0.00 momentum=38%,mom
 2026-12-22T17:11:02Z,EXIT,3UCbz3wwW9BrB1rqH1rWf4CcSczpnyh99K6E2j6KSgRg,SAVPIR / SOL,0,9.57420268887e-06,100.0,timeout,-7.96,-7.96,308.84,exit_bar=2026-12-22T17:09:00Z,control
+2026-12-22T17:15:32Z,ENTRY,H4zH6ra1EzY8Cj5y2Rn3cNig8GcGL2DAsd16iX55g2VG,TinfoilCat / SOL,0,0.0141985823461,100.0,proven_pool,,,308.84,age=157min,proven
+2026-12-22T17:17:05Z,ENTRY,BveAwaxAzceR7ecdarwU6JSGDT75MFGv6GgeyqJvFcMj,Cheese / SOL,0,5.37489534192e-05,100.0,research_failed,,,308.84,score=0.00 momentum=55%,mom
+2026-12-22T17:20:11Z,EXIT,5BvZ2XLW8ooQpwGbBWf5ysrVwATi8jgVFNr8xRAHvVjg,SOLC / SOL,0,1.85802078071e-05,100.0,tp,92.31,92.31,308.84,exit_bar=2026-12-22T16:41:00Z,mom
+2026-12-22T17:21:36Z,EXIT,9c9cQH2H4qiwjywwZsQUGbPoeHJLVcbwv9xYcVdRwLRg,CHIP LOCK / SOL,0,3.32456238866e-05,100.0,sl,-43.25,-43.25,308.84,exit_bar=2026-12-22T16:27:00Z,mom
+2026-12-22T17:23:16Z,ENTRY,8QSXc78FXHsCHPffs3YijiwM6wvVUqAg5w1tACG62iHM,Daichan / SOL,0,7.87217897202e-06,100.0,research_failed,,,308.84,score=0.00 momentum=39%,mom
