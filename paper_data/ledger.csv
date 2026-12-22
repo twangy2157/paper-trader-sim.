@@ -29583,3 +29583,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-22T14:37:27Z,ENTRY,8sCrrMX2jf1DHsvPqUfBQaKY3UsJ74sNmqHH1XJ4aZxk,美绵绵 / SOL,0,5.35900956833e-05,100.0,research_failed,,,308.84,score=0.00 momentum=10%,mom
 2026-12-22T14:39:00Z,ENTRY,HU8NYWserAZpxpNeZQ4AgarnZ3PkUCCrUZa5zndT3Y53,DeepSeek / SOL,0,1.77065870352e-05,100.0,research_failed,,,308.84,score=0.00 momentum=40%,mom
 2026-12-22T14:40:25Z,ENTRY,BUqujAyX8EuSh1zPVSJqwmfeFQ8zCPzqPohxUNQpTLKV,Classics / SOL,0,2.98879271544e-05,100.0,research_failed,,,308.84,score=0.00 momentum=111%,mom
+2026-12-22T14:42:06Z,FAILED,85w52i1D8oUmVBEahHbXk8hnXGcrHcLxcbjYezXEVZi2,CUB / SOL,0,1.84597072738e-07,0,tx_failed,-0.5,,308.84,"buy reverted, tip lost",control
+2026-12-22T14:48:02Z,ENTRY,8eJZfSThBK1mmQuTCGFKSs9RWTHkxWktE19u6TLLbp3u,KNUT / SOL,0,1.73093053875e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=0%,control
+2026-12-22T14:48:02Z,ENTRY,87Nx9nKvLGLZGAGrc1UJSzrMhkN559bw9Fvu2xk7W9nD,GRINCH / SOL,0,2.41310412075e-05,100.0,research_failed,,,308.84,score=0.00 momentum=83%,mom
+2026-12-22T14:49:28Z,ENTRY,2bM6iysttm8dpaqfapfQug4tWmA1qm43LD822nNoh9yH,Grinch / SOL,0,0.00263525663011,100.0,research_failed,,,308.84,score=0.00 momentum=60%,mom
