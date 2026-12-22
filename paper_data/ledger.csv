@@ -29362,3 +29362,6 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-22T01:16:27Z,ENTRY,G83P6hyMpQbZBzzrkYUerUHjqA7L9bcbyqfkpJ4hzeX1,RUBY / SOL,0,1.71348800172e-05,100.0,research_failed,,,308.84,score=0.00 momentum=124%,mom
 2026-12-22T01:17:58Z,ENTRY,5npWsSCeYfBYk5joJZ3PmDmGPB4HzAHzVdz2SRFdMsvo,SOLC / SOL,0,0.029613751239,100.0,control_no_momentum,,,308.84,score=0.00 momentum=0%,control
 2026-12-22T01:22:24Z,ENTRY,23qL5CUm5rnVV9TSt7hHee5n88nvctNJgYyY7rM1VVzC,ELK / SOL,0,8.73634445918e-06,100.0,control_no_momentum,,,308.84,score=0.00 momentum=0%,control
+2026-12-22T01:26:56Z,ENTRY,J3M1w6BtUT9rsFvs5Y8pEKFFTMvh3uTnkhvnbPpWDkpx,MO48 / SOL,0,1.06165255451e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=0%,control
+2026-12-22T01:31:28Z,EXIT,CvFQXCTJ52bGFX97bksoBDhW6QeXQHFEpocoNachZm5L,Pilly / SOL,0,2.36375658358e-05,100.0,timeout,-3.32,-3.32,308.84,exit_bar=2026-12-22T01:30:00Z,control
+2026-12-22T01:31:28Z,ENTRY,9R8BzaLvcMcLMF7KqsUPBZTtLk7BgWUXyeGoxPck15rf,LAMP / USDC,0,5.20953026835e-06,100.0,control_no_momentum,,,308.84,score=0.00 momentum=0%,control
