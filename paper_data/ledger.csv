@@ -30073,3 +30073,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-23T09:48:19Z,ENTRY,2vv1vMMxMb6qGet9UopBa8DDoNUhBGRhova86Ur4uRsC,Datacat / SOL,0,8.12951016098e-11,100.0,control_no_momentum,,,308.34,score=0.00 momentum=-100%,control
 2026-12-23T09:49:45Z,EXIT,ALypQ5QTxMF6ZGEEaATCEouwYQFawcXE1DzZjjHhbhXa,DOUGH / SOL,0,6.166034394e-08,100.0,rug,-100.02,-100.02,308.34,exit_bar=2026-12-23T09:48:00Z,control
 2026-12-23T09:49:45Z,ENTRY,HC1Rr2cTWQYH4rjHHSwAMdgjtADvFD6skJ2Pa4L6Xf8z,ZWM / SOL,0,1.09063725398e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
+2026-12-23T09:54:30Z,FAILED,HrmJDywVMzGuc2QSJTSXEwFYuFPrFyYqbfoLhfYXCQnj,DI / SOL,0,7.09872331103e-05,0,tx_failed,-0.5,,308.34,"buy reverted, tip lost",control
+2026-12-23T09:56:10Z,FAILED,2oBGHgitPuiXjw4sh3nv3eKfUhzRbL82PVym8iLt8VQU,TRON / USDC,0,0.0321626705712,0,tx_failed,-0.5,,308.34,"buy reverted, tip lost",control
+2026-12-23T09:57:36Z,EXIT,3kMJ6r74w11rqY4CmchWSr32BQSsxk5PkdKho6NhFaSW,SPAWN / SOL,0,2.76018800457e-05,100.0,timeout,-4.83,-4.83,308.34,exit_bar=2026-12-23T09:56:00Z,control
+2026-12-23T09:59:16Z,EXIT,3FcaTpkDj43jLatGEhhb8G5y7EgTbpGAPdUW3m8mrayJ,PONY / NVDAx,0,1.05413547524e-05,100.0,sl,-40.86,-40.86,308.34,exit_bar=2026-12-23T09:16:00Z,mom
