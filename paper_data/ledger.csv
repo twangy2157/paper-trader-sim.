@@ -29825,3 +29825,6 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-23T01:44:10Z,EXIT,HkGQ6Z5n93UcyDXdS2MU2KipXRjja34wUnffb6S1ajnJ,WLFI / WLFI,0,3.07163486251e-06,100.0,rug,-96.62,-96.62,308.84,exit_bar=2026-12-23T01:38:00Z,control
 2026-12-23T01:45:36Z,ENTRY,28KfvwtSLv69jU1J9bPZgXbq6QQRsR7gNjHcN4Lj3mNT,Unipad / SOL,0,0.000105880593988,100.0,research_failed,,,308.84,score=0.00 momentum=32%,mom
 2026-12-23T01:48:41Z,ENTRY,BkAUj99PN5p2ks3YoG87AQurBvUYg7f5eFgiR9Uu3weB,YELPE / SOL,0,2.41746785237e-05,100.0,research_failed,,,308.84,score=0.00 momentum=84%,mom
+2026-12-23T01:50:28Z,ENTRY,HvJXq3LFcSTMEr3we32hnN6ik33Yra2rrxnLoWz2KksV,dih / SOL,0,6.22364667739e-05,100.0,research_failed,,,308.84,score=0.00 momentum=15%,mom
+2026-12-23T01:52:08Z,ENTRY,EeuAxtEfVHuratBtDjJBt8d2cXmR2JTF62aTAweWmnt9,$CCOW / SOL,0,1.01208765482e-05,100.0,research_failed,,,308.84,score=0.00 momentum=79%,mom
+2026-12-23T01:58:18Z,ENTRY,DSdyc7qU3s9Bmux1rGyHtB7VEyF7EaaFRZc5AeLqf5cM,cap / SOL,0,2.29848728235e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=-9%,control
