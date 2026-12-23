@@ -29776,3 +29776,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-22T23:55:43Z,FAILED,2jiND4dXKoSRi2JtsizZRMYRmymVzxavzEm4vFXEbkCP,KISHU / SOL,0,0.000164801308201,0,tx_failed,-0.5,,308.84,"buy reverted, tip lost",mom
 2026-12-22T23:57:23Z,ENTRY,C6zEwUuZG9SMEUVpFskiSnC7Up92yJDM9g2SJPiVPkjT,ZEC / ZAT,0,803.982540086,100.0,control_no_momentum,,,308.84,score=0.00 momentum=0%,control
 2026-12-22T23:58:48Z,ENTRY,J9pge94sowv3KCSc5zcRHuGxoiYXqnQfBWLUKYPYR6A2,dih / SOL,0,4.05638220229e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=5%,control
+2026-12-23T00:00:36Z,ENTRY,7FXfh5YuGBesgJJXaVhdbStaLjuju1hA9kvNtPT5yrWm,KNOTPAD / SOL,0,0.0074800498172,100.0,control_no_momentum,,,308.84,score=0.00 momentum=0%,control
+2026-12-23T00:02:15Z,EXIT,HK6yQtv7yFLPBGtzVzEWzWXd4SKdzqkdyXk68uWQUcdu,USFF / SOL,0,0.241270394594,100.0,timeout,-1.66,-1.66,308.84,exit_bar=2026-12-23T00:01:00Z,control
+2026-12-23T00:03:41Z,ENTRY,AEth2Z67ECbCADGo1sZppqfGhCknCmJd3kPojiSZoD5i,OpenAI / SOL,0,1.69356476682e-05,100.0,research_failed,,,308.84,score=0.00 momentum=43%,mom
+2026-12-23T00:05:21Z,EXIT,HLqyoZFXEP4GPENb8iwPzcvkRcXiGq7mi5yp1JbnYUh6,mayhm / SOL,0,1.04972673376e-05,100.0,timeout,-7.61,-7.61,308.84,exit_bar=2026-12-23T00:03:00Z,control
+2026-12-23T00:08:19Z,EXIT,6d5QvkEibpXei2MRyQYtdjDwndneJoMKR8gDb4gNEeeS,KISHU / SOL,0,0.000356088629987,100.0,rug,-100.02,-100.02,308.84,exit_bar=2026-12-23T00:06:00Z,mom
