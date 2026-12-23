@@ -30152,3 +30152,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-23T13:58:21Z,EXIT,2y9voYXrKFmz9oBqYjZihZgMx1VxMXoPDm8B32gFUFpu,XDC / USDC,0,0.0320860198617,100.0,timeout,-3.35,-3.35,308.34,exit_bar=2026-12-23T12:19:00Z,control
 2026-12-23T14:05:59Z,ENTRY,6QAhBiD8o2F26vjg1s8SduTKn3HHjNfACoSje5zboppp,Commons / SOL,0,3.76457987351e-05,100.0,research_failed,,,308.34,score=0.00 momentum=186%,mom
 2026-12-23T14:09:04Z,FAILED,7u46SC1MwWGdGp55mTyxYKWze5NXDQY9So9HBFYyLSGz,20267 / SOL,0,2.15798464842e-05,0,tx_failed,-0.5,,308.34,"buy reverted, tip lost",mom
+2026-12-23T14:13:44Z,ENTRY,EwGQnFppFfbnT3mXLNpe9QYa25m15dfyEBVHrWBtgHYJ,SILBÓN / SOL,0,0.000105345619832,100.0,research_failed,,,308.34,score=0.00 momentum=129%,mom
+2026-12-23T14:15:24Z,ENTRY,BNsA3awSciPXwQXb3B6iEZ3aFKNWVj4V8qVP9JjWppxw,Parker / SOL,0,7.68387624996e-05,100.0,research_failed,,,308.34,score=0.00 momentum=226%,mom
+2026-12-23T14:20:02Z,ENTRY,D3VV1PZhjFat3kpyVixVynGr8hdBSM7DBTpHPEmjWs6X,MEOWI / SOL,0,1.67815177294e-05,100.0,research_failed,,,308.34,score=0.00 momentum=59%,mom
+2026-12-23T14:23:00Z,ENTRY,5fs1roqttnSJGbSkcWTuLfgb5JdEocHrhgW6per5YLfH,Claude AI / SOL,0,4.18272871122e-05,100.0,research_failed,,,308.34,score=0.00 momentum=35%,mom
