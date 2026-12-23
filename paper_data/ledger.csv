@@ -30261,3 +30261,12 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-23T17:25:59Z,ENTRY,6QgQaCswZ9gcHaqapQxdzfemfRnVpAw5dj2kwjFYZFvK,Parker / SOL,0,1.4808884649e-05,100.0,research_failed,,,308.34,score=0.00 momentum=39%,mom
 2026-12-23T17:25:59Z,ENTRY,9gDDvSP5YrCtZUnxxGEqgNvhjiX8KFjQb9EFPVZc4g8i,lptp / SOL,0,7.84147460672e-06,100.0,control_no_momentum,,,308.34,score=0.00 momentum=-8%,control
 2026-12-23T17:29:05Z,EXIT,EXpqujLE7cLCkXXBqeC6r571ppter9hUViU3rNNQAyb9,USFF / SOL,0,0.32284373104,100.0,timeout,-3.4,-3.4,308.34,exit_bar=2026-12-23T17:27:00Z,control
+2026-12-23T17:30:38Z,ENTRY,GGVvPAquwJHKXeWKdm8p9fps2TGnuEfexk9zuuAUyMHD,PIP / SOL,0,2.27114568527e-06,100.0,research_failed,,,308.34,score=0.00 momentum=39%,mom
+2026-12-23T17:30:38Z,ENTRY,HF5DSuMNYpVQAWQhcPWPc2zySczsrSmQCpohrCohPAkh,zorobamp / SOL,0,1.40185263074e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
+2026-12-23T17:32:18Z,ENTRY,9vDmbwbSse3bZDQFhkpr43AV5WVEQyJpZXHvHF9DShrA,HUMANSO / SOL,0,0.000117098784892,100.0,research_failed,,,308.34,score=0.00 momentum=275%,mom
+2026-12-23T17:33:44Z,ENTRY,2fG2wWMWptzqCdiQtk4JjM6Z2kG6vQfSDYjDzcMu64jC,linear / SOL,0,2.1453457872e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
+2026-12-23T17:33:44Z,FAILED,HBSUTNneSDg6ze3KLMW8Lw6JJ9CfPLBH3qp2DJApFt7k,PAL / SOL,0,1.15204070918e-05,0,tx_failed,-0.5,,308.34,"buy reverted, tip lost",mom
+2026-12-23T17:35:24Z,EXIT,98MnnPyNXEidpUQjw1Ttsc1uo2EMUZ54qqRBSRH995fP,Planet88 / SOL,0,1.71869086625e-05,100.0,timeout,-8.52,-8.52,308.34,exit_bar=2026-12-23T17:33:00Z,control
+2026-12-23T17:36:50Z,EXIT,2PE8Cx9Rj5gPRM5bXf9YhwrHoDfdyieNkTfBhc2vb2UF,meow / SOL,0,8.13970008661e-06,100.0,timeout,-11.34,-11.34,308.34,exit_bar=2026-12-23T17:33:00Z,control
+2026-12-23T17:38:30Z,EXIT,UZZVsUdeLgTSK3RCu2sSdkRZJNADLuC7TGYwWQ1gKoM,SOLQ / SOL,0,0.000151870658265,100.0,tp,-100.01,-100.01,308.34,exit_bar=2026-12-23T16:43:00Z,control
+2026-12-23T17:40:10Z,EXIT,EJmJtppoL58uHyTNRWrEQFE22HfSc8idQFCPz1dUCPDc,LIONV / SOL,0,8.66178658422e-06,100.0,timeout,-8.35,-8.35,308.34,exit_bar=2026-12-23T17:38:00Z,control
