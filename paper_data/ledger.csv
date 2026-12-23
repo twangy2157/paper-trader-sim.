@@ -30203,3 +30203,11 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-23T15:47:26Z,EXIT,7YJMNs1SWNRLXcgJ22A6qp72UvtQG6k19txqfrN86bxP,ett / SOL,0,2.21480449173e-05,100.0,timeout,-5.38,-5.38,308.34,exit_bar=2026-12-23T15:44:00Z,mom
 2026-12-23T15:48:58Z,ENTRY,HygwEDEh8coiefp5aW3gN1r5rg8brrDE4e5aSn26RPjW,Witch / SOL,0,0.000120670484071,100.0,research_failed,,,308.34,score=0.00 momentum=197%,mom
 2026-12-23T15:50:31Z,ENTRY,3fugTFXxxYjznuRwoDesrR6n1qCEiggthX9qx4zQaU3m,Qavvi / SOL,0,4.0642001861e-11,100.0,control_no_momentum,,,308.34,score=0.00 momentum=-100%,control
+2026-12-23T15:52:20Z,EXIT,9CGfVvsAa5sxQFVFb1wKfwMxcMpi7xhGefskXRUWKmvu,ALIEN / SOL,0,6.57605761308e-06,100.0,timeout,-9.93,-9.93,308.34,exit_bar=2026-12-23T15:50:00Z,control
+2026-12-23T15:53:45Z,EXIT,3oVwbTWnPybM8Q5i9kPkLsX96meqzFpMYwX1Sy1nVseo,Shoggoth / SOL,0,0.000302242445946,100.0,tp,93.32,93.32,308.34,exit_bar=2026-12-23T15:23:00Z,mom
+2026-12-23T15:53:45Z,ENTRY,Aad9DqLkujixzVLGwYQS6DS5yjj9dFVBc1md2e3TSNk9,CROCODILE / SOL,0,9.21792866123e-06,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
+2026-12-23T15:56:58Z,ENTRY,CNHD1cdbmi6cMkovfLDRfn7W8iH4zEzy7S8avvuPttFw,Milei / SOL,0,1.37215813333e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=-3%,control
+2026-12-23T15:58:31Z,EXIT,Hp8Dv7cVdmHwn7xb9CzugTRYRLJApAaVPkUcx999pLwC,wApe / SOL,0,7.84070101248e-06,100.0,timeout,-9.04,-9.04,308.34,exit_bar=2026-12-23T15:56:00Z,mom
+2026-12-23T15:58:31Z,ENTRY,88ES3HhZq74YkUQYxKssKMgWqyrMf7B5WFM19mKaWAZv,USFF / SOL,0,0.315916039449,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
+2026-12-23T16:00:04Z,ENTRY,DPXBpKhpRL3vdqDwm1r9vqBGFxETVi4oT6G484yFsEyt,CHIPS / SOL,0,2.27366848747e-06,100.0,research_failed,,,308.34,score=0.00 momentum=44%,mom
+2026-12-23T16:01:30Z,ENTRY,5Y1ki6Z7Ax56fb8RqpnqXJ7pfruAaJwHon1JxDpcTxLA,BOT / SOL,0,2.09872800544e-05,100.0,research_failed,,,308.34,score=0.00 momentum=113%,mom
