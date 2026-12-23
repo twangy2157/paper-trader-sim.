@@ -30222,3 +30222,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-23T16:18:40Z,ENTRY,Box2LyfL1utKeWNJaYA778gzPyLiqmieCcuxHX7DS5iD,USQR / SOL,0,0.00162986614171,100.0,control_no_momentum,,,308.34,score=0.00 momentum=4%,control
 2026-12-23T16:21:46Z,EXIT,DCBrfp8vW6sKaKi8SS352yAfMBsr89sJeamJv9yFHsiw,XMAS / SOL,0,6.29643348642e-05,100.0,rug,50.01,50.01,308.34,exit_bar=2026-12-23T16:20:00Z,control
 2026-12-23T16:23:19Z,EXIT,3VAP2MwMkQGNtLeqhwtCFE6Aohky7fAkyWXrBF5D9nFB,20267 / SOL,0,4.60981544164e-08,100.0,rug,-100.8,-100.8,308.34,exit_bar=2026-12-23T16:07:00Z,mom
+2026-12-23T16:24:53Z,EXIT,8Bzv5roGFjPtqyuiU926zKFwsV4RPbN4augc9yih3fcz,ORBDUC / SOL,0,7.09621183544e-06,100.0,timeout,-9.61,-9.61,308.34,exit_bar=2026-12-23T16:22:00Z,control
+2026-12-23T16:26:26Z,ENTRY,EXpqujLE7cLCkXXBqeC6r571ppter9hUViU3rNNQAyb9,USFF / SOL,0,0.323521977719,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
+2026-12-23T16:32:31Z,ENTRY,98MnnPyNXEidpUQjw1Ttsc1uo2EMUZ54qqRBSRH995fP,Planet88 / SOL,0,1.79625853623e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
+2026-12-23T16:32:31Z,ENTRY,2PE8Cx9Rj5gPRM5bXf9YhwrHoDfdyieNkTfBhc2vb2UF,meow / SOL,0,8.64489555159e-06,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
+2026-12-23T16:32:31Z,ENTRY,UZZVsUdeLgTSK3RCu2sSdkRZJNADLuC7TGYwWQ1gKoM,SOLQ / SOL,0,7.59353291323e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=10%,control
