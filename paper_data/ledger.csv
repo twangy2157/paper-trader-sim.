@@ -29809,3 +29809,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-23T01:12:48Z,ENTRY,GeyPECbuGAombX8UGuc9otMNtJuQRGchiS8SiW6vx6vS,YELPE / ZEC,0,2.33524321109e-05,100.0,research_failed,,,308.84,score=0.00 momentum=237%,mom
 2026-12-23T01:14:28Z,ENTRY,96NMW8nUuv5uobKJQQzhQsdK9NbAJdRcyEAkCS4SWgTL,PS5 / SOL,0,9.40624954207e-06,100.0,control_no_momentum,,,308.84,score=0.00 momentum=0%,control
 2026-12-23T01:14:28Z,ENTRY,85jZUPQqfRgtdbSVyrSoessCYzsSfMrt1yFLaxsy22j1,🌸 / SOL,0,6.33671082384e-05,100.0,research_failed,,,308.84,score=0.00 momentum=13%,mom
+2026-12-23T01:19:14Z,FAILED,C9ozLc2Ec5W3rCyWwG136vxQd4rTkvuDjQ4UUxCbyK3n,QBTC / SOL,0,7.28833879637e-06,0,tx_failed,-0.5,,308.84,"buy reverted, tip lost",mom
+2026-12-23T01:20:40Z,ENTRY,Y5H8WX5WUCatAAisf1vo8C8Zk32qMozXLm7anCBqgz8,Pilly / SOL,0,8.54123796975e-06,100.0,research_failed,,,308.84,score=0.00 momentum=41%,mom
+2026-12-23T01:23:45Z,ENTRY,CpXTeymbz7d5t1rvEjneL9ghf9FghEQ7J7Yxy5aE47PJ,SANTAHAT / SOL,0,1.14586124322e-05,100.0,research_failed,,,308.84,score=0.00 momentum=63%,mom
+2026-12-23T01:26:50Z,ENTRY,Gbjov7g4kjnu7AtGJyeVXKhxMExHTsSyYDqkR7PimLdE,SAPLING / SOL,0,1.31253022855e-05,100.0,research_failed,,,308.84,score=0.00 momentum=18%,mom
