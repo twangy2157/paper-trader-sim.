@@ -29995,3 +29995,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-23T07:36:02Z,ENTRY,6SxgQvtRCguzjxYVMNzA9A3HhShHYRMxcFtG982gM31e,ZEC / SOL,0,1.43574038254e-05,100.0,research_failed,,,308.34,score=0.00 momentum=28%,mom
 2026-12-23T07:37:28Z,FAILED,2vEjDc63PMCosQ6caiNg4EEAtCYTVk6b3vmd1idsVnXH,$MERRY / SOL,0,4.11303617309e-05,0,tx_failed,-0.5,,308.34,"buy reverted, tip lost",mom
 2026-12-23T07:39:01Z,FAILED,9jh4TC68wqsLhGzgRuKGh2yPvXTfM7qeZc2BgMQZhW21,LMEOW / SOL,0,1.19674801004e-06,0,tx_failed,-0.5,,308.34,"buy reverted, tip lost",proven
+2026-12-23T07:40:34Z,EXIT,HJZSk6Lk4NTFoEUV9PyLPKq4NPPru5taK7HVHMG3iVms,EVIL / SOL,0,2.62272419686e-05,100.0,timeout,-4.87,-4.87,308.34,exit_bar=2026-12-23T07:39:00Z,control
+2026-12-23T07:42:14Z,EXIT,9eLf3uCsZagyykUptZWyjDZpXtdne55QckwDWBEkDLyr,$SACHI / SOL,0,1.37386793736e-05,100.0,timeout,-6.45,-6.45,308.34,exit_bar=2026-12-23T07:41:00Z,control
+2026-12-23T07:43:40Z,ENTRY,BVBbLATPLgmgevV3LmnVEHm5eEiyxFBcZUwi96zxU1Ey,MONERO / SOL,0,315.721623069,100.0,control_no_momentum,,,308.34,score=0.00 momentum=-0%,control
+2026-12-23T07:46:45Z,FAILED,HAMCsQAmd1q9zdiAT8CHCCiqAyCJgT2p7Qd3XK63A6jT,TRENCH / SOL,0,1.9246711073e-05,0,tx_failed,-0.5,,308.34,"buy reverted, tip lost",mom
+2026-12-23T07:46:45Z,ENTRY,CmXDD4ki6Z6B74NsvRzKo3RrswiY7p88UErcAWJ4nZ93,ROBOHARM / SOL,0,7.59534564307e-05,100.0,research_failed,,,308.34,score=0.00 momentum=117%,mom
+2026-12-23T07:48:37Z,EXIT,DUwVNgKPyDb9VoGxazon1Rk1dRS5TWdbft93VkLZz8wo,Monkey / SOL,0,5.32240658069e-08,100.0,rug,-100.77,-100.77,308.34,exit_bar=2026-12-23T06:59:00Z,mom
