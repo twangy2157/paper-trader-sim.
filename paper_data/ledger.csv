@@ -30254,3 +30254,10 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-23T17:13:24Z,ENTRY,4grys7WeKHfEqUMVWkKRrp4K3m64qRCJb4NVMKMR9mf1,CASH / SOL,0,9.43052532781e-06,100.0,research_failed,,,308.34,score=0.00 momentum=49%,mom
 2026-12-23T17:14:50Z,ENTRY,FpM1esCg9mYJojZqjFAodreT3CS7mZ3FEXNsKPeHsrXb,无为 / SOL,0,8.13126084035e-05,100.0,research_failed,,,308.34,score=0.00 momentum=178%,mom
 2026-12-23T17:18:10Z,ENTRY,sbajok2BBvYgmsWFoyeEZ8HqWhRTm4Gjm8oe7xdeqU3,POH / SOL,0,5.96010080226e-05,100.0,research_failed,,,308.34,score=0.00 momentum=24%,mom
+2026-12-23T17:21:20Z,EXIT,Box2LyfL1utKeWNJaYA778gzPyLiqmieCcuxHX7DS5iD,USQR / SOL,0,0.00165302364857,100.0,timeout,-1.84,-1.84,308.34,exit_bar=2026-12-23T17:19:00Z,control
+2026-12-23T17:22:45Z,ENTRY,DRMi9sYYSn8qJkyXYNSzvxd4TymMx4jXEmNBVcLrX96h,GOD IS GOOD / SOL,0,4.10023643038e-05,100.0,research_failed,,,308.34,score=0.00 momentum=32%,mom
+2026-12-23T17:24:26Z,ENTRY,5cR2upkw6KADtZsfjpyhaPH1rsNWgf8ob5hGYWRTCi2t,purple / USDC,0,8.03292825955e-06,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
+2026-12-23T17:24:26Z,ENTRY,3VApGiNbVdhxbhwSjRDiTscUR4nM4zUUjys5Qe9q93zz,GSTOCK / SOL,0,0.000657920611334,100.0,research_failed,,,308.34,score=0.00 momentum=446%,mom
+2026-12-23T17:25:59Z,ENTRY,6QgQaCswZ9gcHaqapQxdzfemfRnVpAw5dj2kwjFYZFvK,Parker / SOL,0,1.4808884649e-05,100.0,research_failed,,,308.34,score=0.00 momentum=39%,mom
+2026-12-23T17:25:59Z,ENTRY,9gDDvSP5YrCtZUnxxGEqgNvhjiX8KFjQb9EFPVZc4g8i,lptp / SOL,0,7.84147460672e-06,100.0,control_no_momentum,,,308.34,score=0.00 momentum=-8%,control
+2026-12-23T17:29:05Z,EXIT,EXpqujLE7cLCkXXBqeC6r571ppter9hUViU3rNNQAyb9,USFF / SOL,0,0.32284373104,100.0,timeout,-3.4,-3.4,308.34,exit_bar=2026-12-23T17:27:00Z,control
