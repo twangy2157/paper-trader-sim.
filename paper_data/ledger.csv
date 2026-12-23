@@ -29941,3 +29941,6 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-23T05:56:37Z,ENTRY,3XyYJzWJpp3dHEWZ3GbjYz47X3ZAMGfkzS89C9zkoyhT,HIPPO / SOL,0,2.21795408675e-05,100.0,research_failed,,,308.84,score=0.00 momentum=301%,mom
 2026-12-23T05:58:17Z,FAILED,4KAXD3zHFMFuinbBqahCmbBu5KHQB9MmxZvPt6e9rstV,$CAT / SOL,0,6.34795880562e-06,0,tx_failed,-0.5,,308.84,"buy reverted, tip lost",control
 2026-12-23T05:59:42Z,ENTRY,3Nk4U5L1JZVvPHSSuCMMbgmBYEzj3rnbECoPPMaVCzfP,CROISSANT / SOL,0,1.61793008163e-05,100.0,control_no_momentum,,,308.84,score=0.00 momentum=0%,control
+2026-12-23T06:06:01Z,ENTRY,Fvh1gshZmjMUyzyxisRWnsRry1QAnnYiCupcdktenTgq,Trump Xmas / SOL,0,1.51232156694e-05,100.0,research_failed,,,308.84,score=0.00 momentum=46%,mom
+2026-12-23T06:07:27Z,ENTRY,6jVAuhjNbtTevzXwr73JVXcG5gLZL1dwFUE5GaJFyyRz,SYRUP / SOL,0,8.60798126071e-06,100.0,research_failed,,,308.84,score=0.00 momentum=76%,mom
+2026-12-23T06:11:58Z,FAILED,hY2pqtCLfh6knwrk2Zj4NSeTpaDu8nTNzSFYz5dUsPx,Clint / SOL,0,2.57449166482e-05,0,tx_failed,-0.5,,308.84,"buy reverted, tip lost",mom
