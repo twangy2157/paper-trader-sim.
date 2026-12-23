@@ -30325,3 +30325,5 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-23T23:00:02Z,EXIT,BxQznnsEfhstBFVRqAPy2oRKRkCmDSMEHAMi38aDcHHC,CCM / SOL,0,3.22604066498e-05,100.0,rug,-100.02,-100.02,308.34,exit_bar=2026-12-23T20:09:00Z,mom
 2026-12-23T23:01:27Z,ENTRY,8dX6LshF4Jfdo3SyEzkby85j8JDJZ56d5ZUZT7dEPv4z,SOLANA / SOL,0,0.000234593748621,100.0,research_failed,,,308.34,score=0.00 momentum=197%,mom
 2026-12-23T23:05:57Z,ENTRY,9CX8QV6bc5ya8w8bgAecMCwEfJMp3o4QCCenM5Adhkm7,Ladder / SOL,0,9.52638199112e-06,100.0,research_failed,,,308.34,score=0.00 momentum=37%,mom
+2026-12-23T23:07:38Z,ENTRY,7hctDaD3XTo9nsbEQjcTDZ7tuCT77ot9EQYqspTbbPpw,$LUCKYX / SOL,0,2.69270045937e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
+2026-12-23T23:13:48Z,ENTRY,6PnGq2LDowZbWWMLbUopqTzhzRAJn8Tk1HcbzomYEYdQ,DGAi / SOL,0,7.54260895662e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=6%,control
