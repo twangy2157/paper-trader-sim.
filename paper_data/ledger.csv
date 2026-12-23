@@ -30327,3 +30327,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-23T23:05:57Z,ENTRY,9CX8QV6bc5ya8w8bgAecMCwEfJMp3o4QCCenM5Adhkm7,Ladder / SOL,0,9.52638199112e-06,100.0,research_failed,,,308.34,score=0.00 momentum=37%,mom
 2026-12-23T23:07:38Z,ENTRY,7hctDaD3XTo9nsbEQjcTDZ7tuCT77ot9EQYqspTbbPpw,$LUCKYX / SOL,0,2.69270045937e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
 2026-12-23T23:13:48Z,ENTRY,6PnGq2LDowZbWWMLbUopqTzhzRAJn8Tk1HcbzomYEYdQ,DGAi / SOL,0,7.54260895662e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=6%,control
+2026-12-23T23:18:33Z,ENTRY,HVpTswgWDJMdq97a19etPzQ3m3eKVUoF2W8MuqXhGRG7,Elijah / SOL,0,0.000936539888706,100.0,research_failed,,,308.34,score=0.00 momentum=719%,mom
+2026-12-23T23:18:33Z,FAILED,9TDoib767y9nhi2KrjW9CjZqyMswT59MRcNn345FyAa1,ya / SOL,0,2.66764565102e-05,0,tx_failed,-0.5,,308.34,"buy reverted, tip lost",control
+2026-12-23T23:21:38Z,ENTRY,A82NAr8CR92YrZWSAoP28f2fGapheTTuyXTouaCc8Xfe,UNZIP / SOL,0,1.14237742001e-05,100.0,research_failed,,,308.34,score=0.00 momentum=76%,mom
+2026-12-23T23:24:43Z,ENTRY,7KmPRCFBGq2xCrAt3yvbUkjLj9wRDMbRGSJGgZGX1SWx,2027羊年大吉 / SOL,0,0.000423289211446,100.0,research_failed,,,308.34,score=0.00 momentum=70%,mom
+2026-12-23T23:27:48Z,ENTRY,5cbjWevo2wjgPWsxguCnQuZ7zWBVSnnp6sToL6JHtCdZ,SINGULARITY / SOL,0,2.35600130786e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=4%,control
