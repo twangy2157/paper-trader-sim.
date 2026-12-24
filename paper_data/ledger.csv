@@ -30596,3 +30596,12 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-24T09:14:30Z,ENTRY,7xRDusce4X2CAgws7MEqKxpxWkqr4SvHWndwQoL8G9cT,FTE / USDT,0,0.997677178186,100.0,control_no_momentum,,,308.34,score=0.00 momentum=-2%,control
 2026-12-24T09:14:30Z,ENTRY,BYLtRb4fgThyUzFV1rs8D8ozF6aAiAXCUUh47cPAgw1k,KANGAROO / SOL,0,1.29701892089e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
 2026-12-24T09:16:08Z,FAILED,FePFoXCv1zGejhfVwXgAMmDoy2DvJ8VEAUbVdQqdNKTw,PULBUL / SOL,0,1.06560861658e-05,0,tx_failed,-0.5,,308.34,"buy reverted, tip lost",control
+2026-12-24T09:17:39Z,ENTRY,swu15yeWxneuUF3Cg1FAnw9k3HNEYCSTTwPWpUxsxqa,MEGDOG / SOL,0,2.99570450507e-06,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
+2026-12-24T09:17:39Z,ENTRY,G99D3M4nrZW1jeWG3BMzE56fMx1zKdUT3J31Jf3epkjK,USQR / SOL,0,0.172660405932,100.0,control_no_momentum,,,308.34,score=0.00 momentum=1%,control
+2026-12-24T09:20:42Z,ENTRY,J7zgE5BAM3ThDvK9izF8a5DySARXAjfNbuQdyHRLMoyJ,NEX Ai / SOL,0,1.68822786038e-05,100.0,research_failed,,,308.34,score=0.00 momentum=92%,mom
+2026-12-24T09:20:42Z,ENTRY,9vJTgjwERneSuEFWRCJDEjabuJGsmAD8kGc13MNai9gp,QAVVI / SOL,0,1.10482063841e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=1%,control
+2026-12-24T09:20:42Z,ENTRY,G3iaN4Z413pPSVCHTJdp7YTZ4btgj6zBsJEj4noDSoja,DJ DAWG / SOL,0,2.06506366285e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=-0%,control
+2026-12-24T09:22:20Z,EXIT,6dR1keuTwLi9q5tCKuKKtsg3D1qnDzFtz293gkub4mxY,Anthropic / SOL,0,5.64996775823e-05,100.0,timeout,31.83,31.83,308.34,exit_bar=2026-12-24T09:20:00Z,control
+2026-12-24T09:23:43Z,EXIT,88x8gF3jJbgiyK86zXPCokeJqNz8oBhHfY1sC3aeGag3,BCH / USDT,0,180.291557208,100.0,rug,-10.2,-10.2,308.34,exit_bar=2026-12-24T09:20:00Z,control
+2026-12-24T09:25:22Z,EXIT,EbGPELRD6giYEGMYiqHGbSefzehz2GB2LsqBJS5pDPjp,curveball / SOL,0,4.15414732933e-05,100.0,tp,-100.01,-100.01,308.34,exit_bar=2026-12-24T08:51:00Z,mom
+2026-12-24T09:26:46Z,ENTRY,66JYYiThj697awtbzy9Jw6saz6v7AWtGS2s4Rj6pv9Fx,FSTC / SOL,0,7.15761581157e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=7%,control
