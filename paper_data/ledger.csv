@@ -30352,3 +30352,12 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-24T00:20:43Z,EXIT,HVpTswgWDJMdq97a19etPzQ3m3eKVUoF2W8MuqXhGRG7,Elijah / SOL,0,0.000930969134467,100.0,rug,-100.02,-100.02,308.34,exit_bar=2026-12-24T00:19:00Z,mom
 2026-12-24T00:20:43Z,ENTRY,Hf1WyP4vpM29hqrb2pQKwtXMv3gEz4AoQqMDQoqAxSCW,rAgency / SOL,0,1.52565118115e-05,100.0,research_failed,,,308.34,score=0.00 momentum=49%,mom
 2026-12-24T00:22:22Z,ENTRY,GweLtBEUaoXcseSdCgiU3UthRtvPv9YENQ67BharCMjM,XmasEve / SOL,0,0.000923938602062,100.0,research_failed,,,308.34,score=0.00 momentum=118%,mom
+2026-12-24T00:23:56Z,EXIT,A82NAr8CR92YrZWSAoP28f2fGapheTTuyXTouaCc8Xfe,UNZIP / SOL,0,2.33228456468e-08,100.0,rug,-100.83,-100.83,308.34,exit_bar=2026-12-23T23:38:00Z,mom
+2026-12-24T00:25:28Z,FAILED,FdN7873caVaMX4mzEYg2aSredTms4RCngQ7dQ3B8VdgA,UNZIP / SOL,0,9.98347570981e-06,0,tx_failed,-0.5,,308.34,"buy reverted, tip lost",mom
+2026-12-24T00:27:00Z,EXIT,7KmPRCFBGq2xCrAt3yvbUkjLj9wRDMbRGSJGgZGX1SWx,2027羊年大吉 / SOL,0,0.000846578422893,100.0,tp,-100.01,-100.01,308.34,exit_bar=2026-12-24T00:12:00Z,mom
+2026-12-24T00:28:26Z,ENTRY,9TcbrZL2jwkHh4htY19yJgq8EFRmjW2KHBwpfTigH3Nh,superon / SOL,0,2.19306926023e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
+2026-12-24T00:29:58Z,EXIT,5cbjWevo2wjgPWsxguCnQuZ7zWBVSnnp6sToL6JHtCdZ,SINGULARITY / SOL,0,2.33447306857e-05,100.0,timeout,-4.76,-4.76,308.34,exit_bar=2026-12-24T00:28:00Z,control
+2026-12-24T00:31:31Z,ENTRY,2BwPC6krByvhCW16KeLkKrzzsEzWM2GkqjA2aqw3CRL2,PLAY / SOL,0,0.000646613508593,100.0,research_failed,,,308.34,score=0.00 momentum=51%,mom
+2026-12-24T00:31:31Z,ENTRY,DDKhwmkhWpY2V1XKHKh3zdovxr56ak5CseCQf6Ysrfaj,LW / SOL,0,1.69427154728e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=-56%,control
+2026-12-24T00:31:31Z,ENTRY,8fthby86GdeP85pT1HuSjF2ChnAkCQr7xHcuWVWGXfLk,$HIPER / SOL,0,1.07331858645e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
+2026-12-24T00:33:44Z,ENTRY,Hu6S7uNHzaZr3EzXNs73b25f4HoTio1vgDrdd3Ubifu8,calling / SOL,0,1.52297637353e-05,100.0,research_failed,,,308.34,score=0.00 momentum=40%,mom
