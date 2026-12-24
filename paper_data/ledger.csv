@@ -30336,3 +30336,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-23T23:43:42Z,ENTRY,6xV6WZGT1UZZicQfdCWXcdBuphcmSedzB8p7nGgR1bPB,CAT / SOL,0,0.000154048808595,100.0,research_failed,,,308.34,score=0.00 momentum=141%,mom
 2026-12-23T23:46:47Z,FAILED,Bsamwrk1k3BLz22mZTPJK5R9NuvTvkPDuZaZ6TvvJjnr,rAgency / SOL,0,1.39431303613e-05,0,tx_failed,-0.5,,308.34,"buy reverted, tip lost",mom
 2026-12-23T23:48:20Z,ENTRY,58MqDRQbwBQyaMoN4aZWpqX4EKHjZLj4LjWca8M6K3Kg,bobbles / SOL,0,1.50298296661e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=-23%,control
+2026-12-23T23:51:32Z,ENTRY,GsLvA84xNigiunDJ9NJJC4bU3yFe5Kmy2VnPdRKgF3JH,SI / SOL,0,3.85219716281e-05,100.0,research_failed,,,308.34,score=0.00 momentum=71%,mom
+2026-12-23T23:53:04Z,ENTRY,6rVPKMcQUQaFkqHt9pQQdnTEYvQqbnrkSC5urMZE6zi5,BABY GIRL / SOL,0,7.38477998963e-05,100.0,research_failed,,,308.34,score=0.00 momentum=111%,mom
+2026-12-23T23:56:01Z,EXIT,HJ1ACxRTxB1LLVfFBgsuwPnMy96EFfPsJ1WEUv23bBWz,LAMB / SOL,0,1.54319578598e-05,100.0,timeout,-8.84,-8.84,308.34,exit_bar=2026-12-23T23:54:00Z,mom
+2026-12-23T23:58:59Z,FAILED,Di5CVTaFihB4CKKDEU7NMhw7TZyrZvfuifZ3TvxrLSec,CAT / SOL,0,1.37649387501e-05,0,tx_failed,-0.5,,308.34,"buy reverted, tip lost",mom
