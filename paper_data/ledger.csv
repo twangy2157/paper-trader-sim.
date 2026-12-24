@@ -30806,3 +30806,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-24T17:44:27Z,EXIT,ARaiDUswQpWHMLLowdRuDYz21K5dpip2Lw1p3QRiYnoG,SA / SOL,0,4.64158011201e-05,100.0,tp,-100.01,-100.01,308.34,exit_bar=2026-12-24T16:55:00Z,mom
 2026-12-24T17:45:58Z,ENTRY,9Rq81QqgJ4oeE4Dm464PoYEN2Z5GGt6suXMjsrPpfoHY,Elonmas / SOL,0,6.55676949386e-05,100.0,research_failed,,,308.34,score=0.00 momentum=130%,mom
 2026-12-24T17:47:29Z,ENTRY,Gdu1HgXYo3yjvKtg9Qb7yKw7tU41Gce3EE8fhDGTdpHK,Pilly / SOL,0,0.00763812627282,100.0,research_failed,,,308.34,score=0.00 momentum=76%,mom
+2026-12-24T17:51:54Z,ENTRY,AZWsrAKpJ4svFwaNA8PbRmNn5rZvQjsXKRJsafMAaDvx,SPEAKER / SOL,0,1.25063102495e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
+2026-12-24T17:53:25Z,FAILED,98f5jU2vLE8rE1DfL81TpKit9ocTgap4zTq8UkvQ9fK2,TESLA SI / SOL,0,3.65857868885e-05,0,tx_failed,-0.5,,308.34,"buy reverted, tip lost",mom
+2026-12-24T17:54:48Z,FAILED,ZJdYKy3fGi7tzMvhtqLTj1DQ6Spit7qNRqeqsWZxXLV,Xmas Cat / SOL,0,2.61534860068e-05,0,tx_failed,-0.5,,308.34,"buy reverted, tip lost",mom
+2026-12-24T17:56:26Z,EXIT,61PsbveYM5Abs3SZ811KconKxCX7A7bQL9HC8JXDyGf9,圣诞节快乐 / SOL,0,4.05367453517e-07,100.0,rug,-100.35,-100.35,308.34,exit_bar=2026-12-24T17:16:00Z,mom
+2026-12-24T17:56:26Z,ENTRY,Gd1wUMNdEsncznAUiESYN3D5V7wmKeWrNWtj8vX79uXo,vexnk / SOL,0,1.76185837149e-05,100.0,research_failed,,,308.34,score=0.00 momentum=1117%,mom
+2026-12-24T17:59:28Z,EXIT,6RNuG2Pzfr5qHA5JUzXBqLn5m2MdfKHdJLCdnrpGFKN,JESUS / SOL,0,3.37842711644e-05,100.0,sl,-42.19,-42.19,308.34,exit_bar=2026-12-24T17:03:00Z,mom
