@@ -30651,3 +30651,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-24T10:47:27Z,ENTRY,7Y2xaES9qWBts7JVPmArqoTZCksdhdKWNBrFVmVnfjuD,Democat / SOL,0,0.00389919580782,100.0,proven_pool,,,308.34,age=123min,proven
 2026-12-24T10:48:58Z,ENTRY,H14KhZYAaZsfuifcncdfh7uJxb4BE8ujUWkSBQwbCH4H,PAIR / SOL,0,2.42105791716e-05,100.0,research_failed,,,308.34,score=0.00 momentum=34%,mom
 2026-12-24T10:50:29Z,ENTRY,GdaVqbDPB4oJ7ZoHio2h9CzjoP5m39GQ5WtywWFFM5Ud,PAIR / SOL,0,4.57077022382e-05,100.0,research_failed,,,308.34,score=0.00 momentum=11%,mom
+2026-12-24T10:55:08Z,ENTRY,BqRcvdfumAbj2ywAC6yrM2KHAjWw7pduutVPMiJAebN2,CAT / SOL,0,8.5752718401e-06,100.0,control_no_momentum,,,308.34,score=0.00 momentum=-0%,control
+2026-12-24T10:58:03Z,ENTRY,9cCtfW4DKC9WSfcM1pjBwVRomGMVcj5uzB6qddpTGmN7,GPRO / SOL,0,8.48652781731e-06,100.0,research_failed,,,308.34,score=0.00 momentum=47%,mom
+2026-12-24T11:02:29Z,EXIT,GLdmJNMFKxPRGcw3iYHSAifX3s88kw7uhDKU1PgZ3qBj,GBDP / SOL,0,1.33031169316,100.0,timeout,-5.85,-5.85,308.34,exit_bar=2026-12-24T11:01:00Z,control
+2026-12-24T11:02:29Z,FAILED,DwpUoTmZDh3VwX72RdmUdyMb9PwdJr49jX7w6wG4jU3H,FCR / SOL,0,0.308349698394,0,tx_failed,-0.5,,308.34,"buy reverted, tip lost",control
