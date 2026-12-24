@@ -30694,3 +30694,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-24T14:04:15Z,ENTRY,Fb5A1aggYvh6Db6mxnnNVPQBN7eDbV71VipKFmHVpBop,GBDP / USDC,0,1.31942727929,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
 2026-12-24T14:05:39Z,ENTRY,2SiGY6g9zEauHv5YYGXvLtcuG6YzCR7YZ8jhRV8uEiz1,FCR / SOL,0,0.339488602701,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
 2026-12-24T14:08:33Z,ENTRY,2jXhbiy6wF5FjekvjWoBYy8uPDbZVd75LcPttmnYNhcQ,XMASCOIN / SOL,0,4.41838743275e-05,100.0,research_failed,,,308.34,score=0.00 momentum=100%,mom
+2026-12-24T14:11:42Z,ENTRY,CUdgZH15LKFFJGXRjPEoXZBLvqafXzmsnVRnzaAP2fNF,Honke / SOL,0,0.000425805665863,100.0,research_failed,,,308.34,score=0.00 momentum=7849%,mom
+2026-12-24T14:14:43Z,FAILED,BQ2MDt4KAePqBTr9diQeJuy785Uu69dF6AZpXJr6yHWj,TIGERV / SOL,0,7.27174461705e-06,0,tx_failed,-0.5,,308.34,"buy reverted, tip lost",control
+2026-12-24T14:14:43Z,ENTRY,B71U4eswxn1RRVMHNpAD5a87ckMZE2VSdAsLnJsg7jxK,CHFDVB / SOL,0,8.92722564219e-06,100.0,research_failed,,,308.34,score=0.00 momentum=280%,mom
+2026-12-24T14:16:21Z,EXIT,66JYYiThj697awtbzy9Jw6saz6v7AWtGS2s4Rj6pv9Fx,FSTC / SOL,0,0.000208387674447,100.0,honeypot,-101.0,-101.0,308.34,exit_bar=2026-12-24T12:48:00Z,proven
+2026-12-24T14:17:45Z,ENTRY,CgSLcr4oy6EFCrtdaxE5qezhsk8UdUttKpMXKwVwUnq5,OPENAI / SOL,0,3.56417074916e-05,100.0,research_failed,,,308.34,score=0.00 momentum=30%,mom
+2026-12-24T14:19:23Z,ENTRY,79gfndezJU2bKaU92F6RGV9TZrUaWu5h91SPHQsgMcv5,USFF / SOL,0,0.128051429786,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
