@@ -30408,3 +30408,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-24T02:08:48Z,ENTRY,4hZGTtzBhyWTWwtpHyaj4fyw5URnbNrH2GCrrn3poN99,Shibu / SOL,0,2.42453766338e-05,100.0,research_failed,,,308.34,score=0.00 momentum=33%,mom
 2026-12-24T02:10:28Z,ENTRY,CE5ugmvzTG22LFayPp1Mv4RpKgiYVt38acHB1eESd1uV,XPAY / SOL,0,5.20656059069e-05,100.0,research_failed,,,308.34,score=0.00 momentum=55%,mom
 2026-12-24T02:12:01Z,EXIT,2hPumZqEFH5HPqLnNj5Qch17LWfeEQxUjJQSwhznejLE,LCATS / SOL,0,5.86516515905e-06,100.0,honeypot,-101.0,-101.0,308.34,exit_bar=2026-12-24T02:10:00Z,control
+2026-12-24T02:13:33Z,ENTRY,5toBP3L7XP2xc9pHgz9Vx1FmMEqW9U1YEaEy1W4wAzGm,CLANKER / SOL,0,2.40493659688e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=-2%,control
+2026-12-24T02:15:13Z,ENTRY,3Gu63ujctCqgBkmr9Cyws9RLaDDqUwb6CaQ8t6U4MMU1,BRO / SOL,0,2.77129620982e-05,100.0,research_failed,,,308.34,score=0.00 momentum=52%,mom
+2026-12-24T02:16:38Z,ENTRY,64dxu1m9YhQM8D9Beb4SUrAiv394drbE8F7Kfeq7Lyx7,SpaceX / SOL,0,2.49017158821e-05,100.0,research_failed,,,308.34,score=0.00 momentum=83%,mom
+2026-12-24T02:19:43Z,ENTRY,HRXXX8XMwF1wUGBkpcNPZvTcaQ14bZkz7bNS4TgWs5th,ROCK / SOL,0,0.000122454629425,100.0,research_failed,,,308.34,score=0.00 momentum=54%,mom
+2026-12-24T02:22:48Z,EXIT,7N4TXSPtdgBBXQF5G9ndkPrP6geFghQqDqyeSBdGwN63,LIDO / SOL,0,1.30062596232e-05,100.0,timeout,-6.64,-6.64,308.34,exit_bar=2026-12-24T02:21:00Z,control
