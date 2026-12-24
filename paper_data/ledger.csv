@@ -30870,3 +30870,6 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-24T23:20:20Z,FAILED,BmKTn7oYhq76zwSGKqZJDijcA4HhfWcDTnbeAtpqxSCh,NF / SOL,0,1.52851347944e-05,0,tx_failed,-0.5,,308.34,"buy reverted, tip lost",control
 2026-12-24T23:21:46Z,ENTRY,Fkv4YRJuu4RPRZwvXT7xZUrYve1T7WJCAzW9Ani9UykY,SANTA / SOL,0,7.30979260276e-06,100.0,research_failed,,,308.34,score=0.00 momentum=21%,mom
 2026-12-24T23:21:46Z,ENTRY,DdpsgAFNDPAsghnUeUaHgmU5HvN3DzQZcLCYJBq6f8Uc,Doomscroll / SOL,0,2.59137522513e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=1%,control
+2026-12-24T23:24:52Z,ENTRY,CFfny7DVPJYgRZDPGgp6rKXGE5VLPEmNuwDte1KZ7b5c,GATEAWAY / SOL,0,1.04551650283e-05,100.0,research_failed,,,308.34,score=0.00 momentum=110%,mom
+2026-12-24T23:27:59Z,ENTRY,9bCCnoXnGFmi3mxcBFtSnKNLqHUggXAtdMjDDCrbAetj,JellyJelly / SOL,0,2.33612116668e-05,100.0,research_failed,,,308.34,score=0.00 momentum=120%,mom
+2026-12-24T23:34:04Z,ENTRY,AqXsnbDBPHsTabQRENkBo9JysJMrdvfbkrpG6cavRu53,TIKTOK / SOL,0,1.76391507682e-05,100.0,research_failed,,,308.34,score=0.00 momentum=160%,mom
