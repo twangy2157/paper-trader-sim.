@@ -30780,3 +30780,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-24T16:53:27Z,EXIT,FwNhfiPMsaChQ4ahEwfLEZFBypHbp2ko5KSXeznGijp3,TIGERV / SOL,0,1.24855076559e-05,100.0,timeout,-6.78,-6.78,308.34,exit_bar=2026-12-24T16:52:00Z,mom
 2026-12-24T16:54:58Z,ENTRY,61PsbveYM5Abs3SZ811KconKxCX7A7bQL9HC8JXDyGf9,圣诞节快乐 / SOL,0,2.05401884722e-05,100.0,research_failed,,,308.34,score=0.00 momentum=56%,mom
 2026-12-24T16:57:59Z,ENTRY,6RNuG2Pzfr5qHA5JUzXBqLn5m2MdfKHdJLCdnrpGFKN,JESUS / SOL,0,5.59236595463e-05,100.0,research_failed,,,308.34,score=0.00 momentum=200%,mom
+2026-12-24T17:01:14Z,EXIT,FSqhmWxGsNP8tJju4fmCtgbLfxvyq4iXGsTSs2oKgB5X,lumurus / SOL,0,1.38417895789e-05,100.0,timeout,-6.51,-6.51,308.34,exit_bar=2026-12-24T17:00:00Z,control
+2026-12-24T17:02:38Z,ENTRY,pUy6mqaPuLG4GwsWouqvoHTgmzybxRr2D918HRTnqjz,DOF / SOL,0,0.526973827885,100.0,proven_pool,,,308.34,age=126min,proven
+2026-12-24T17:02:38Z,ENTRY,2M5vXNSTM7M3rTVjVRfaDfFDtCLwC4dpaHxRhU2rB8Ze,att / SOL,0,1.44042635289e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=-61%,control
+2026-12-24T17:08:27Z,EXIT,3UCywuD1fVnBiQNH5yNseuSfbgbugWYcNhi9iMJAVfRh,DRISWA / SOL,0,7.69630814221e-06,100.0,timeout,-7.49,-7.49,308.34,exit_bar=2026-12-24T17:07:00Z,control
