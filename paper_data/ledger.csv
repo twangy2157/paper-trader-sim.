@@ -30605,3 +30605,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-24T09:23:43Z,EXIT,88x8gF3jJbgiyK86zXPCokeJqNz8oBhHfY1sC3aeGag3,BCH / USDT,0,180.291557208,100.0,rug,-10.2,-10.2,308.34,exit_bar=2026-12-24T09:20:00Z,control
 2026-12-24T09:25:22Z,EXIT,EbGPELRD6giYEGMYiqHGbSefzehz2GB2LsqBJS5pDPjp,curveball / SOL,0,4.15414732933e-05,100.0,tp,-100.01,-100.01,308.34,exit_bar=2026-12-24T08:51:00Z,mom
 2026-12-24T09:26:46Z,ENTRY,66JYYiThj697awtbzy9Jw6saz6v7AWtGS2s4Rj6pv9Fx,FSTC / SOL,0,7.15761581157e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=7%,control
+2026-12-24T09:28:25Z,EXIT,RRLKuSGEHNTA2KwLfavmp2REbT3EMJp53ByRewMdxGr,USQR / SOL,0,0.167977218249,100.0,rug,-96.66,-96.66,308.34,exit_bar=2026-12-24T09:26:00Z,control
+2026-12-24T09:29:56Z,EXIT,A4wLGnrGVf2ZKzt2VHw4tqpdhdK1KgsueqAivDuEG8Dz,DOUGH / SOL,0,2.45310558663e-05,100.0,rug,-1.61,-1.61,308.34,exit_bar=2026-12-24T09:26:00Z,control
+2026-12-24T09:31:29Z,ENTRY,GmkY3Fa4xDkEyzuroE6wnthEqK6Lf5rm2oQ5HeK93YiW,ECHWAV / SOL,0,2.30001509811e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
+2026-12-24T09:33:00Z,ENTRY,DL3QHdhEhiMtzh29Q5KhW86RWuJQiwJ4bZZa9Etwpjns,TESLA / SOL,0,7.64049599245e-06,100.0,research_failed,,,308.34,score=0.00 momentum=43%,mom
+2026-12-24T09:37:18Z,ENTRY,FBzfZdKFv1TUyienuJdLq5nnrBjbFHcKhEWAF8FRBQeJ,Imagine / SOL,0,1.17228463019e-05,100.0,research_failed,,,308.34,score=0.00 momentum=73%,mom
