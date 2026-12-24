@@ -30700,3 +30700,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-24T14:16:21Z,EXIT,66JYYiThj697awtbzy9Jw6saz6v7AWtGS2s4Rj6pv9Fx,FSTC / SOL,0,0.000208387674447,100.0,honeypot,-101.0,-101.0,308.34,exit_bar=2026-12-24T12:48:00Z,proven
 2026-12-24T14:17:45Z,ENTRY,CgSLcr4oy6EFCrtdaxE5qezhsk8UdUttKpMXKwVwUnq5,OPENAI / SOL,0,3.56417074916e-05,100.0,research_failed,,,308.34,score=0.00 momentum=30%,mom
 2026-12-24T14:19:23Z,ENTRY,79gfndezJU2bKaU92F6RGV9TZrUaWu5h91SPHQsgMcv5,USFF / SOL,0,0.128051429786,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
+2026-12-24T14:20:54Z,ENTRY,FTv1HKiTt51xcvSfAJTe6y6eiLiyMxb3n6vyMWFEMyPt,hoe / SOL,0,1.34331916343e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=-0%,control
+2026-12-24T14:20:54Z,ENTRY,7Vmh9zhG2nC6cmn3JJQjzvkLLwLbQCwZvyuzYZ62iiDr,BIT / SOL,0,4.60162573489e-05,100.0,research_failed,,,308.34,score=0.00 momentum=26%,mom
+2026-12-24T14:22:25Z,ENTRY,6FvYJDYgt65gPqwKtnpv7Xs74QTjp2NfMRYSpHdH2bey,GBDP / USDC,0,1.28069504749,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
+2026-12-24T14:23:56Z,ENTRY,uwyqPi8GjbA41gu6X44ae3q572zdKKp2U636wMwbgoZ,DONOR / SOL,0,2.99473003636e-05,100.0,research_failed,,,308.34,score=0.00 momentum=138%,mom
+2026-12-24T14:28:28Z,ENTRY,BsFcTbY2t4XqzKCHQLWWvHdWUzymz9BBwhEF73sZToNr,CNH / USDC,0,0.157032127164,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
+2026-12-24T14:29:59Z,ENTRY,3PYVJQEhRpYhwn39KgQVWMN9t2xXuSs8x9YXBmkSFhDq,comjak / SOL,0,3.11743697885e-08,100.0,control_no_momentum,,,308.34,score=0.00 momentum=-99%,control
