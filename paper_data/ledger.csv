@@ -30798,3 +30798,6 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-24T17:26:32Z,EXIT,8nTcbVq84wZQb89YSRMJcVWFPR1wfG43Qgd2A4XjA82C,FOXV / SOL,0,1.00237578838e-05,100.0,timeout,-9.01,-9.01,308.34,exit_bar=2026-12-24T17:22:00Z,control
 2026-12-24T17:28:03Z,EXIT,aGneWJmh7Danux3R4LA21gFVh6SgcyRrjf5Vo1PQBw9,LEAR / SOL,0,3.33700517943e-05,100.0,tp,-100.01,-100.01,308.34,exit_bar=2026-12-24T16:25:00Z,mom
 2026-12-24T17:29:26Z,ENTRY,4uRiYabUatjNXQwJebvdYrFWBtHpkjquKYzfcAjxpqNa,VIBSTA / SOL,0,2.53553983649e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=-2%,control
+2026-12-24T17:35:29Z,ENTRY,DDn6Rq9puHapLYQs29TgSVCZ7m1M34Uo1MdevKQid57o,RABBIT / SOL,0,7.10221820515e-06,100.0,control_no_momentum,,,308.34,score=0.00 momentum=-0%,control
+2026-12-24T17:35:29Z,ENTRY,Fb3zBKDFnq5RfgySpvAVepKUxC4sEpFfJyKj68z69iQL,JESUS / SOL,0,1.99909292578e-07,100.0,control_no_momentum,,,308.34,score=0.00 momentum=-99%,control
+2026-12-24T17:37:00Z,ENTRY,GA5nvJEXeY1NfkMTyG8QoUoW816b9duW4Z9VdvcQsnNN,Jesus / SOL,0,7.20264011978e-05,100.0,research_failed,,,308.34,score=0.00 momentum=1106%,mom
