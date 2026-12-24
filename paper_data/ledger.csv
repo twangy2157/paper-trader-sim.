@@ -30753,3 +30753,5 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-24T15:48:39Z,EXIT,FVPGK4SpaviHytQBScBi5dWA4sjXLSFWhTniMEfn4uQy,REWATCH / SOL,0,1.06289569185e-07,100.0,rug,-100.74,-100.74,308.34,exit_bar=2026-12-24T15:13:00Z,mom
 2026-12-24T15:51:33Z,ENTRY,FwNhfiPMsaChQ4ahEwfLEZFBypHbp2ko5KSXeznGijp3,TIGERV / SOL,0,1.27372649288e-05,100.0,research_failed,,,308.34,score=0.00 momentum=157%,mom
 2026-12-24T15:54:28Z,EXIT,3e9DBqnTXS9X3erNoVnT4JZnko8ATTBuxWeknx2Fz59J,SANTA / SOL,0,4.02276942608e-05,100.0,tp,-100.01,-100.01,308.34,exit_bar=2026-12-24T15:30:00Z,mom
+2026-12-24T15:59:08Z,ENTRY,FSqhmWxGsNP8tJju4fmCtgbLfxvyq4iXGsTSs2oKgB5X,lumurus / SOL,0,1.40998892189e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=-18%,control
+2026-12-24T16:03:26Z,EXIT,Bz265e15Ln5JHK8v5NpFbYtY6tCH1iNAGqt6xhm2zihx,Christmas / SOL,0,2.9687813094e-05,100.0,rug,-100.02,-100.02,308.34,exit_bar=2026-12-24T16:02:00Z,mom
