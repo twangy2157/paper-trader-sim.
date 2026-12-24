@@ -30515,3 +30515,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-24T06:37:38Z,ENTRY,4VGMhb6YquDhGPvBYYc8FfYmnzYtuAJ48BuYeuAP1RrT,BaBy / SOL,0,2.92239149485e-05,100.0,research_failed,,,308.34,score=0.00 momentum=74%,mom
 2026-12-24T06:43:42Z,ENTRY,8DKuxRMoHxHYiXKMMdqDRG7Hz1iCwDMZcrbaNw5dh9gy,SA / ANT,0,2.79667184174e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=5%,control
 2026-12-24T06:46:44Z,ENTRY,oLYtzHWERWfTxRAgPqRAfTCeE9AZJXaURjLMEUFP8Z1,RAT / SOL,0,1.19680930845e-05,100.0,research_failed,,,308.34,score=0.00 momentum=416%,mom
+2026-12-24T06:48:29Z,ENTRY,2RFN5nBStKJHjaHpVpZMoexaorfziq4LkwbgBczuh7FD,Scrabble / SOL,0,2.70204726028e-05,100.0,research_failed,,,308.34,score=0.00 momentum=118%,mom
+2026-12-24T06:51:24Z,ENTRY,EmKPr3MJ5m1qCuXGNn4G3gJCCwFUw5wVK7kZPMriGgrs,CHRISTMAS / SOL,0,5.1986318181e-05,100.0,research_failed,,,308.34,score=0.00 momentum=17%,mom
+2026-12-24T06:52:48Z,FAILED,2jnmBe7jijNWAcQqvmrcWDccmx3PFqedfcU9FLG7c4dh,TEC / SOL,0,5.12061279689e-05,0,tx_failed,-0.5,,308.34,"buy reverted, tip lost",mom
+2026-12-24T06:54:26Z,ENTRY,7wm6YcDKYtH4JEqRwbw4HtMHCVZuEt5S22HtSBWCmJHD,$AURA / SOL,0,1.63810525119e-05,100.0,research_failed,,,308.34,score=0.00 momentum=17%,mom
+2026-12-24T06:57:28Z,ENTRY,BaBD8nWonnjXSRomXfHsTUkWRZXAHuKd4QjCWwxdmUgj,爱 / SOL,0,2.28156694148e-05,100.0,research_failed,,,308.34,score=0.00 momentum=156%,mom
