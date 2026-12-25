@@ -31363,3 +31363,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-25T18:50:37Z,ENTRY,Eo5SJJ7rY6CtNVYX5DAExSarvMGfuW9q2WTS4qHZe7yR,2099 / SOL,0,2.35344843687e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=1%,control
 2026-12-25T18:53:42Z,ENTRY,EXWgcpohYJTgCax5r88QTWMjgzsJdDaZ3eqrMGK44sWV,JELLYBALL / SOL,1,8.16939473839e-05,100.0,research_passed,,,208.34,score=0.69 momentum=13%,mom
 2026-12-25T18:55:22Z,EXIT,2amMvLs4LtLJsDqyTdQxFGsjYuhykJ44DBHFZM5z6BxA,2027 / SOL,0,6.7028533459e-05,100.0,timeout,-7.75,-7.75,208.34,exit_bar=2026-12-25T18:54:00Z,mom
+2026-12-25T18:56:57Z,ENTRY,wobqRhrynvoSMBNXjMsQ8iCxpMnSzLBeMqYGEFYyaPJ,lock / SOL,0,3.06972209306e-05,100.0,research_failed,,,208.34,score=0.00 momentum=161%,mom
+2026-12-25T18:58:30Z,ENTRY,9BSdjRZ9gNjTuwv6NwDiiEBgStXJs372EyYWmaYNcr5e,TAPP / SOL,0,5.60445596737e-05,100.0,research_failed,,,208.34,score=0.00 momentum=32%,mom
+2026-12-25T19:00:03Z,ENTRY,FH53qwgDdjwvYbp5WMn5XRzo6vc62hoE3vS87v1q467M,BRAIN / SOL,0,2.3166659719e-05,100.0,control_no_momentum,,,208.34,score=0.00 momentum=0%,control
+2026-12-25T19:01:28Z,EXIT,8NmUixcZn9PDMMtW9We26v56iDCUMfo2anjEkDFsCQVh,TPPR / SOL,0,1.37104579846e-05,100.0,timeout,-7.8,-7.8,208.34,exit_bar=2026-12-25T19:00:00Z,mom
+2026-12-25T19:03:01Z,EXIT,8QGUUULjbxpaHegD9zihpg7DTaAD4cMaLXABpXPT6mBE,grinch / SOL,0,1.47335373256e-05,100.0,timeout,-6.51,-6.51,208.34,exit_bar=2026-12-25T19:00:00Z,mom
+2026-12-25T19:04:27Z,EXIT,CfQqZLL6AqSPsUyutwtQcWQ9gcB6M3Hiny8S7qVQGxTi,Mstrrbrs / SOL,0,1.14054542978e-05,100.0,timeout,-9.81,-9.81,208.34,exit_bar=2026-12-25T19:02:00Z,control
