@@ -30999,3 +30999,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-25T02:58:59Z,ENTRY,HxVA5aCRjTkkFS1sJyw8fYdsbRsLAZtsjqyUtMm1hAq7,alivo / SOL,0,1.11018866331e-10,100.0,control_no_momentum,,,308.34,score=0.00 momentum=-100%,control
 2026-12-25T03:00:32Z,EXIT,CHRHbkSe2oUPiG1CjfBd7DVxY24QAsmqqRtwj4x5HDAH,Zantum / ZEC,0,5.3867088047e-06,100.0,sl,-35.96,-35.96,308.34,exit_bar=2026-12-25T02:18:00Z,mom
 2026-12-25T03:00:32Z,ENTRY,FaKkuUKYFe3vU9mGanMxy9TtRTK7XU19xtj8xa42Cyky,XMAS250 / USDC,0,5.21705311245e-06,100.0,control_no_momentum,,,308.34,score=0.00 momentum=-0%,control
+2026-12-25T03:02:15Z,EXIT,3Db5BtLxTYngE5nKKafcU4cwkvisHikYrmV1y9AzaBCG,TRUMPXMAS / SOL,0,7.80565956072e-05,100.0,timeout,19.94,19.94,308.34,exit_bar=2026-12-25T03:00:00Z,control
+2026-12-25T03:03:41Z,EXIT,7fVmzdy9YP5vt2mXTrDW19VCJzA1ZvuZpQCD5E9j6phT,WOLFV / SOL,0,1.44562053912e-05,100.0,timeout,-6.28,-6.28,308.34,exit_bar=2026-12-25T03:00:00Z,control
+2026-12-25T03:03:41Z,FAILED,J3kUAXmdAXvFTZY1Hmbc58ZTykZ7RkKkkTPCcCqKf48R,Yule Cat / SOL,0,1.54334307771e-05,0,tx_failed,-0.5,,308.34,"buy reverted, tip lost",control
+2026-12-25T03:05:21Z,EXIT,CQVVSRC4AGsGZPrfHRTZFDu2Lz9KbUwnXFyu67jADz3Q,DOF / SOL,0,0.117843434979,100.0,timeout,-4.45,-4.45,308.34,exit_bar=2026-12-25T03:02:00Z,control
+2026-12-25T03:08:20Z,FAILED,CWkDoeP8JLjqehGN4pCPaxwrNXnwS6iQxJr9QxvGWfXs,XMAS / SOL,0,4.81625886873e-06,0,tx_failed,-0.5,,308.34,"buy reverted, tip lost",control
