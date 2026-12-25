@@ -31183,3 +31183,14 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-25T14:30:36Z,ENTRY,CuWuNfnuuSHxuhzQnwcyyGjB3VjSK8vwpDQHr69eHyq2,OKG / USDT,0,0.998488518118,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
 2026-12-25T14:32:16Z,ENTRY,3dT5NdRR5W5AUAEjXjuYm5F2ee5wmMp9bRUVk8MqwaCk,JELLYPAY / SOL,0,8.65778199789e-06,100.0,research_failed,,,308.34,score=0.00 momentum=17%,mom
 2026-12-25T14:32:16Z,ENTRY,5fKXfhCUqZ7iCq3ZejKEmDDr9AXVEkiVrN7h8BSUsgvX,NOODU / SOL,0,3.10554242499e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
+2026-12-25T14:35:30Z,FAILED,Fd2q6sf95bfRRBw32oLbV6HUReeTXXo212QeWBe3cnHL,Pilly / SOL,0,5.65594509349e-05,0,tx_failed,-0.5,,308.34,"buy reverted, tip lost",control
+2026-12-25T14:35:30Z,ENTRY,C54rXdBPvMqzb3wMKFesdyaqBsrPMuZBwH98PZwMAo5V,UBTC / USDC,0,1.03679578829,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
+2026-12-25T14:35:30Z,ENTRY,GqT2Q8N7yKTRwu4PB9RzesiSUo2xfkG3RPu9LZ6DhbKS,NICHE / SOL,0,8.30257331226e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=7%,control
+2026-12-25T14:37:10Z,ENTRY,3MUY49fFqnrvu9ReRqxKPoN6XbQWFn86GmSbxMosY3k8,NP to Mars / SOL,0,3.34402624643e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
+2026-12-25T14:38:35Z,ENTRY,2UnNatuXGNtrPuiM5XT5aLeLL5yjqKe4stoRqSh89GST,HOPIUM / SOL,0,7.83254165905e-06,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
+2026-12-25T14:38:35Z,ENTRY,2QNKM7yDwK5qX2p17CSpVJVzfm8VdDUwVyCMHjwj1V2f,REPL / SOL,0,2.61207371232e-05,100.0,research_failed,,,308.34,score=0.00 momentum=195%,mom
+2026-12-25T14:40:15Z,ENTRY,59hDg21dTPL7ntNoMvAGJ39DYXQ6sk1j8HDRkm1Yfs8v,JELLYPAY / SOL,0,2.76303173564e-05,100.0,research_failed,,,308.34,score=0.00 momentum=46%,mom
+2026-12-25T14:41:41Z,EXIT,GhHVdWcWHTyDEQ39aX5B834bEiSRrYJG5FJhRkjm6LmC,speedrun / SOL,0,9.43966756674e-06,100.0,timeout,-7.99,-7.99,308.34,exit_bar=2026-12-25T14:40:00Z,control
+2026-12-25T14:41:41Z,ENTRY,Bar5WWjHGFuy1kqnJdTEXrE1t43dAo9Y3YbMQTRL9tod,JELLYPAY / SOL,0,8.1051702819e-05,100.0,research_failed,,,308.34,score=0.00 momentum=68%,mom
+2026-12-25T14:43:21Z,ENTRY,8YdbcWvC3bDDBP9Y1jLBhVTjBLDds1t76D5WeWEZrZkd,Anthropic / SOL,0,4.45807151247e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=9%,control
+2026-12-25T14:43:21Z,ENTRY,EZCUUmGuX2NsHCTQo8uRS5fwKpGTf2n6DrnvzvVft2Xb,DUNE / SOL,0,1.85617267203e-05,100.0,research_failed,,,308.34,score=0.00 momentum=42%,mom
