@@ -31109,3 +31109,13 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-25T07:06:29Z,EXIT,2dgbHktDdWCpJGXQyRHiLGxDjz3m3uiD3XK4yvJxcYjD,Stellar / USDC,0,0.120001229733,100.0,timeout,-6.09,-6.09,308.34,exit_bar=2026-12-25T07:03:00Z,control
 2026-12-25T07:06:29Z,ENTRY,HpGPoRdHy5nX59oqf7AiQiBhZpLjgVDxRfbfpEwstWNr,MUSHROOM / SOL,0,8.96356610517e-06,100.0,control_no_momentum,,,308.34,score=0.00 momentum=-0%,control
 2026-12-25T07:08:00Z,ENTRY,3ECBa9pG7gzEpyvShAfVbknTDdZ8WWG9wmauqSHbvLvu,SANTA / SOL,0,2.1715082748e-08,100.0,control_no_momentum,,,308.34,score=0.00 momentum=-100%,control
+2026-12-25T07:09:32Z,ENTRY,Fb7gMPpAXib7opEZgn1YmYgYUYRZBuW7vKz1aM1kZigE,🐸小跳蛙 / SOL,0,2.0671792739e-05,100.0,research_failed,,,308.34,score=0.00 momentum=32%,mom
+2026-12-25T07:09:32Z,ENTRY,7EoVJT3kFo5odYAC1S6dVfXLdaXW7AJhxBZPF3CgaxkD,CRIMBO / SOL,0,1.68660318379e-05,100.0,research_failed,,,308.34,score=0.00 momentum=49%,mom
+2026-12-25T07:11:03Z,EXIT,27UaPayy3aEoa2vrM2fXwp3VLvArvknHLTZwpxsS7d7y,crypto / SOL,0,6.07423096831e-05,100.0,rug,-4.81,-4.81,308.34,exit_bar=2026-12-25T07:09:00Z,mom
+2026-12-25T07:12:27Z,EXIT,FixXeNTDgz3xeRK8fJAAEms1VMYHxUmu8ZxGZc7EMHu9,CHIP LOCK / SOL,0,1.24066627963e-07,100.0,rug,-100.68,-100.68,308.34,exit_bar=2026-12-25T06:18:00Z,mom
+2026-12-25T07:12:27Z,ENTRY,C1dU7RLqjh2C9Nn1wwoknTzDSCRnvfJgBju7vhZacR57,THAT / SOL,0,8.39830156805e-06,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
+2026-12-25T07:13:58Z,ENTRY,6QWwFozNbf1YYJbzfP6rRoGEnGWJbmftio6AAxuZobrr,GAZELLE / SOL,0,7.8378272738e-06,100.0,control_no_momentum,,,308.34,score=0.00 momentum=-2%,control
+2026-12-25T07:13:58Z,ENTRY,6XdSHS7c8LwVkHK3f62Y9aps5T7RgwFw6nJh6ihR5Rp,SANTA / SOL,0,7.89357911529e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=5%,control
+2026-12-25T07:15:29Z,EXIT,J6hntWH12GwZCcYkbL4s68g7TUjoUZGqmBg7zuvjSxY4,MICROAI / SOL,0,4.12848402218e-05,100.0,tp,93.31,93.31,308.34,exit_bar=2026-12-25T06:40:00Z,mom
+2026-12-25T07:15:29Z,ENTRY,FANh6hSa2spsYbJCy29mL74tJSW3PtuzBLvDxFbS2wqJ,Santa / SOL,0,2.13454487113e-05,100.0,research_failed,,,308.34,score=0.00 momentum=222%,mom
+2026-12-25T07:17:00Z,EXIT,Ch2KzcjJbD8QCcwHHJbhq2PwsshTQeAsjreACmr4KZZi,VXX / SOL,0,1.04901728847e-05,100.0,timeout,-10.17,-10.17,308.34,exit_bar=2026-12-25T07:15:00Z,mom
