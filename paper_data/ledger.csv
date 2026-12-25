@@ -31271,3 +31271,10 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-25T16:28:45Z,EXIT,2VBU2HrGJ5Ef1krFS4LDqcKrpnTA8RiHCNsuK7bZ7pu6,hacked / SOL,0,3.750271917e-05,100.0,tp,-100.01,-100.01,308.34,exit_bar=2026-12-25T15:53:00Z,mom
 2026-12-25T16:28:45Z,FAILED,D3Hkwrv3uoMxSuwZVzsSBMqcb9WRfF3F3FQwJTX6EbkZ,HELP / SOL,0,1.60166045471e-05,0,tx_failed,-0.5,,308.34,"buy reverted, tip lost",mom
 2026-12-25T16:30:25Z,EXIT,3HKRjC8ynnwiBzM6PtwFtjSQR9km3CxaFBGRUW4PZH8L,Giftmas / SOL,0,8.06903679478e-09,100.0,rug,-100.96,-100.96,308.34,exit_bar=2026-12-25T15:40:00Z,mom
+2026-12-25T16:33:38Z,ENTRY,7zT1QWeAdY6V5XbH6QjqSkQAincUtvH4HuNR3fFaeT1p,FCR / SOL,0,0.107358524318,100.0,proven_pool,,,308.34,age=141min,proven
+2026-12-25T16:33:38Z,ENTRY,9Nv4vYhwwF6YYhjC98VJkQH2syYo2owUEywq8j2wfDGw,kittylick / SOL,0,9.75300073543e-06,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
+2026-12-25T16:35:18Z,ENTRY,5DKYdJXwy1uuUBR4nQ5XnCVgCy67xMiEfj4W84HsVyZC,IQRAM / SOL,0,0.000105159124451,100.0,research_failed,,,308.34,score=0.00 momentum=100%,mom
+2026-12-25T16:36:44Z,ENTRY,2V4pDs9Bq9Hp2kmPG1NfpHnZhcqciBVrT3Z8sNhNUjNc,Fuku / SOL,0,0.000110498191335,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
+2026-12-25T16:38:23Z,ENTRY,2xnZt4PovgYgVRTcG8rGCQFBh5dpB5z68Yb3PJuLScaA,SexyS / SOL,0,2.80113811443e-05,100.0,research_failed,,,308.34,score=0.00 momentum=460%,mom
+2026-12-25T16:39:49Z,FAILED,DrYps6LyXEGUwSXCtTXFBJw1UCJHfnD8FJohQiyvKAz8,Twitter / SOL,0,9.31856455884e-05,0,tx_failed,-0.5,,308.34,"buy reverted, tip lost",mom
+2026-12-25T16:39:49Z,FAILED,5U8YdhqdQoBk8EqEtoU7xaShjZkUnY4AWVf3uQm145aY,HELP / SOL,0,60.9623601377,0,tx_failed,-0.5,,308.34,"buy reverted, tip lost",control
