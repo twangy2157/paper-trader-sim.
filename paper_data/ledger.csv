@@ -31069,3 +31069,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-25T06:00:59Z,ENTRY,xaemur14wjahzG8rGgfqfVksPzBhRZSiS83G2eTsuR2,Giftmas / SOL,0,2.91415558645e-05,100.0,research_failed,,,308.34,score=0.00 momentum=320%,mom
 2026-12-25T06:02:30Z,ENTRY,2dgbHktDdWCpJGXQyRHiLGxDjz3m3uiD3XK4yvJxcYjD,Stellar / USDC,0,0.123918353155,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
 2026-12-25T06:04:08Z,FAILED,D3eH8BsmN2pVQq9T5rmLwT81YeCcn1S42vg97o8hruP1,ULTRA / SOL,0,6.9859048252e-06,0,tx_failed,-0.5,,308.34,"buy reverted, tip lost",mom
+2026-12-25T06:05:39Z,FAILED,EhpjNoASpdCRX9ghPpPiULbSBARH2zwrL17xk8UJkpFo,lumaly / SOL,0,1.57657408864e-05,0,tx_failed,-0.5,,308.34,"buy reverted, tip lost",mom
+2026-12-25T06:07:17Z,FAILED,B39JKbNFkDkEjE5jymEZcUN1bJDfy8Fr1CUzS6MqzoC1,2027 / SOL,0,3.9149186576e-05,0,tx_failed,-0.5,,308.34,"buy reverted, tip lost",mom
+2026-12-25T06:08:41Z,ENTRY,27UaPayy3aEoa2vrM2fXwp3VLvArvknHLTZwpxsS7d7y,crypto / SOL,0,6.16536872781e-05,100.0,research_failed,,,308.34,score=0.00 momentum=44%,mom
+2026-12-25T06:10:20Z,ENTRY,FixXeNTDgz3xeRK8fJAAEms1VMYHxUmu8ZxGZc7EMHu9,CHIP LOCK / SOL,0,2.58381293209e-05,100.0,research_failed,,,308.34,score=0.00 momentum=110%,mom
+2026-12-25T06:13:21Z,ENTRY,J6hntWH12GwZCcYkbL4s68g7TUjoUZGqmBg7zuvjSxY4,MICROAI / SOL,0,2.06424201109e-05,100.0,research_failed,,,308.34,score=0.00 momentum=66%,mom
+2026-12-25T06:14:45Z,ENTRY,Ch2KzcjJbD8QCcwHHJbhq2PwsshTQeAsjreACmr4KZZi,VXX / SOL,0,1.10656932675e-05,100.0,research_failed,,,308.34,score=0.00 momentum=125%,mom
