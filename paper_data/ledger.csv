@@ -31093,3 +31093,10 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-25T06:45:20Z,EXIT,H2zNKok5yNMAPTQFSBmdZWoBsxSpHUSZeXGdmdedRVWg,three / SOL,0,9.4404804949e-06,100.0,rug,-99.38,-99.38,308.34,exit_bar=2026-12-25T05:45:00Z,proven
 2026-12-25T06:46:44Z,FAILED,21kRi1WX9qf9wYCSR5MQXMJfrDG411xWcinoq7hyaBjB,$VROOM / SOL,0,2.34146954245e-05,0,tx_failed,-0.5,,308.34,"buy reverted, tip lost",control
 2026-12-25T06:46:44Z,ENTRY,Gz7S1nFnaAijwhUUydgaCFSsUXjvNVsq9KmZWgkZrD4w,witch / SOL,0,5.65616645037e-05,100.0,research_failed,,,308.34,score=0.00 momentum=79%,mom
+2026-12-25T06:50:00Z,ENTRY,G3pR1puNv1uJdzXnwGrd8cxoyusVGRUtGKMpxTtNy1Xt,USFF / SOL,0,0.0301415910963,100.0,proven_pool,,,308.34,age=164min,proven
+2026-12-25T06:51:24Z,ENTRY,DFBQtzzFQGxJ5xfW6HEAvbXKGHpzjpHvseoo5TZ3kZLR,Christmas / SOL,0,6.04725298032e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=6%,control
+2026-12-25T06:51:24Z,ENTRY,FTfFdgux74nHKWARARd1YioktXEqepSnBq8bMKaQPC2D,ZEBRA / SOL,0,1.81676740578e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
+2026-12-25T06:54:18Z,ENTRY,2uq7j3yEtEbBZfddjUSRpjorsZ7qfAhPdrSA6XXY7cwa,CLX / SOL,0,3.19971161801e-05,100.0,research_failed,,,308.34,score=0.00 momentum=249%,mom
+2026-12-25T06:55:42Z,EXIT,H9wM7RXZEYbFHMD68hsro71zijGwyYxQ1XJ8W7ifAUUJ,2027 / SOL,0,2.03137819853e-05,100.0,rug,-100.02,-100.02,308.34,exit_bar=2026-12-25T06:54:00Z,mom
+2026-12-25T06:55:42Z,ENTRY,DyZnw91dDgjfAMHYp2BhivuXPdJdv2SLAMASeYsEwaXz,MCH / SOL,0,7.5258333727e-06,100.0,research_failed,,,308.34,score=0.00 momentum=158%,mom
+2026-12-25T06:57:21Z,EXIT,iAbqjwDtmNDfberEZHzboxtEqFjcZXZmEGh32UwvWpQ,2099 / SOL,0,4.41008130268e-05,100.0,rug,-100.02,-100.02,308.34,exit_bar=2026-12-25T06:55:00Z,control
