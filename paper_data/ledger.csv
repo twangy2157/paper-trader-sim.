@@ -31161,3 +31161,10 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-25T13:51:49Z,ENTRY,XzeQDd1rEjteNtGPk3uhk6vx9MsUwXir1628GYssdqV,JELLYT / SOL,0,2.46679478308e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
 2026-12-25T13:56:27Z,ENTRY,EmWLiUYHAxU7ide4if8rwdurtnUR3ziVLzQDJ56KCwh6,JELLYT / SOL,0,3.91296666624e-05,100.0,research_failed,,,308.34,score=0.00 momentum=67%,mom
 2026-12-25T13:58:00Z,ENTRY,EqC6Fre9PVhseTzsSaKhHMYQQ9t9NJYBakAA47PAddzF,2017 / SOL,0,1.09972273467e-05,100.0,research_failed,,,308.34,score=0.00 momentum=11%,mom
+2026-12-25T14:01:07Z,ENTRY,CysVKK24j998D3SWLy3iqdEPy3rWAs8xSK8svcmtA1YR,USFF / SOL,0,0.0359194067192,100.0,control_no_momentum,,,308.34,score=0.00 momentum=1%,control
+2026-12-25T14:01:07Z,FAILED,HTt2KPBJquMhXtxRWQv29W4xvyW6JSTdWk2ys3Sp6nGa,DCTY / SOL,0,0.0129489633158,0,tx_failed,-0.5,,308.34,"buy reverted, tip lost",control
+2026-12-25T14:02:33Z,ENTRY,4MKFbap4QBZnhjRGoqYihwLdMFazGqEXo8w1FLuPL2iA,JELLYT / SOL,0,5.59170457311e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=5%,control
+2026-12-25T14:04:05Z,ENTRY,F64Q1mji9QNmswFHyqg1V2bYvcqwX92oTi86GUtzdGev,Zcashers / SOL,0,2.2344805473e-05,100.0,research_failed,,,308.34,score=0.00 momentum=76%,mom
+2026-12-25T14:08:36Z,ENTRY,FZo65QryyJiTeMotZbLxtgH2cg1rcw5NJVWMrQQpnNmT,JELLYT / SOL,0,8.0312994767e-06,100.0,research_failed,,,308.34,score=0.00 momentum=36%,mom
+2026-12-25T14:08:36Z,ENTRY,wKSbtkTvAhQnhzckHjCB6c6HSNyTYrLtPbpr8SATv9F,Clint / SOL,0,7.27580634673e-05,100.0,research_failed,,,308.34,score=0.00 momentum=26%,mom
+2026-12-25T14:10:16Z,ENTRY,12h7WEmjmMbp2AVNwyZTPsHzX19RbCr1GsbdjZuNCMwK,TRX / SOL,0,0.640962197311,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
