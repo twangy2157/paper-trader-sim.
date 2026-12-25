@@ -31278,3 +31278,10 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-25T16:38:23Z,ENTRY,2xnZt4PovgYgVRTcG8rGCQFBh5dpB5z68Yb3PJuLScaA,SexyS / SOL,0,2.80113811443e-05,100.0,research_failed,,,308.34,score=0.00 momentum=460%,mom
 2026-12-25T16:39:49Z,FAILED,DrYps6LyXEGUwSXCtTXFBJw1UCJHfnD8FJohQiyvKAz8,Twitter / SOL,0,9.31856455884e-05,0,tx_failed,-0.5,,308.34,"buy reverted, tip lost",mom
 2026-12-25T16:39:49Z,FAILED,5U8YdhqdQoBk8EqEtoU7xaShjZkUnY4AWVf3uQm145aY,HELP / SOL,0,60.9623601377,0,tx_failed,-0.5,,308.34,"buy reverted, tip lost",control
+2026-12-25T16:46:16Z,EXIT,FnmrzQp4pb2jukAouV8JQLrjjbcgAQGYBUmnELH7hpG1,Fuku / SOL,0,0.000475158687039,100.0,rug,-100.02,-100.02,308.34,exit_bar=2026-12-25T16:44:00Z,mom
+2026-12-25T16:47:42Z,ENTRY,6hsavQ1K4YvXciYn6aA2odJfprP7idNcmZ13NsxMyDpK,TAPP / SOL,0,9.14180871304e-06,100.0,research_failed,,,308.34,score=0.00 momentum=12%,mom
+2026-12-25T16:49:22Z,EXIT,HRoXivCHVDhs7WtjhUoHHsFgUowaSpNTrKNswwKEoaDq,RID / SOL,0,1.20922747025e-05,100.0,timeout,-8.05,-8.05,308.34,exit_bar=2026-12-25T16:47:00Z,mom
+2026-12-25T16:50:48Z,ENTRY,64y1MMhURG3V9Gk6ZRmxjdd5ETGB3A2UCGjxWoxxwbC2,#TOMJERRY / SOL,0,2.07475562193e-05,100.0,research_failed,,,308.34,score=0.00 momentum=181%,mom
+2026-12-25T16:50:48Z,ENTRY,9SFxy4qhcUeh2GS1ebnJwSYwMKxAmGXKA8HCHw9wwCDg,Niggasanta / SOL,0,9.59932401975e-06,100.0,research_failed,,,308.34,score=0.00 momentum=54%,mom
+2026-12-25T16:52:28Z,ENTRY,CD1hehTZ8qBhDUqgQeKvSpC7kYcysUdCJQmhfB2DddR5,POLAR / SOL,0,1.46415665242e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
+2026-12-25T16:54:01Z,EXIT,Bhgc5z5wF1kuc1624Lf5j4t2u22rAXKD796fFu5h3Vrf,KEKIUS / SOL,0,9.86808969827e-05,100.0,rug,-100.02,-100.02,308.34,exit_bar=2026-12-25T16:52:00Z,mom
