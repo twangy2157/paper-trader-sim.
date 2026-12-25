@@ -31285,3 +31285,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-25T16:50:48Z,ENTRY,9SFxy4qhcUeh2GS1ebnJwSYwMKxAmGXKA8HCHw9wwCDg,Niggasanta / SOL,0,9.59932401975e-06,100.0,research_failed,,,308.34,score=0.00 momentum=54%,mom
 2026-12-25T16:52:28Z,ENTRY,CD1hehTZ8qBhDUqgQeKvSpC7kYcysUdCJQmhfB2DddR5,POLAR / SOL,0,1.46415665242e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
 2026-12-25T16:54:01Z,EXIT,Bhgc5z5wF1kuc1624Lf5j4t2u22rAXKD796fFu5h3Vrf,KEKIUS / SOL,0,9.86808969827e-05,100.0,rug,-100.02,-100.02,308.34,exit_bar=2026-12-25T16:52:00Z,mom
+2026-12-25T16:55:35Z,ENTRY,Bgej8mPiUyKTBUWWZXjpjJhsynkHPor2sHWQNo57sCyU,FUKU / SOL,0,1.36288204672e-10,100.0,control_no_momentum,,,308.34,score=0.00 momentum=-100%,control
+2026-12-25T16:57:14Z,ENTRY,4Q1at85oDpJQAycfnHgwD7FJvDAaU28R28uLPHwMhqCF,P27 / SOL,0,0.092672415279,100.0,proven_pool,,,308.34,age=159min,proven
+2026-12-25T17:01:45Z,ENTRY,FLtfogMSatmxXrx4F3KMuVzxWKks52rRKmqaJB4Hbc6W,GIGWOL / SOL,0,9.66385757059e-06,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
+2026-12-25T17:03:25Z,ENTRY,7KJMfJz5fw8uZnYQ1qjmAfuKYnvCRa649uS5Ga1eMJiE,SCRVAN / USDC,0,1.88670646065e-05,100.0,research_failed,,,308.34,score=0.00 momentum=28%,mom
+2026-12-25T17:04:59Z,ENTRY,GiwFMh5nGowYedHuiRew1H84KU8Ex61MnQ56jBuRdY6Y,Santa hat / SOL,0,1.9326972731e-05,100.0,research_failed,,,308.34,score=0.00 momentum=194%,mom
