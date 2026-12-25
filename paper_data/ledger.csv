@@ -31038,3 +31038,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-25T04:02:19Z,EXIT,FaKkuUKYFe3vU9mGanMxy9TtRTK7XU19xtj8xa42Cyky,XMAS250 / USDC,0,5.01908017598e-06,100.0,timeout,-10.15,-10.15,308.34,exit_bar=2026-12-25T04:01:00Z,control
 2026-12-25T04:03:45Z,ENTRY,9CEEhLKJejHfCCQknACkixQLSkftRJQWMwwafYPtKgBU,COINCHAIN / SOL,0,3.19602090785e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=0%,control
 2026-12-25T04:05:25Z,ENTRY,CQEyufqemBavTP8owhmtTuJjW2WiLvMcGfzWnZVXYquZ,LUCY / SOL,0,0.000131181972125,100.0,research_failed,,,308.34,score=0.00 momentum=191%,mom
+2026-12-25T04:08:32Z,ENTRY,81DeTnDVFguWRW5Gt66Jz6qBotwRh9kzWsWTE9F58mWZ,FCR / SOL,0,4.72612564164e-05,100.0,research_failed,,,308.34,score=0.00 momentum=13%,mom
+2026-12-25T04:10:05Z,ENTRY,J7waxsUqmeY7oYu7tHM6aoVEj2tXr1i6rWrVAp3AmLKp,Santa / SOL,0,2.46127172025e-05,100.0,research_failed,,,308.34,score=0.00 momentum=34%,mom
+2026-12-25T04:14:30Z,EXIT,J66uQSm8xrxcSSYuWmqQCTgdEny2VCqVgGv6KvRUeZyS,SANTAKEK / SOL,0,2.42089218163e-05,100.0,rug,-0.77,-0.77,308.34,exit_bar=2026-12-25T04:13:00Z,control
+2026-12-25T04:16:11Z,EXIT,3todYS17dBcmdj8Aeracqraf5sCQm4somyRaNQ8Vzh7C,Pilly / SOL,0,0.000329333887979,100.0,rug,-100.09,-100.09,308.34,exit_bar=2026-12-25T03:17:00Z,mom
