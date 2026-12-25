@@ -30986,3 +30986,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-25T02:35:45Z,ENTRY,7TTXURTp2VuVqTHc1VZfs8u71hmnMQRwB4q8JcUu7Hbm,XMASCOIN / SOL,0,7.05777266564e-05,100.0,research_failed,,,308.34,score=0.00 momentum=57%,mom
 2026-12-25T02:35:45Z,ENTRY,3j9dVUAey6nrfucDANAbxgZkYJR3WAv3PJD1AN3Rtrpi,Pilly / SOL,0,4.05064015011e-05,100.0,control_no_momentum,,,308.34,score=0.00 momentum=6%,control
 2026-12-25T02:37:19Z,FAILED,GUd6qRfVeZHbzxcUGHLSuaXpSRsvWwANoDf8FcbwsnKk,call / SOL,0,2.46914642681e-05,0,tx_failed,-0.5,,308.34,"buy reverted, tip lost",mom
+2026-12-25T02:40:33Z,ENTRY,25YCgXVUseH9vBfBWtPudfj8YkZVxuMNfMz74CusSXiN,call / SOL,0,6.55482232671e-05,100.0,research_failed,,,308.34,score=0.00 momentum=449%,mom
+2026-12-25T02:42:14Z,ENTRY,C6kiZAz6qjcPCrB55B8rysvK3KjXxKQsGpLrPVkWJtMz,Santa Musk / SOL,0,0.000108817975233,100.0,research_failed,,,308.34,score=0.00 momentum=65%,mom
+2026-12-25T02:43:40Z,ENTRY,BsGCV4C8uykzJQE57nnZigftpJWD86xSoqxcohyDpBAC,JESUS / SOL,0,2.41819939635e-05,100.0,research_failed,,,308.34,score=0.00 momentum=41%,mom
+2026-12-25T02:45:21Z,FAILED,4LRdK5DVKAMzpp3xCUH9Ek6GTUgZ2bBGdD7QeLvdhqAR,JESUS / SOL,0,1.8759376582e-05,0,tx_failed,-0.5,,308.34,"buy reverted, tip lost",mom
+2026-12-25T02:48:20Z,EXIT,EasBEvZbXN43jWsikugwDtsa1wVT9jSHhg7X5urhykdV,DOOMER / SOL,0,9.01296782571e-05,100.0,sl,-100.02,-100.02,308.34,exit_bar=2026-12-25T01:49:00Z,mom
+2026-12-25T02:49:46Z,ENTRY,5ZrdTnWypY1ZVYEoA6zGQzZqNy2VodgBnMDV4qnEscek,FLUX / SOL,0,8.02614110062e-05,100.0,research_failed,,,308.34,score=0.00 momentum=177%,mom
