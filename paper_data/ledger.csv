@@ -31522,3 +31522,14 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-26T02:41:45Z,FAILED,8StXTwtJ9SAGixY4zFhtT4kQegJ7qUMSttRABT6xoxaw,SOLC / SOL,0,3.0559045969e-05,0,tx_failed,-0.5,,269.8,"buy reverted, tip lost",mom
 2026-12-26T02:41:45Z,ENTRY,EuA8amTG5dd4k1qXz6nvjn1QYrdpbo6KAVvKZEa3a28G,WAVEWI / SOL,0,1.78850311058e-05,100.0,control_no_momentum,,,269.8,score=0.00 momentum=0%,control
 2026-12-26T02:43:24Z,ENTRY,GAPt9ia82QfKwGiokhdmPiVzJYgySvnHQrkjoNDNDvLc,mmm / SOL,0,8.85077460839e-05,100.0,research_failed,,,269.8,score=0.00 momentum=88%,mom
+2026-12-26T02:46:33Z,ENTRY,ByA2nEAKyAPzad5rUF5dCNhYjtmvYHQXcqMbGTaekiSs,KRAMPUS / SOL,0,1.13262425637e-05,100.0,control_no_momentum,,,269.8,score=0.00 momentum=0%,control
+2026-12-26T02:46:33Z,ENTRY,2qTs54Cahvyk4G8SeewMR8ZVa52EPVyw57B76EsGpDTm,ERC20 / USDC,0,1.00122235222,100.0,control_no_momentum,,,269.8,score=0.00 momentum=0%,control
+2026-12-26T02:46:33Z,ENTRY,CJHaTtvCG5M4Xz9nFFq9jzZyAgeQpqL27VL2FGvHFfqk,JELLYT / SOL,0,1.49911962553e-05,100.0,research_failed,,,269.8,score=0.00 momentum=34%,mom
+2026-12-26T02:48:12Z,ENTRY,CueU2zcMSbAecCTPaCiziyJXjCmLqGSHxH6k63xg5qCX,Punch / SOL,0,3.07725481808e-05,100.0,research_failed,,,269.8,score=0.00 momentum=41%,mom
+2026-12-26T02:49:36Z,EXIT,5GSB7Awc7VFJojVgz7YCwzoFQazo3eYiEkBLWeeVoWc5,PYON / SOL,0,1.06401394805e-05,100.0,sl,-32.81,-32.81,269.8,exit_bar=2026-12-26T01:59:00Z,mom
+2026-12-26T02:49:36Z,FAILED,Gshkn1VWepHhik8z9n3JiNcWAwFxcG6QBFeHR48sNsMn,ZECT / SOL,0,2.52752135858e-05,0,tx_failed,-0.5,,269.8,"buy reverted, tip lost",mom
+2026-12-26T02:51:15Z,EXIT,4qCWWZ4wBYcPpwFQbokgKPW2P2KES5Qdev5Xmu31xw8Y,ZECARD / SOL,0,7.39729222891e-08,100.0,sl,-100.02,-100.02,269.8,exit_bar=2026-12-26T02:09:00Z,control
+2026-12-26T02:52:39Z,EXIT,BcH7t6293AZucWx1B9kMQoXsSauJ5m2pGHYq8KDxjkTy,LaMisery / SOL,0,6.48515565446e-06,100.0,timeout,-10.18,-10.18,269.8,exit_bar=2026-12-26T02:51:00Z,control
+2026-12-26T02:52:39Z,ENTRY,3FFtRf62ARpfUewY7rCfAtajbcbWoCoMj5hwF4JJLUdg,wobbles / SOL,0,3.07423037544e-05,100.0,research_failed,,,269.8,score=0.00 momentum=161%,mom
+2026-12-26T02:54:18Z,EXIT,DuCQSkMPq3ZJUqZATDdrqs5Fjppr1zEt5MgQA75xuF5n,BADONK / Bonk,0,1.42407763956e-05,100.0,sl,-39.74,-39.74,269.8,exit_bar=2026-12-26T01:52:00Z,mom
+2026-12-26T02:55:42Z,EXIT,GnEg71jtnhkWtwumT1vH5Y3T31VbdftDLZQF4N6kgDYs,DON / SOL,0,6.68975798134e-06,100.0,timeout,-9.84,-9.84,269.8,exit_bar=2026-12-26T02:52:00Z,control
