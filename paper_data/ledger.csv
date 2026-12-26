@@ -31625,3 +31625,12 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-26T06:26:41Z,FAILED,C2JYHNoYCk2WWXraogC4mqaSnh8LuaNxC9G6XHRpJgSh,Eden / SOL,0,2.41789211964e-05,0,tx_failed,-0.5,,269.8,"buy reverted, tip lost",mom
 2026-12-26T06:29:45Z,ENTRY,2ZgTDkoqmi59hnyjtqCkZa4UnSKQWyuMWJakHmaXnJ9u,OKDT / USDT,0,1.02781093319,100.0,control_no_momentum,,,269.8,score=0.00 momentum=-0%,control
 2026-12-26T06:32:49Z,ENTRY,2bvEHcnwyn3incJBMQfxnyLcNKpdKPWkagv6AA1QKcLq,swordcat / SOL,0,3.09970443968e-05,100.0,research_failed,,,269.8,score=0.00 momentum=31%,mom
+2026-12-26T06:34:36Z,EXIT,E2rRonTMayHRQK463SrNzCnZ6XxkQCqzbrBdE3TCTpAC,HYPET / SOL,0,2.36405159664e-05,100.0,rug,-0.6,-0.6,269.8,exit_bar=2026-12-26T06:33:00Z,control
+2026-12-26T06:34:36Z,ENTRY,DhyR7CswjA6GcXtxi8NQzomHK4gPNnQRQfg2ceyvKxv3,CATSTRO / SOL,0,2.49446164352e-05,100.0,research_failed,,,269.8,score=0.00 momentum=179%,mom
+2026-12-26T06:37:40Z,ENTRY,FKk44KZTNK5XH4pLRirNPcLF97KAbeD4zZ3B3NF1VYwA,KRAUS / SOL,0,5.48654316247e-05,100.0,control_no_momentum,,,269.8,score=0.00 momentum=-0%,control
+2026-12-26T06:37:40Z,ENTRY,JB3xLVMNTAdM1sLiAmM3Ta6SxMAv21rYfhfHWjMicd2S,NBC / SOL,0,0.190625666812,100.0,control_no_momentum,,,269.8,score=0.00 momentum=-0%,control
+2026-12-26T06:39:19Z,ENTRY,HJfEfYZfCsQAZ3JoszWEHYuFFr1aUZxkimcFK63jD6oE,HIPPOTIM / SOL,0,2.21402094361e-05,100.0,research_failed,,,269.8,score=0.00 momentum=36%,mom
+2026-12-26T06:40:45Z,ENTRY,38PpWuUGAYamDstzUwf95beMQyv2jjjmuviJWijPq64m,JESUS / SOL,0,1.90620709974e-05,100.0,research_failed,,,269.8,score=0.00 momentum=169%,mom
+2026-12-26T06:40:45Z,ENTRY,EMuCFinJpQJw8TfNqZs2grXzEgEyeyzg88XePySFR4V9,FlyTrader / SOL,0,6.0619488836e-05,100.0,research_failed,,,269.8,score=0.00 momentum=74%,mom
+2026-12-26T06:42:24Z,EXIT,BPnv6SLzK1jRNLVZnJFbJs6g86j1hVizzLDGdZGN8zk7,Pilly / SOL,0,2.98739638482e-05,100.0,timeout,-4.62,-4.62,269.8,exit_bar=2026-12-26T06:41:00Z,mom
+2026-12-26T06:43:49Z,ENTRY,9R5G3oJo1aFMeqG1CzLcyUBWmLqmC5yqk5BUsbvyKmTF,Fox / SOL,0,8.27262466629e-06,100.0,control_no_momentum,,,269.8,score=0.00 momentum=0%,control
