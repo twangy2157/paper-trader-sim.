@@ -32057,3 +32057,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-26T18:01:45Z,ENTRY,GCUKEgDYpob6SdoVbrt747FvcYikvVxg2KbpktAcwdCL,YANG / SOL,0,0.000110957534208,100.0,proven_pool,,,232.07,age=125min,proven
 2026-12-26T18:01:45Z,ENTRY,4fv9WeGRFcQbbFyyp5RYB5WwoFScJUomkoDN31pxzSJg,$1 / SOL,0,2.46172673679e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=2%,control
 2026-12-26T18:03:25Z,EXIT,37hFCbGhb7pjdcMttkT7jwiZXRH3LzgLZTZkjD5op7XD,PPL / SOL,0,7.3691878758e-05,100.0,rug,-100.02,-100.02,232.07,exit_bar=2026-12-26T18:02:00Z,mom
+2026-12-26T18:08:05Z,FAILED,FNBqeUpVXKAMmjiTCLVwWq9tVMfNSPgFRN8wXGmqHdKg,LTC / SOL,0,2.99924567e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
+2026-12-26T18:09:31Z,ENTRY,5R6XR5uJ2CoQTn7kiDA9agXWyf7xh8agjJ8iaBBod65c,FRIED / SOL,0,2.06870739417e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-26T18:11:04Z,ENTRY,Cu1HYknCBbWanmc95XKmnSXRVzYDKVjEiESYYbZNDukC,Freenet / SOL,0,3.02032915314e-05,100.0,research_failed,,,232.07,score=0.00 momentum=74%,mom
+2026-12-26T18:12:31Z,EXIT,8MKkbAhRNHc3Thbr6gYRmju7h1Hj4EfZT4M7h7AknSd9,bun / SOL,0,3.00174611567e-05,100.0,timeout,-4.35,-4.35,232.07,exit_bar=2026-12-26T18:11:00Z,mom
+2026-12-26T18:12:31Z,FAILED,FYqkWZUFcVobKWhBcFkV7CuRExX8jbwGLtoPGWXXy6xW,INSTAR / SOL,0,2.99922230437e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
