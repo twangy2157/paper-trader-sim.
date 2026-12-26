@@ -31785,3 +31785,14 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-26T09:54:28Z,EXIT,3jNKLoVWs939ZjSTLAhprQFie7Fz2UmLHP4D6skzGi8q,ANSEM / SOL,0,2.9941614029e-05,100.0,timeout,-7.15,-7.15,232.07,exit_bar=2026-12-26T09:53:00Z,mom
 2026-12-26T09:57:25Z,ENTRY,WGWmCBFJomv281VGmUzoK1pUfm4pCo3VKhUcHdEXRsP,Freenet / SOL,0,5.1945592578e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=4%,control
 2026-12-26T09:58:49Z,ENTRY,J3Xp5wUyNJNKHmZWKpuJqaRE46L7NJxTKEU7NwqV7kXT,2099 / SOL,0,1.5589647165e-05,100.0,research_failed,,,232.07,score=0.00 momentum=129%,mom
+2026-12-26T10:00:36Z,ENTRY,9XsBWBnzNu9YK9RLrVjV7Vuy8JXWCQvy82BKepyrFjvb,JELLYT / SOL,0,0.00740312055357,100.0,research_failed,,,232.07,score=0.00 momentum=45%,mom
+2026-12-26T10:00:36Z,ENTRY,HKeADeMh6SZLZaS5CgtnHXdsMSkPmAGtK4Fjn1bGTT5Q,DROOVIK / SOL,0,1.35850629026e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-0%,control
+2026-12-26T10:02:16Z,EXIT,3Pbdf8Qb5QrYvsxW54T6NYNSayeDgQjMxURiAHqDeP2D,VAR / SOL,0,3.2737471912e-05,100.0,timeout,5.0,5.0,232.07,exit_bar=2026-12-26T10:01:00Z,control
+2026-12-26T10:02:16Z,ENTRY,Cwgxvq1HwYYpsshfmBhyNfZY76wAVCB36GCyghT1TPKW,COINGEN / SOL,0,1.27527072377e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=1%,control
+2026-12-26T10:03:41Z,ENTRY,87UnqccMhPv6pWDa27pFyr9SemtJ5A5gCALCsdGqCDA3,FREENET / SOL,0,1.53266961358e-05,100.0,research_failed,,,232.07,score=0.00 momentum=48%,mom
+2026-12-26T10:03:41Z,ENTRY,CzF1NefjJ7xz4LA5SXCGN34Ba9JPwMGsfCEeVTc2mSLp,LIBRE / SOL,0,1.45232444738e-05,100.0,research_failed,,,232.07,score=0.00 momentum=153%,mom
+2026-12-26T10:06:45Z,ENTRY,EUczA48p7RNs5UNQNAvQZCGGgAJ1HVF9fZpu3Hb8bwCk,AKITA / SOL,0,7.38726815873e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-26T10:06:45Z,FAILED,92JpJLysL4TmodgJiTvfxRYXfeNDAMTYmq9JSUE8W3EN,SOLC / SOL,0,2.53356188856e-09,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",control
+2026-12-26T10:08:24Z,ENTRY,DzLvpbt8gbNffFEd3L7swcHbHQ14PKhw7Y5iRQxTMydQ,Freenet / SOL,0,4.73997492834e-05,100.0,research_failed,,,232.07,score=0.00 momentum=18%,mom
+2026-12-26T10:09:48Z,ENTRY,5Cbj6f6sYsqmCDLnFkV4bwzBVEuC5SP5KjJ4VDG984J5,OTTER / SOL,0,1.18737668497e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-26T10:09:48Z,FAILED,GqbZnUaFeqNXv36ffpANH8CKxCfnjV7y9LWG8fPCQeRA,Buttcoin / SOL,0,2.982343833e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
