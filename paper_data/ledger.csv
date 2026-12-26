@@ -31868,3 +31868,10 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-26T13:26:50Z,EXIT,FJ8m6hfiMzmg6PQjPupMbtbJ9PqmPvFTR2Em5j9oo5sc,小跳蛙 / SOL,0,9.64112482618e-05,100.0,timeout,-6.37,-6.37,232.07,exit_bar=2026-12-26T13:25:00Z,proven
 2026-12-26T13:28:31Z,ENTRY,8nz8aSgEZGKkguhvFaGYt26odZSCVfYNFcW75ALAdxFN,Dexfreener / SOL,0,2.5128688261e-05,100.0,research_failed,,,232.07,score=0.00 momentum=45%,mom
 2026-12-26T13:28:31Z,ENTRY,AXt6rfEDaxHnCGRv5DxNYmZH6WAjTgsF6YVCq112Qxh8,SOLC / SOL,0,1.83394152254e-05,100.0,research_failed,,,232.07,score=0.00 momentum=45%,mom
+2026-12-26T13:30:18Z,EXIT,8ePDcwEkzmbLF9q3pPmsE6PaPyQEnM7UeNb2CCGP9eAF,DUET / SOL,0,0.000177004073455,100.0,tp,-100.01,-100.01,232.07,exit_bar=2026-12-26T11:20:00Z,proven
+2026-12-26T13:31:44Z,ENTRY,8Ar9XLS9ibZzgS7ECHbi66m444XZjM9YMr8HVYwyR7rc,USFF / SOL,0,0.0015726091635,100.0,research_failed,,,232.07,score=0.00 momentum=150%,mom
+2026-12-26T13:34:50Z,ENTRY,BrYTCZ77BGkqyBDLADLpojstbunUWaTRHjc1BoVLHL1R,Freenet / SOL,0,1.60682842708e-05,100.0,research_failed,,,232.07,score=0.00 momentum=164%,mom
+2026-12-26T13:36:31Z,ENTRY,8n5vCvcZQFpiY8zeSxGe4E6ssGGSyZe2HouXdG4qKFbc,TAPP / SOL,0,2.48004667527e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=3%,control
+2026-12-26T13:36:31Z,ENTRY,AJfgxBhcEy8fnCvpLe9VaPbLjr5X9wgiybXWxeuMQCiz,USOV / SOL,0,1.99278338843e-05,100.0,research_failed,,,232.07,score=0.00 momentum=48%,mom
+2026-12-26T13:38:11Z,ENTRY,3DoZH9SehmSfdhpdTnZQaHW4sUesuSBrzGgpGsMLbqPA,Freenet / SOL,0,6.03761704643e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-0%,control
+2026-12-26T13:39:37Z,ENTRY,DGHyiPGAYPMpYAAgsoUe6iAHU5B51p7rXvZTQGjuoRXw,TESLA / SOL,0,0.00409734296732,100.0,research_failed,,,232.07,score=0.00 momentum=26%,mom
