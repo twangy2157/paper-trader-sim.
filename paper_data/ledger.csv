@@ -31573,3 +31573,12 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-26T03:55:45Z,ENTRY,3G8tzcd5J3tMX5tCRPXXscRpjSLS3JNSs42onCjgoS4r,JELLYT / SOL,0,1.64662042459e-05,100.0,research_failed,,,269.8,score=0.00 momentum=137%,mom
 2026-12-26T03:58:56Z,ENTRY,FgirYn5LaUDCwpGLNJrTEuuLSy5A7GiLHyc6JSW9aSCg,goaty / USDC,0,6.76515224754e-06,100.0,control_no_momentum,,,269.8,score=0.00 momentum=0%,control
 2026-12-26T03:58:56Z,ENTRY,7zS8qBnAhZgCXzWx9rqB7tCWXPWSsbeumX9YtxaQF11N,JAMES / SOL,0,0.000108861100531,100.0,research_failed,,,269.8,score=0.00 momentum=139%,mom
+2026-12-26T04:00:35Z,FAILED,2j9nbqH6fucZphhjbvX5MhHrq2f4R73sXpmXhf7peHUc,UGR / SOL,0,0.00725559152233,0,tx_failed,-0.5,,269.8,"buy reverted, tip lost",control
+2026-12-26T04:02:13Z,ENTRY,7JFadQ3V8bznY1GjomDNpaX8xjkuP4EjMupmfy2mAxXp,WMM / SOL,0,3.86680984488e-05,100.0,control_no_momentum,,,269.8,score=0.00 momentum=3%,control
+2026-12-26T04:03:37Z,EXIT,D48ZgfDsojVKtK2W7LWCbRWRebPAmsyfogZCaB53n1Zs,ELONMAS / SOL,0,1.15302792658e-06,100.0,rug,-99.06,-99.06,269.8,exit_bar=2026-12-26T03:10:00Z,mom
+2026-12-26T04:05:15Z,EXIT,FeRyQAYDNeZuZEXMXNaK2As5SifJfWmLHKUy1ZrZRM9o,APED / SOL,0,6.49552046126e-10,100.0,timeout,-3.09,-3.09,269.8,exit_bar=2026-12-26T04:02:00Z,control
+2026-12-26T04:06:40Z,EXIT,DPgMC8DSmZoLSbyoi3m8mgUP6ddZ8Jq47Gr182A4vH3X,GNB / SOL,0,1.0650587849e-05,100.0,timeout,-7.46,-7.46,269.8,exit_bar=2026-12-26T04:05:00Z,mom
+2026-12-26T04:06:40Z,ENTRY,3Tg56w1z2a3moEeUNT7xYqZuKsaoqGSN8WWqzSdyftqa,FCR / SOL,0,0.434495855358,100.0,control_no_momentum,,,269.8,score=0.00 momentum=-0%,control
+2026-12-26T04:09:42Z,ENTRY,DAsHn6V8736NwP61GodLXsFJoJtfshAXRzRQtXUEqUMp,Coin / SOL,0,8.65471044307e-06,100.0,research_failed,,,269.8,score=0.00 momentum=46%,mom
+2026-12-26T04:09:42Z,ENTRY,AqSC7RUohC5W5hKrkVNQbiJ92RamZSj4rrGTkHWaEMDy,TROLL / SOL,0,1.5870326624e-05,100.0,control_no_momentum,,,269.8,score=0.00 momentum=0%,control
+2026-12-26T04:09:42Z,FAILED,3hkqJkd9H9TQRMsKMb1BzQZFXtkZDXhM4eJGMHe54jLG,CATCASH / SOL,0,7.0469763762e-05,0,tx_failed,-0.5,,269.8,"buy reverted, tip lost",control
