@@ -31881,3 +31881,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-26T13:47:37Z,ENTRY,Gv5hgGQ6HZakRP83tbycCf9hQq7EqN3tcrrSAVJ6EF3c,DEXDATA / SOL,0,5.90460698897e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=6%,control
 2026-12-26T13:50:43Z,ENTRY,G2sidGKr5MLjE1kvvqsjZQMnp2mYQUwp4MU1EyL8E4TG,UGR / SOL,0,5.97445772403e-05,100.0,research_failed,,,232.07,score=0.00 momentum=38%,mom
 2026-12-26T13:50:43Z,ENTRY,AQsGG9eiyVvoLSdVNMBpJejixw8ipErNq7NMDFgsYcwH,IF / SOL,0,0.000154810921489,100.0,research_failed,,,232.07,score=0.00 momentum=106%,mom
+2026-12-26T13:52:32Z,EXIT,E1eNT1nma98nNqSTC5UDbgc7hM21QH8HE5kGtzx54N1M,VAR / SOL,0,4.54966507395e-05,100.0,timeout,22.9,22.9,232.07,exit_bar=2026-12-26T13:50:00Z,proven
+2026-12-26T13:55:31Z,ENTRY,Ghr5BVJnxPhRFFn93737J59epToU4uhRUZeVYx5xedmq,SHEEP / SOL,0,2.83861301763e-05,100.0,research_failed,,,232.07,score=0.00 momentum=91%,mom
+2026-12-26T13:57:11Z,ENTRY,84h8oL1ea8rTj6PL7V4Eqc3JWLVFjY1QjiNAW143wKny,diamonds / USDC,0,9.7590227103e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-0%,control
+2026-12-26T13:58:37Z,ENTRY,4hvDhGfpdxQEz1wtwtJ56iauuasoW8wQQHPoZVdx6rJm,TIBARIUX / SOL,0,1.38739589129e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-26T14:00:17Z,ENTRY,AdwaHnQNcDyDScGGJ7Tah9bMwRFoCSAFHkTJ7JyynEga,GTFS / SOL,0,0.192354515277,100.0,proven_pool,,,232.07,age=189min,proven
