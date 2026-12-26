@@ -31621,3 +31621,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-26T06:19:00Z,ENTRY,ENtNgYj9ambtzLhEh2XsqYzqJdSCwEw66sqoGgedYZWo,GOLDENVI / SOL,0,1.1214692487e-05,100.0,control_no_momentum,,,269.8,score=0.00 momentum=0%,control
 2026-12-26T06:21:50Z,ENTRY,2qo53CVRAGz2ZQkgY78FHNitURpBg1rwMcQYkPhuxfNy,HELP / SOL,0,0.000165602480281,100.0,proven_pool,,,269.8,age=166min,proven
 2026-12-26T06:21:50Z,ENTRY,2EhZKkRC6ab1XnAW27KCMr3PEiNkkLttup6n7L1F7nRN,CATE / SOL,0,2.58152639601e-05,100.0,research_failed,,,269.8,score=0.00 momentum=301%,mom
+2026-12-26T06:23:37Z,ENTRY,7URFFZuv3kWmLpyva5afrfPq7cF3oiJQf1nsKdSUJoi2,FlyTrader / SOL,0,3.01249049897e-05,100.0,research_failed,,,269.8,score=0.00 momentum=91%,mom
+2026-12-26T06:26:41Z,FAILED,C2JYHNoYCk2WWXraogC4mqaSnh8LuaNxC9G6XHRpJgSh,Eden / SOL,0,2.41789211964e-05,0,tx_failed,-0.5,,269.8,"buy reverted, tip lost",mom
+2026-12-26T06:29:45Z,ENTRY,2ZgTDkoqmi59hnyjtqCkZa4UnSKQWyuMWJakHmaXnJ9u,OKDT / USDT,0,1.02781093319,100.0,control_no_momentum,,,269.8,score=0.00 momentum=-0%,control
+2026-12-26T06:32:49Z,ENTRY,2bvEHcnwyn3incJBMQfxnyLcNKpdKPWkagv6AA1QKcLq,swordcat / SOL,0,3.09970443968e-05,100.0,research_failed,,,269.8,score=0.00 momentum=31%,mom
