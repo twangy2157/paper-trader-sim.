@@ -31981,3 +31981,13 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-26T16:23:37Z,ENTRY,GbG87Q5Rcm7KoJ4NMLo1a3Yt5BLHR1Bu1c2hGrTfEmFz,HOS / SOL,0,3.01529572541e-05,100.0,research_failed,,,232.07,score=0.00 momentum=73%,mom
 2026-12-26T16:23:37Z,ENTRY,DeSFZG4UgpdhnJVy37LknHTXuUxtn9GX14DUQjuyy7v4,Aliens / SOL,0,3.01524862619e-05,100.0,research_failed,,,232.07,score=0.00 momentum=73%,mom
 2026-12-26T16:25:17Z,EXIT,BrmNSSy6tCHoBrVLdjDsbU2PBePEEJNKz4VTfeqJzk6g,KYIV / SOL,0,0.000121386271456,100.0,tp,-100.01,-100.01,232.07,exit_bar=2026-12-26T16:12:00Z,mom
+2026-12-26T16:26:51Z,FAILED,BCeMfp73rBnShDrhV8C1zGvZsYCqMA1CP8pCxkKrGLaK,Freenet / SOL,0,8.56564814178e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",proven
+2026-12-26T16:26:51Z,ENTRY,W29rjKUF1fXRBhypzASUXWoDAUNKz3e84E9sVKe7tRp,disastra / SOL,0,3.10777049027e-05,100.0,research_failed,,,232.07,score=0.00 momentum=91%,mom
+2026-12-26T16:28:32Z,EXIT,8Hc9F9ZzbHF6UocjakxSBWJUMCHCtqgdZouNYdTg7ZMn,SolZ / SOL,0,0.000630410869975,100.0,timeout,-1.25,-1.25,232.07,exit_bar=2026-12-26T16:26:00Z,mom
+2026-12-26T16:28:32Z,ENTRY,7k1a1E4rhfca8erFDLUmua45qMkTQPicnW9Aioi7tmrm,NMISBAH / SOL,0,2.31627068114e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-26T16:30:05Z,EXIT,HCdZkNu9UYP2g4mmjq1qLhWQbr9eQYZ7urknip1NSEkk,DRAX GHOUL / SOL,0,1.73123561718e-05,100.0,timeout,-8.5,-8.5,232.07,exit_bar=2026-12-26T16:27:00Z,mom
+2026-12-26T16:31:31Z,ENTRY,75g8ktoLfbVoNncCzwLYATu2pzxR7E4LdjMyaeMKuFgq,CATE / SOL,0,3.10439765218e-05,100.0,research_failed,,,232.07,score=0.00 momentum=42%,mom
+2026-12-26T16:31:31Z,ENTRY,CrE1nbSQRouhzrQqtSkmyNKVkhWSwv3gVpN8y8xeyUyE,DEXDATA / SOL,0,3.10439855732e-05,100.0,research_failed,,,232.07,score=0.00 momentum=332%,mom
+2026-12-26T16:33:05Z,ENTRY,G2Rkf5g2cYbWRqiedRQcygxbfTT36FEDqPj1HdqXBsMb,FOXV / SOL,0,9.87083730559e-06,100.0,research_failed,,,232.07,score=0.00 momentum=17%,mom
+2026-12-26T16:34:31Z,ENTRY,4GBaECfW2YrMsCWAEC6qw8hsL9XXGJzCEaoXGKZqjCJ3,INSTAR / SOL,0,3.02082541611e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=10%,control
+2026-12-26T16:34:31Z,ENTRY,5fZN7GLw3KM5oBMoZJu3fS8FSRcV82bAUPbjTWhZsWfT,Pyon / SOL,0,3.02082700098e-05,100.0,research_failed,,,232.07,score=0.00 momentum=16%,mom
