@@ -32093,3 +32093,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-26T22:13:28Z,ENTRY,BVEQ8B8jR5kKgw6WX7CSxH6it1NqeKJx3z2NVdrKgUFQ,量子猫 / SOL,0,2.11878882155e-05,100.0,research_failed,,,232.07,score=0.00 momentum=63%,mom
 2026-12-26T22:16:27Z,ENTRY,6HoYCykJwYRoUgEzyMJotKFDovuFzhPjBkVJ2GGo39AR,TAPP / SOL,0,2.46438595228e-05,100.0,research_failed,,,232.07,score=0.00 momentum=235%,mom
 2026-12-26T22:19:25Z,ENTRY,DcpeojBbCBLxKrwayrkpccfiRNH8KD6p6gRn4bxxtscA,FLY / SOL,0,5.52049689064e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=9%,control
+2026-12-26T22:22:31Z,ENTRY,EpdpXfvgpVjqZSPGFFJ4KKzNVitnguSCc9GsefVRxZYU,USA / SOL,0,5.46226136673e-05,100.0,research_failed,,,232.07,score=0.00 momentum=12%,mom
+2026-12-26T22:22:31Z,ENTRY,H9YafNRhqnL6AbmhmhaPEZNL9XF4k5LPzDnPL3u1JCN1,ZENOCOIN / SOL,0,3.85492725535e-05,100.0,research_failed,,,232.07,score=0.00 momentum=20%,mom
+2026-12-26T22:25:36Z,ENTRY,BcMU55QW4XBpBWgtscWgWnLw5NqXFWkrZKwgpyZYmuMU,NOPE / SOL,0,1.40687831706e-05,100.0,research_failed,,,232.07,score=0.00 momentum=51%,mom
+2026-12-26T22:28:42Z,ENTRY,BwCQYMo2PXzTuhtPopwEJeQUrwxc7BFyaCAsVALuysGq,Hako / SOL,0,4.29845379073e-05,100.0,research_failed,,,232.07,score=0.00 momentum=58%,mom
+2026-12-26T22:28:42Z,FAILED,6vEPRg2Qfb87dqRyBr4dGKadiCd3HAD6652bhBWifFrq,TMP / SOL,0,1.58411241943e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
