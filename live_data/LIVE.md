@@ -2,7 +2,7 @@
 
 SIMULATION ONLY. Fixed rules, 0.30% round-trip costs, hourly bars.
 
-Live since 2026-11-02 03:00 UTC. Updated 2026-12-26 16:00 UTC.
+Live since 2026-11-02 03:00 UTC. Updated 2026-12-26 20:00 UTC.
 
 | rule | closed | win | avg | open now |
 |---|---|---|---|---|
@@ -16,10 +16,10 @@ Open positions (marked at the last closed hour):
 |---|---|---|---|
 | PEPE | momentum | 2026-12-17 02:00 | 2.6% |
 | BONK | momentum | 2026-12-17 15:00 | 0.2% |
-| DOGE | momentum | 2026-12-17 18:00 | 3.2% |
-| DOGE | trend | 2026-12-18 23:00 | 2.7% |
-| WIF | momentum | 2026-12-24 15:00 | -3.5% |
-| WIF | trend | 2026-12-24 15:00 | -3.5% |
+| DOGE | momentum | 2026-12-17 18:00 | 3.0% |
+| DOGE | trend | 2026-12-18 23:00 | 2.4% |
+| WIF | momentum | 2026-12-24 15:00 | -3.1% |
+| WIF | trend | 2026-12-24 15:00 | -3.1% |
 | BONK | trend | 2026-12-25 02:00 | -1.8% |
 
 Each rule needs 30+ closed trades before the average means anything,
