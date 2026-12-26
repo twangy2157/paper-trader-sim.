@@ -31695,3 +31695,13 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-26T07:58:24Z,EXIT,72B1KWvNNPFQMbNwR6Rc3T85AP18Wp5qVwk5vnFTeg75,5 / SOL,0,0.000140504650955,100.0,rug,-100.02,-100.02,232.07,exit_bar=2026-12-26T07:55:00Z,mom
 2026-12-26T07:59:49Z,ENTRY,Gdv84TEJNFddUDwBCkKS1cYmgrFhZMWJU7kCUmhvscsW,DJT / SOL,0,8.02236926557e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
 2026-12-26T07:59:49Z,ENTRY,ADMRYgxi7sxUJSKnNxHueDmrtaS98GLazFUTnrypwJcQ,PERRO / SOL,0,7.67666856947e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-5%,control
+2026-12-26T08:01:36Z,EXIT,5nu1BRPNefUvLzDSnYF87ZMKyNoGKTZeTrYgRPJpNUGM,CBUCKS / SOL,0,2.98869658747e-05,100.0,timeout,-4.44,-4.44,232.07,exit_bar=2026-12-26T08:00:00Z,control
+2026-12-26T08:01:36Z,ENTRY,8Mc7Yak2BHgpoEohhDFp84AjosNYxnH7xRSRqH72JXj2,CC / SOL,0,1.93291878259e-05,100.0,research_failed,,,232.07,score=0.00 momentum=53%,mom
+2026-12-26T08:03:15Z,EXIT,G7ZUEXsEYVTe5XnaQdkg2TzmhJKRJgcEkq1jtFvGqJuD,DOUGH / SOL,0,2.98447779272e-05,100.0,timeout,-4.36,-4.36,232.07,exit_bar=2026-12-26T08:01:00Z,mom
+2026-12-26T08:04:40Z,ENTRY,BwNaiojSWnv4GhxyZrFHDYvUyWu24kHk81rTkeqL2eUp,TROLL / SOL,0,3.01006019204e-05,100.0,research_failed,,,232.07,score=0.00 momentum=91%,mom
+2026-12-26T08:07:44Z,ENTRY,GeCv5MjQyzkbZg48MssCWWGu5hEy7SFGjwuorV7JchmD,XONA / SOL,0,3.09987363301e-05,100.0,research_failed,,,232.07,score=0.00 momentum=24%,mom
+2026-12-26T08:07:44Z,FAILED,C6gARMZa9SiDcujhsYZYV9DVkxUkwvR3843oWsuJwsaH,XPAY / SOL,0,2.86061373541e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",control
+2026-12-26T08:09:23Z,ENTRY,AeYxkXqDUbKxm8dxX9XXCAvxmbop2aTHcqQYsibZYHfQ,CUBAN / SOL,0,6.16073966272e-05,100.0,research_failed,,,232.07,score=0.00 momentum=37%,mom
+2026-12-26T08:10:48Z,ENTRY,EKqooVRx7uQmxvQN8Kpc9xy6hq5JxcivRXtMaMdxqqgG,DRAPO / SOL,0,8.26770210559e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-26T08:10:48Z,ENTRY,u2Pgj3xzt6c6AtZVUW9TwMtmfkW8vjEZrwzKwNo815B,HeavyPulp / SOL,0,3.00895647887e-05,100.0,research_failed,,,232.07,score=0.00 momentum=42%,mom
+2026-12-26T08:10:48Z,ENTRY,QDmnQgcTwoFrPiJwJ25E5K4jNVzUAk4Wzk61zxBES55,Qavvi / SOL,0,3.09922517324e-05,100.0,research_failed,,,232.07,score=0.00 momentum=31%,mom
