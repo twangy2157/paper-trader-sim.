@@ -31545,3 +31545,6 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-26T03:12:27Z,ENTRY,CoouwMwwN7qJKY6NLQq5WzkE9AsBXchCQBZDPpRL7uEr,homealone / SOL,0,1.15613874563e-05,100.0,control_no_momentum,,,269.8,score=0.00 momentum=0%,control
 2026-12-26T03:13:58Z,FAILED,H4SNK9gAJAgcwDSro2cpEwh6J1upsjv8yVML6BcMPaMd,UGR / SOL,0,0.121067199348,0,tx_failed,-0.5,,269.8,"buy reverted, tip lost",control
 2026-12-26T03:15:29Z,EXIT,8XXNZARiC3xFoRzd1WjzD9a8SNXhPY9kqjJ8Ay1sq4pE,CLAUDIA / SOL,0,3.41346543867e-05,100.0,timeout,-4.2,-4.2,269.8,exit_bar=2026-12-26T03:13:00Z,mom
+2026-12-26T03:18:32Z,ENTRY,6FspcYv6JXEveGDJuTcmo84xp5hqueYQwGFEQmhZvNP6,TRC20 / USDC,0,0.99812516385,100.0,control_no_momentum,,,269.8,score=0.00 momentum=-0%,control
+2026-12-26T03:20:03Z,EXIT,4cwGLYYefLPyQT83k3wv84Ax44PZBtMV1LBVE2RGUhz9,KIWPAR / SOL,0,1.22279306597e-05,100.0,timeout,-8.3,-8.3,269.8,exit_bar=2026-12-26T03:19:00Z,control
+2026-12-26T03:24:29Z,ENTRY,F8pwbzdLA9R7gjMFFjzjtwsoRCcVr4Uo6FQvAoNYqgd4,ETN / USDC,0,0.000908854132752,100.0,control_no_momentum,,,269.8,score=0.00 momentum=-0%,control
