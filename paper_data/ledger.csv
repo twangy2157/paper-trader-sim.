@@ -32634,3 +32634,12 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-27T16:47:08Z,ENTRY,H8g4Fpiq74jMPSkkxUS8XXJkkjzKRSw888xeK5iCiYMX,chill frog / USDC,0,6.63652544582e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=3%,control
 2026-12-27T16:48:32Z,ENTRY,4ASdACRb8bnYSd6R2SnoevFwZu99trpHR4CqsNQu3a3S,USFF / SOL,0,0.345627440122,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
 2026-12-27T16:50:02Z,ENTRY,ECU8T2UcjQ226Ky9ncquxzpuyVdm8wDizB1Jf3of7ngz,minecat / SOL,0,4.65923295868e-05,100.0,research_failed,,,232.07,score=0.00 momentum=14%,mom
+2026-12-27T16:51:34Z,FAILED,5ponEFa6aG5BP32NSuQ34zLWAcejdgWD2ZTPvS28vndx,MAROZI / SOL,0,3.86404467444e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
+2026-12-27T16:51:34Z,ENTRY,EsADn11JFnAdWQEDbVZtMecrt7fEsgyM7XsaDrdh3c7R,PEACE / SOL,0,1.23149980413e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-27T16:53:13Z,EXIT,HNDvNxhZJ3z4nmGNGmdP1NujKa97yNKT3YsgiNPD25iz,NANKU / SOL,0,1.45481060531e-05,100.0,timeout,-6.27,-6.27,232.07,exit_bar=2026-12-27T16:51:00Z,control
+2026-12-27T16:54:36Z,ENTRY,FCm1YrV7s8ZNtFnPuHYV2eV9X8JvtuyMGFJGYDvJiCCB,XTWIN / SOL,0,0.215811668716,100.0,research_failed,,,232.07,score=0.00 momentum=2553587%,mom
+2026-12-27T16:56:15Z,ENTRY,GozzMRYxESaVRH68ipWXYDPPepFJL2QLqFuwJi6SFDng,Hedwig / SOL,0,2.74784323808e-05,100.0,research_failed,,,232.07,score=0.00 momentum=18%,mom
+2026-12-27T16:57:39Z,EXIT,Edy2XSi7AB3pHQU4NmzD9P43xJXgkep4JXre485tKmYZ,Pyon / SOL,0,0.000263870210148,100.0,tp,93.63,93.63,232.07,exit_bar=2026-12-27T16:12:00Z,mom
+2026-12-27T16:59:17Z,EXIT,3ABwaFy226AQpCjA62JG8r79GQzq7wpd9oZhi6qYJwKm,TRUMPᅠ / USDT,0,0.751298452133,100.0,timeout,-3.07,-3.07,232.07,exit_bar=2026-12-27T16:58:00Z,control
+2026-12-27T17:00:34Z,ENTRY,37BwKH5T7HiMzsE9xed1qcUwvEBcxtaErEWbV4YUeo1z,MINECAT / SOL,0,2.74597182483e-05,100.0,research_failed,,,232.07,score=0.00 momentum=181%,mom
+2026-12-27T17:00:34Z,ENTRY,D6PN9bxMAke2UZPwbf1rqQ9Lh7dfkWnF9KWSBpV3abxy,PARROT / SOL,0,9.36157707176e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
