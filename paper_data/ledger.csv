@@ -32717,3 +32717,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-27T22:39:32Z,ENTRY,BV52M4f2kui9GTs9UFtB3tv49DMzeHQhFYHXKaptFJE9,$prophet / SOL,0,7.47699465348e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
 2026-12-27T22:39:32Z,ENTRY,4Gk9dBhHXZDkpJwu2XTMvWmNYJm32z9Mg1XA69vTXjaw,TIGER / SOL,0,6.12967578066e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
 2026-12-27T22:42:31Z,FAILED,FhrrckxMfoH2kXXvqhmQJFStvwknw81bXxtsSNpchA5u,xAI / SOL,0,5.39878573047e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
+2026-12-27T22:45:45Z,ENTRY,FiyL26Tb4u5kkJgLSckMLQS7NGJkjjTXVymLYiKcfGJs,DUCK / SOL,0,2.66141346006e-05,100.0,research_failed,,,232.07,score=0.00 momentum=102%,mom
+2026-12-27T22:47:26Z,ENTRY,6B9jKaPWpQpM3bX6Rhb7hyacaPKwUvVLUFt9GRDghhVM,量子狗 / SOL,0,1.74949798272e-05,100.0,research_failed,,,232.07,score=0.00 momentum=39%,mom
+2026-12-27T22:48:59Z,ENTRY,4gBegifG5oWTw1V7wcvAGmmHCq2H83gmxUUfuMAwGKQk,REDACT / SOL,0,5.70808420422e-06,100.0,dip_after_drop,,,232.07,score=0.00 momentum=-38%,dip
+2026-12-27T22:55:05Z,ENTRY,J8cdFUM7GQ7fSCd9b1UTXLPgZCZQnWty6AWR3pNFR1CN,MISO / SOL,0,4.60388720549e-05,100.0,research_failed,,,232.07,score=0.00 momentum=69%,mom
