@@ -32202,3 +32202,11 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-27T01:19:42Z,FAILED,D7xu8WifpjAHW1oPG9peghX4ZyyUH5YzrHmRzztsSiBe,USFF / SOL,0,0.00264367988879,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
 2026-12-27T01:22:48Z,ENTRY,FZ5ksQKRzWmEdAoQ4HJBJeXctK3r5zPWsESCjq1qFnpd,Qavvi / SOL,0,3.00025394994e-05,100.0,research_failed,,,232.07,score=0.00 momentum=249%,mom
 2026-12-27T01:24:28Z,ENTRY,5MfT1jVP7z1uqaPvPVs7gtwCt9FZ37KTxLqcCuAcChwD,BBLX / SOL,0,2.99856917237e-05,100.0,research_failed,,,232.07,score=0.00 momentum=161%,mom
+2026-12-27T01:26:08Z,EXIT,5efw6rPB2uH6PWayFCy3MM8beP2kMaTqDiCmPHVZns1f,FRIED / SOL,0,2.36279872885e-05,100.0,timeout,-7.55,-7.55,232.07,exit_bar=2026-12-27T01:24:00Z,mom
+2026-12-27T01:27:34Z,ENTRY,3HJVa6B3SNG9Pp9CLaFAHCsS8pGp8SAJyYbFf7bWkS5V,boids / SOL,0,3.00375047253e-05,100.0,research_failed,,,232.07,score=0.00 momentum=16%,mom
+2026-12-27T01:29:14Z,ENTRY,Ehxg9Woce6rrWifmupVoh1uGn4tkzfPKm3Lu69BE4ooS,three / SOL,0,3.00032529544e-05,100.0,research_failed,,,232.07,score=0.00 momentum=249%,mom
+2026-12-27T01:30:39Z,EXIT,6znYSYHfoJ1caZh3y9RpEFTsapAwfNPzM8exJMp52M6Y,AGT / USDC,0,5.01117848499e-06,100.0,timeout,-12.73,-12.73,232.07,exit_bar=2026-12-27T01:29:00Z,control
+2026-12-27T01:30:39Z,ENTRY,4CTaBvZccdvqMCMeZe525h4xvmp16a57FNdddWy2rSZa,QPUMP / SOL,0,6.46488171693e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=9%,control
+2026-12-27T01:32:19Z,EXIT,FNriJseozm9iPgr4Fbes55Zj2QUw8qzN3fitwvccha56,USFF / SOL,0,2.0218808817,100.0,timeout,-3.16,-3.16,232.07,exit_bar=2026-12-27T01:30:00Z,control
+2026-12-27T01:33:45Z,ENTRY,ADpkUFYAAknB2k9sTdPtnr34mabFhscXtouxbejUP1ss,INSTAR / SOL,0,3.00824887193e-05,100.0,research_failed,,,232.07,score=0.00 momentum=421%,mom
+2026-12-27T01:35:25Z,ENTRY,H362MNdyoCFYDxC6zBZKuEf7RtVGCh9et6CAipTH1eaY,WhiteWhale / SOL,0,3.01014354387e-05,100.0,research_failed,,,232.07,score=0.00 momentum=74%,mom
