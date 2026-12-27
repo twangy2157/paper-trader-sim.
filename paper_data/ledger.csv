@@ -32428,3 +32428,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-27T09:17:21Z,ENTRY,8Rf6LzUfsdG9CSW8gK6DkPST5eib5oLXcFk2k9B1biH1,jrzr / SOL,0,1.97916938198e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-0%,control
 2026-12-27T09:20:22Z,ENTRY,G84X7Cw5PGYuyL6fosN3uturbBEDFattAptF4Wqj31xH,zQash / SOL,0,0.000243532359194,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-15%,control
 2026-12-27T09:21:46Z,ENTRY,DTwJxJpX7EeWao6DDGkjcFNrV6nzJSgBv8DdzXC6wDh7,VAULTDON / USDC,0,0.000284909777825,100.0,research_failed,,,232.07,score=0.00 momentum=16%,mom
+2026-12-27T09:26:26Z,EXIT,CvT8DwMMAw3UKnVYd8iraX38SQBHhgFLhKsF6aERoB4c,UNION DUES / SOL,0,2.45733020727e-05,100.0,timeout,-4.69,-4.69,232.07,exit_bar=2026-12-27T09:25:00Z,control
+2026-12-27T09:26:26Z,ENTRY,98XLnW1z6Wdrb4WC5cjKtsb8k3bSFikM1VWqhg1LqGBz,OKDT / USDT,0,1.02706297658,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-0%,control
+2026-12-27T09:29:28Z,ENTRY,EwJAF7ibgmxHihPrNJAoTKKGbJ5j5Mrv4fku1w5S7V3o,SCRVAN / SOL,0,7.99676682263e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-0%,control
+2026-12-27T09:30:59Z,ENTRY,EU3DtWsS4AynzZKt7TTe276ZzgBMDa4cGRK2GGW9uYe1,Ave人生共建 / SOL,0,2.16319385872e-05,100.0,research_failed,,,232.07,score=0.00 momentum=14%,mom
+2026-12-27T09:30:59Z,ENTRY,Etv1UWzVXSSiaN1KDixMb8sQojnRB6zJZjR4WC8UqTKR,QUAS49 / SOL,0,1.01654670134e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
