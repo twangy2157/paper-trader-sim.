@@ -32297,3 +32297,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-27T05:46:28Z,EXIT,ETmPbno3pau7LAcZvdSHTVGoff9c4ottBgFdnq6RbSYj,selurath / SOL,0,1.17596265464e-05,100.0,timeout,-0.72,-0.72,232.07,exit_bar=2026-12-27T04:15:00Z,control
 2026-12-27T05:46:28Z,ENTRY,EKMGYfWSbaZCFFtznf8pfJXKrsrJQJ9FaGBToyCcjLQa,PRECIOUS / SOL,0,4.02958259247e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=5%,control
 2026-12-27T05:49:30Z,ENTRY,H4qvdD5zCLNKPZ5GW7heHNfWsDakyoDyqsoa6amFCrib,CatCursor / SOL,0,3.10353716828e-05,100.0,research_failed,,,232.07,score=0.00 momentum=249%,mom
+2026-12-27T05:52:32Z,ENTRY,G8de2JcZQYjxNPTBScegFuYXAVgW2iesa8MpyvDeyMLy,baton / SOL,0,3.01594875324e-05,100.0,research_failed,,,232.07,score=0.00 momentum=249%,mom
+2026-12-27T05:54:03Z,ENTRY,EaQukgdaSThibfNcS88yRZudM6znVmQ3rGqZM5VSbWVf,TENEO / SOL,0,4.10308605379e-05,100.0,proven_pool,,,232.07,age=213min,proven
+2026-12-27T05:55:27Z,FAILED,EipUegYML4F5uTXjAXMuTxxvRnZ5XXS3g56LCBP2zA7K,2099 / SOL,0,2.40600921582e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
+2026-12-27T05:56:58Z,FAILED,B3aA1WsoZ7uqErMJCHUCkczm7yLfoTz8ixjq6boMGzew,Hedwig / SOL,0,1.43717119562e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
+2026-12-27T05:58:29Z,FAILED,AoB9tgaTNcohH1XSXSF3V7KqL6HmStAwuaQJ4DuVgBGQ,cbBTC / SOL,0,1.56664473671e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
+2026-12-27T06:00:00Z,ENTRY,Cr1JvgPV6mnpxUyHxZVrccoGSxyaGMtWohtyNgi372Kt,lightUp / SOL,0,1.09472578571e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
