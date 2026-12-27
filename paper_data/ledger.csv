@@ -32183,3 +32183,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-27T00:45:41Z,ENTRY,ofKaLuHnxsdQu71SjQHVga3f6BWUF5vcf2dhezw2J9M,BMM / SOL,0,1.60683171921e-05,100.0,research_failed,,,232.07,score=0.00 momentum=27%,mom
 2026-12-27T00:48:47Z,EXIT,B3SyKjCTox22JomPH46oJfGXPTzHhLvzFiWwDdGCjb6a,wobbles / SOL,0,2.99410344104e-05,100.0,timeout,-7.22,-7.22,232.07,exit_bar=2026-12-27T00:47:00Z,mom
 2026-12-27T00:51:45Z,ENTRY,HVboNcD5cP63iRYdjLFriNo2aT89jVu6NBh42cfFprfs,shiit / SOL,0,3.10579689811e-05,100.0,research_failed,,,232.07,score=0.00 momentum=138%,mom
+2026-12-27T00:55:05Z,ENTRY,DuKX8emwtuq4UoXy43abf3si6uwWcmTsVkfU79QSvFKV,UGR / SOL,0,0.0155027840242,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-0%,control
+2026-12-27T00:56:30Z,ENTRY,FE58hQfCyB2GGRtW9FscJvR3vHkxqhfSKtS5rgVZDAC9,$1T / SOL,0,0.000230603803771,100.0,proven_pool,,,232.07,age=127min,proven
+2026-12-27T00:58:10Z,ENTRY,E2JnSVteCiSDKtm64yDGrrpoackNeDtdiQMgyV22AvhD,67 / SOL,0,3.01230932845e-05,100.0,research_failed,,,232.07,score=0.00 momentum=91%,mom
+2026-12-27T01:01:15Z,ENTRY,E6LUxaA6p1u3WgT8mZY2BmWjsPx9BTnxqTqmSSvdxVXS,APPLE / SOL,0,2.19699059029e-05,100.0,research_failed,,,232.07,score=0.00 momentum=55%,mom
+2026-12-27T01:02:41Z,EXIT,A6HxC72u2b6zkGZbWNnQZgPJCATrUfCjYSERNhvHrRBT,NEX Ai / SOL,0,2.1491785474e-07,100.0,rug,-100.75,-100.75,232.07,exit_bar=2026-12-27T00:42:00Z,mom
+2026-12-27T01:02:41Z,ENTRY,DY4C4C7uiAxh9skPf5tVSoJ2gYhsUxSD3f6UngYGYRbG,Cheese / SOL,0,3.0118329305e-05,100.0,research_failed,,,232.07,score=0.00 momentum=138%,mom
