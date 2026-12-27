@@ -32303,3 +32303,5 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-27T05:56:58Z,FAILED,B3aA1WsoZ7uqErMJCHUCkczm7yLfoTz8ixjq6boMGzew,Hedwig / SOL,0,1.43717119562e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
 2026-12-27T05:58:29Z,FAILED,AoB9tgaTNcohH1XSXSF3V7KqL6HmStAwuaQJ4DuVgBGQ,cbBTC / SOL,0,1.56664473671e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
 2026-12-27T06:00:00Z,ENTRY,Cr1JvgPV6mnpxUyHxZVrccoGSxyaGMtWohtyNgi372Kt,lightUp / SOL,0,1.09472578571e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-27T06:04:27Z,ENTRY,4wS5vb7Y8zcc5QZkTvRABQLFXgFoKZYhjsGwSLz4peGx,HELP / SOL,0,2.06088849128e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=9%,control
+2026-12-27T06:07:29Z,ENTRY,GzHM3H3Xxkj4f8CTEvErt7mgqhdn5gdRDYizsi3hz7yn,CatCursor / SOL,0,1.67987360199e-05,100.0,research_failed,,,232.07,score=0.00 momentum=55%,mom
