@@ -32573,3 +32573,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-27T15:11:29Z,ENTRY,5mayotqtDbs6m591dBTxEedtjNHkEse23SwKRMFwzHHr,MOTEL / SOL,0,1.38078903817e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-59%,control
 2026-12-27T15:13:00Z,EXIT,pxYrqkHEhArcXjHjEzV8bgLgbfuhYmffL6WQkVxd1du,FORK / SOL,0,0.000369410204105,100.0,timeout,49.89,49.89,232.07,exit_bar=2026-12-27T15:11:00Z,mom
 2026-12-27T15:14:23Z,EXIT,3jiBLE5as1VZTL6rCWyrQCnG1ZHWL4w9kAtUc97poBeT,MONKEY / SOL,0,6.61230603846e-06,100.0,timeout,-9.9,-9.9,232.07,exit_bar=2026-12-27T15:13:00Z,control
+2026-12-27T15:18:57Z,ENTRY,BDkQ4Wssxuw63P2S9hUw3eS3P3b35tkEkFY1kGuYU81P,BCRE / USDT,0,1.0363627903,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-27T15:21:59Z,EXIT,2rCKL1WMPwb5u4paSMTP7VfCXHU6CroD5grUm8uMFpgH,Hedwig / SOL,0,2.45411412687e-05,100.0,rug,8.0,8.0,232.07,exit_bar=2026-12-27T15:20:00Z,mom
+2026-12-27T15:21:59Z,ENTRY,r7EjHVgzJSU4SbCjWDAZ1NxcNVRT4vwF2zMgepz4Hsb,KOALA / SOL,0,7.0976410818e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-0%,control
+2026-12-27T15:25:08Z,ENTRY,6v5svSd3DMbhGDcANRFwgd7FXjmLcC6ZvJA25VBWL3My,UGR / SOL,0,0.0126960494262,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
