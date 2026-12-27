@@ -32625,3 +32625,12 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-27T16:36:23Z,ENTRY,ALpAm9oks91fipbbMXWherQjcTXzR3UfGjcZyPpeFxaz,USFF / SOL,0,0.00263846447482,100.0,research_failed,,,232.07,score=0.00 momentum=53%,mom
 2026-12-27T16:37:47Z,EXIT,A7itY2NF1skcEh9hJs3QPoAeivh4StXKJ1ydGwaPdFi,HP / SOL,0,2.41808536082e-05,100.0,rug,-1.43,-1.43,232.07,exit_bar=2026-12-27T16:36:00Z,control
 2026-12-27T16:39:19Z,EXIT,8KmvXpkViiDR4uNebrbtMSpCvSFJYF1RTrLRE9nTfzuP,道吉 / SOL,0,2.00128985222e-05,100.0,timeout,4.39,4.39,232.07,exit_bar=2026-12-27T16:38:00Z,mom
+2026-12-27T16:40:50Z,EXIT,8syWjLerRwddssmaMMfrpKQFYocRGfa3LckiDY2XR5nN,ELEPHANTV / SOL,0,6.9346659577e-06,100.0,timeout,-9.57,-9.57,232.07,exit_bar=2026-12-27T16:39:00Z,control
+2026-12-27T16:40:50Z,ENTRY,Hz9L8ZvhJpbTuC9nkNRMU6TPneSMgzs3nyAEbnXLruY2,FCR / SOL,0,4.05872902064,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-0%,control
+2026-12-27T16:40:50Z,ENTRY,EwKLkiuCJ8Q55BeTTp8tYfwLyPhw3hZmYLNQQE9KDgB7,TIGERV / SOL,0,7.83275065373e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-27T16:43:59Z,ENTRY,GumYURe4RzcxrFnaXjWvoAyWpPgwu2YRNXNFky53qbMm,BELLA / SOL,0,2.43558666715e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-3%,control
+2026-12-27T16:43:59Z,ENTRY,3PXMpGk51jYg8nE3u9SKhLrc2c7qC1jXaGMUDbovqMPo,量子狗 / SOL,0,1.93090410494e-05,100.0,research_failed,,,232.07,score=0.00 momentum=56%,mom
+2026-12-27T16:45:30Z,EXIT,33gnRLhe3BakmwAWyLX2XLkSyX2ZjX9eLgFYKyZBSTuB,GRNLYC / SOL,0,8.42278927733e-06,100.0,timeout,-8.58,-8.58,232.07,exit_bar=2026-12-27T16:44:00Z,mom
+2026-12-27T16:47:08Z,ENTRY,H8g4Fpiq74jMPSkkxUS8XXJkkjzKRSw888xeK5iCiYMX,chill frog / USDC,0,6.63652544582e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=3%,control
+2026-12-27T16:48:32Z,ENTRY,4ASdACRb8bnYSd6R2SnoevFwZu99trpHR4CqsNQu3a3S,USFF / SOL,0,0.345627440122,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-27T16:50:02Z,ENTRY,ECU8T2UcjQ226Ky9ncquxzpuyVdm8wDizB1Jf3of7ngz,minecat / SOL,0,4.65923295868e-05,100.0,research_failed,,,232.07,score=0.00 momentum=14%,mom
