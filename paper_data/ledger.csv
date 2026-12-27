@@ -32404,3 +32404,13 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-27T08:48:30Z,EXIT,85XQbMi4LfNSCsN6t23cUWgpakt2AkZQT1TFoHbfomy4,ROOTBIT / SOL,0,2.99938256113e-05,100.0,timeout,-4.35,-4.35,232.07,exit_bar=2026-12-27T08:47:00Z,mom
 2026-12-27T08:48:30Z,ENTRY,CJDhNNRT6oE6vFE7T5eNiXmpsfyPHggqtNJJNrTk9Yrg,Bonks Rev / USDC,0,7.11232650835e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-0%,control
 2026-12-27T08:50:01Z,ENTRY,3PxGFZpCMNFztHcyC2XjmjwyMdYrB2R6d9wgDpGB4cg4,Hedwig / SOL,0,1.0035083102e-05,100.0,research_failed,,,232.07,score=0.00 momentum=52%,mom
+2026-12-27T08:51:32Z,ENTRY,7BKymhhF1DA6nk15oExtd1AeQsKG2ccgCHJ3HbJZbcKW,Aliens / SOL,0,3.042016643e-05,100.0,research_failed,,,232.07,score=0.00 momentum=202%,mom
+2026-12-27T08:54:27Z,EXIT,J69myHuh73kct6p1qfGiADJcw9wJUPbCxGkPBiq96ErG,SULLY / SOL,0,0.207403602203,100.0,timeout,-5.74,-5.74,232.07,exit_bar=2026-12-27T08:53:00Z,mom
+2026-12-27T08:54:27Z,ENTRY,88vKCMFdAvr8Ff631P15xsrrSTnJTNUmfRFT6E49tLRp,LITT / SOL,0,3.1346357707e-05,100.0,research_failed,,,232.07,score=0.00 momentum=420%,mom
+2026-12-27T08:55:59Z,ENTRY,AbhwDR5T5oXNXUiQXAf9PcBLs7aGYtytqFbA3ZsXoJqk,OpiumBird / SOL,0,3.04273903631e-05,100.0,research_failed,,,232.07,score=0.00 momentum=420%,mom
+2026-12-27T08:55:59Z,FAILED,6RFkuzt26oypBvF3wfzhPAXYCQGPaqc1jMSiA6To9pJt,GUINEA / SOL,0,7.44439191608e-06,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
+2026-12-27T08:57:30Z,EXIT,EaQukgdaSThibfNcS88yRZudM6znVmQ3rGqZM5VSbWVf,TENEO / SOL,0,1.27619028801e-06,100.0,rug,-100.25,-100.25,232.07,exit_bar=2026-12-27T06:35:00Z,proven
+2026-12-27T08:57:30Z,ENTRY,423Dns9WW4Rqdyzuacswkfo6uhKwW3unDoY62mYQChaw,XONA / SOL,0,3.04396599937e-05,100.0,research_failed,,,232.07,score=0.00 momentum=74%,mom
+2026-12-27T08:59:08Z,ENTRY,sJgcV4zcNAZshXacA2aC5ESjzyuLhjY3LuKQrNnNHA1,FBG / SOL,0,1.50342171171e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-0%,control
+2026-12-27T09:00:32Z,ENTRY,HzDxdpjCCkMuQLnEG1BkxsKQpo638zr3NyR3wKHmPEys,Accelerate / SOL,0,1.88426574826e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-6%,control
+2026-12-27T09:00:32Z,FAILED,5LkF3VKJkTY3oqaQsFYwYVjmxj9BrQhynXjaZBFS8qpX,BURNONE / SOL,0,2.4491645665e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",control
