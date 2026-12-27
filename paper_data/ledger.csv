@@ -32165,3 +32165,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-27T00:16:02Z,ENTRY,3oXaG9knrn3SzStqsZtf8PgdMzJRzPoYLfckK1GYv3s7,量子猫 / SOL,0,1.9356202865e-05,100.0,research_failed,,,232.07,score=0.00 momentum=55%,mom
 2026-12-27T00:17:28Z,ENTRY,4UJrWqHVzeK3ucbqFYJiEXGeQXtEqven612Meg9ifGgk,QI / SOL,0,3.10298880913e-05,100.0,research_failed,,,232.07,score=0.00 momentum=110%,mom
 2026-12-27T00:19:01Z,EXIT,95pHWPwcQoZSieHFvPFwdjp9wvKHJv21mrmQBwhbdXun,PRECIOUS / SOL,0,2.9981242954e-05,100.0,timeout,-4.36,-4.36,232.07,exit_bar=2026-12-27T00:18:00Z,mom
+2026-12-27T00:20:34Z,FAILED,CfNjEB5zYyKLsDKuGEbrgiEMd2F6LDiic6CC2ub2iEK8,RAPE / SOL,0,0.000194074719249,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
+2026-12-27T00:23:39Z,EXIT,CKDNmYZ5HqNdUvZuZLM4qBYr1ZYRp9TJMs3fk1vxTQMA,GLITCH / SOL,0,3.1257991144e-05,100.0,tp,93.52,93.52,232.07,exit_bar=2026-12-26T23:43:00Z,mom
+2026-12-27T00:23:39Z,ENTRY,5efw6rPB2uH6PWayFCy3MM8beP2kMaTqDiCmPHVZns1f,FRIED / SOL,0,2.45623776833e-05,100.0,research_failed,,,232.07,score=0.00 momentum=16%,mom
+2026-12-27T00:26:45Z,EXIT,J8s9rKcy7kc8Vbwcv6wJgA4Riqb7Fe75KFyC1ktvuBbR,SPACE WAR / SOL,0,7.53726843039e-05,100.0,tp,46.79,46.79,232.07,exit_bar=2026-12-26T23:44:00Z,mom
+2026-12-27T00:28:25Z,ENTRY,6znYSYHfoJ1caZh3y9RpEFTsapAwfNPzM8exJMp52M6Y,AGT / USDC,0,5.36537158146e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-27T00:29:57Z,ENTRY,FNriJseozm9iPgr4Fbes55Zj2QUw8qzN3fitwvccha56,USFF / SOL,0,2.02388397687,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
