@@ -32311,3 +32311,10 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-27T06:17:59Z,ENTRY,6LuayGZhmEF5JoPDk1yo3k2PqzHbKn3cfdB9ZErvnNYy,Pilly / SOL,0,1.18841871983e-05,100.0,research_failed,,,232.07,score=0.00 momentum=66%,mom
 2026-12-27T06:19:30Z,ENTRY,4F6pBN4EgdFvrAVTFuUwbnMJL94NnkfQU3QPjZQCMnCU,FCR / SOL,0,3.01559618675e-05,100.0,research_failed,,,232.07,score=0.00 momentum=24%,mom
 2026-12-27T06:21:08Z,ENTRY,EQbwkm8jCDptr6cr2AZgin1QXB85UX8qgrwKWAfcuGWX,Hedwig / SOL,0,3.02248662442e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-27T06:22:39Z,FAILED,BVSJMPAych3PbHSjCiigNdnmTLL9DcBuGNnLPT5vuYSY,SOMETHING / SOL,0,2.23838009269e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
+2026-12-27T06:24:17Z,EXIT,6KdgJZeQfqesDKY5wVQY3rcA2tMtZCenZ9fMv4SFPyhn,TREVOR / SOL,0,2.44119840229e-05,100.0,rug,-4.52,-4.52,232.07,exit_bar=2026-12-27T06:23:00Z,control
+2026-12-27T06:25:41Z,ENTRY,B3P89nV9BMYzerMcWP7AR4gbYDqfgfPM5JZNytZXSDwA,LOOKSMAX / SOL,0,3.01489692473e-05,100.0,research_failed,,,232.07,score=0.00 momentum=74%,mom
+2026-12-27T06:25:41Z,ENTRY,BXEiSM8Tc14Tb4mAaKjdWxbbJLocvQnZgFFfDx4VGdcf,486 / SOL,0,3.01405970682e-05,100.0,research_failed,,,232.07,score=0.00 momentum=109%,mom
+2026-12-27T06:27:19Z,EXIT,HfmnC4a6MnmHQgQbQZ5kUACqXocSfbE4Doj7GNAnjS4X,UGR / SOL,0,0.3160694192,100.0,rug,-35.24,-35.24,232.07,exit_bar=2026-12-27T06:26:00Z,control
+2026-12-27T06:28:43Z,ENTRY,7Xsa3Xy83rkH2bBDo47mScyG8kXCxKyg7D3enyRNQqMa,TESTNET / SOL,0,3.23880539451e-05,100.0,dip_after_drop,,,232.07,score=0.00 momentum=-21%,dip
+2026-12-27T06:31:45Z,FAILED,3ftSaET2FTzRPF4QdC3P3RUPmqXgUP9atkv1T36nKaZ5,TAPP / SOL,0,1.09564607507e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
