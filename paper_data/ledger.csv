@@ -32210,3 +32210,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-27T01:32:19Z,EXIT,FNriJseozm9iPgr4Fbes55Zj2QUw8qzN3fitwvccha56,USFF / SOL,0,2.0218808817,100.0,timeout,-3.16,-3.16,232.07,exit_bar=2026-12-27T01:30:00Z,control
 2026-12-27T01:33:45Z,ENTRY,ADpkUFYAAknB2k9sTdPtnr34mabFhscXtouxbejUP1ss,INSTAR / SOL,0,3.00824887193e-05,100.0,research_failed,,,232.07,score=0.00 momentum=421%,mom
 2026-12-27T01:35:25Z,ENTRY,H362MNdyoCFYDxC6zBZKuEf7RtVGCh9et6CAipTH1eaY,WhiteWhale / SOL,0,3.01014354387e-05,100.0,research_failed,,,232.07,score=0.00 momentum=74%,mom
+2026-12-27T01:36:58Z,ENTRY,6yqzkRVjEW3Sv455MkJqwh393crtBJPrfeeHFN6c9TL1,ZANT / SOL,0,1.23790885252e-05,100.0,research_failed,,,232.07,score=0.00 momentum=58%,mom
+2026-12-27T01:38:30Z,ENTRY,BRoXbMW997QYXFfEzYMMoQoJPnKC6dxLVn6xS3aFADuE,Chiikawa / SOL,0,3.00636460032e-05,100.0,research_failed,,,232.07,score=0.00 momentum=42%,mom
+2026-12-27T01:40:10Z,FAILED,9fRLHHcuQeVSU7APxLJSgFJfz6Ar4Ztk43SBb219chx,Pilly / SOL,0,2.30249771641e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
+2026-12-27T01:43:15Z,ENTRY,CicjXeYBCwEKNrLsfaawfukqmdHy63t4KfVpSPbedESW,OIIA XMAS / SOL,0,5.49117731084e-05,100.0,research_failed,,,232.07,score=0.00 momentum=71%,mom
+2026-12-27T01:44:41Z,FAILED,9MT1A6JV8N1zrTj488JrkV4DyhT5Q2RriW2nuB2JLj82,NPC / SOL,0,0.000117145173879,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
