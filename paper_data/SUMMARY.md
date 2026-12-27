@@ -2,14 +2,14 @@
 
 SIMULATION ONLY. No real trades.
 
-Updated 2026-12-27T13:50:13Z. Bankroll cash (research-selected trades): 232.0735663172266. Open positions: 13. Pools on watchlist: 69.
+Updated 2026-12-27T14:00:42Z. Bankroll cash (research-selected trades): 232.0735663172266. Open positions: 18. Pools on watchlist: 38.
 
 | group | n | win | avg | CI | P&L $ |
 |---|---|---|---|---|---|
 | research-picked | 38 | 26% | -20.1% | -39 to -2 | -768 |
 | momentum, not picked | 6969 | 14% | -58.0% | -60 to -57 | -404971 |
 | all momentum | 7007 | 14% | -57.8% | -59 to -56 | -405739 |
-| control | 7590 | 7% | -18.6% | -20 to -18 | -142152 |
+| control | 7590 | 7% | -18.6% | -20 to -18 | -142153 |
 | dip buy | 70 | 29% | -9.8% | -23 to 4 | -689 |
 | proven pools | 268 | 25% | -42.4% | -49 to -36 | -11382 |
 
@@ -25,19 +25,19 @@ What-if exit rules on the SAME trades. Cells: avg return (trades, win rate).
 
 Verdict: check the CI column: only a lower bound above 0 is evidence.
 
-Pools seen: 200649. Outcomes:
+Pools seen: 200713. Outcomes:
 
-- missed_window: 124098
-- low_liquidity: 38106
-- proven_liquidity_gone: 17994
-- no_momentum: 7639
-- research_failed: 6977
-- simulated failed buy: 2642
-- proven_low_volume: 2429
+- missed_window: 124138
+- low_liquidity: 38117
+- proven_liquidity_gone: 18000
+- no_momentum: 7642
+- research_failed: 6979
+- simulated failed buy: 2643
+- proven_low_volume: 2430
 - proven: 268
 - proven_price_collapsed_or_parabolic: 266
 - proven_no_uptrend: 122
 - dip: 70
 - research_passed: 38
 
-Warning: 1581 judged pools had an unreadable mint/freeze value. Check mint_raw / freeze_raw in candidates.csv; the parsing may need fixing.
+Warning: 1582 judged pools had an unreadable mint/freeze value. Check mint_raw / freeze_raw in candidates.csv; the parsing may need fixing.
