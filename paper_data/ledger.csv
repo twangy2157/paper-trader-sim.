@@ -33214,3 +33214,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-28T20:32:28Z,ENTRY,2pt6BPSMf9tFj5MgcaKupWoXS69vC3VRpuRX6MjSUdRm,FCR / SOL,0,0.184301273506,100.0,control_no_momentum,,,232.07,score=0.00 momentum=3%,control
 2026-12-28T20:32:28Z,ENTRY,LRmxJaG2XD64L1Qkf4Z4nMXgrAkdo8NbyejoWa2jhWp,DOF / SOL,0,0.251737247665,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
 2026-12-28T20:33:59Z,ENTRY,Eq5awj8sev7DRTZdbTAGUrL1yrBJt8t6ymZP3WuQEadq,cubano / SOL,0,0.000123393659539,100.0,research_failed,,,232.07,score=0.00 momentum=207%,mom
+2026-12-28T20:35:39Z,EXIT,AakR1r2fYu6mGQGfJ2xkwvH4YvPudk8WCarxjJdkiJjf,Pokémon / SOL,0,1.23651331849e-05,100.0,sl,-39.55,-39.55,232.07,exit_bar=2026-12-28T19:44:00Z,control
+2026-12-28T20:37:17Z,EXIT,9ibP5HAqQZjiRBhc3t8oPLfFpqPgeVTqGxUPr65M53it,Cuba Libre / SOL,0,0.000116480720672,100.0,tp,-100.01,-100.01,232.07,exit_bar=2026-12-28T20:12:00Z,mom
+2026-12-28T20:38:42Z,ENTRY,8Zpr7CzFqnrWc5tiVD8Js5axDSw4Gsb5TRXvY1NFKvvR,NIFE / SOL,0,1.22307808405e-05,100.0,research_failed,,,232.07,score=0.00 momentum=58%,mom
+2026-12-28T20:40:21Z,ENTRY,56wT3Gih7vGVN9BfxfnhHYUQyWcnyMF2pBa2eFqq2bQP,AGI2027 / SOL,0,0.000175698262955,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-57%,control
+2026-12-28T20:41:45Z,ENTRY,4yw9ZTbNMqfynh5sopTGpqBYuW2WFrycdh5bJM2PRMx8,CUBANO / SOL,0,0.000114056759337,100.0,research_failed,,,232.07,score=0.00 momentum=226%,mom
+2026-12-28T20:44:47Z,FAILED,BzMnzYjmZqQGG2JKbyaJF8pJqEquPJxA1FJsdrsh5Nep,FCR / SOL,0,1.09646691314e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
