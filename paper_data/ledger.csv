@@ -33021,3 +33021,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-28T09:44:26Z,ENTRY,9h74ZyQm3gtXvJ1s4gYSCQzfz6vdV34sdNdrZ7cQKHf7,OKG / USDT,0,1.02794552984,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
 2026-12-28T09:45:59Z,EXIT,BzSFjqapqz6LmPZdg35beAEd9e1uetYhZB2mqGLmbx9w,MONDAY / SOL,0,1.09056906605e-05,100.0,timeout,-9.96,-9.96,232.07,exit_bar=2026-12-28T09:44:00Z,control
 2026-12-28T09:47:32Z,FAILED,BbLP7FSpE2VoBNQs51ZLjG9an9kECJiD2Ax9u9vRMYRq,DONALD / SOL,0,0.000408464878736,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
+2026-12-28T09:50:39Z,FAILED,6Bn7THr2GG9HFSAmYSbXjaRuo3h1eRd2bgQvrNEsEnt6,eCash 2.0 / SOL,0,1.92024638878e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
+2026-12-28T09:52:20Z,ENTRY,JeqEPhMzBmDJbtkjrvZ197efq5QvUq5SxJ5fDBhnoFy,CUBA / SOL,0,0.0166708101573,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-28T09:55:19Z,ENTRY,EvDnhQ6W6aFMWHryu4B2JXprtcGr3SXAtxxaztKwHN2H,clark / SOL,0,7.00996628393e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=4%,control
+2026-12-28T09:56:45Z,ENTRY,1zKRHaxXtogfm8Xz7iWWxCGdG7EaxeBu9ZJbYrroMJm,DREAM / SOL,0,1.40513927007e-05,100.0,research_failed,,,232.07,score=0.00 momentum=32%,mom
+2026-12-28T09:58:25Z,ENTRY,8Lcn6LaDYQxnyfh12XXk7ftLnpWbnXGu6CP48UgYR3EN,GOGE / SOL,0,2.16674556556e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-18%,control
+2026-12-28T09:58:25Z,ENTRY,FDaxngBAri4Ld5KzdQwJtSxBFnCBAJXUCtvyQ9kGFcKU,CUBA / SOL,0,5.78747982838e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=6%,control
