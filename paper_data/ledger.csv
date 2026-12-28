@@ -33232,3 +33232,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-28T21:01:42Z,ENTRY,2cPdai3RCDRcMe1zUtkqryhun9N3ML4skBf2CxNm8gHy,LONG / SOL,0,6.47662684746e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=6%,control
 2026-12-28T21:03:20Z,EXIT,B5zbjcdCwpbbmViaVykBsSP6e9KuLwc4YgUDMdYghudq,speedrun / SOL,0,9.76121150055e-05,100.0,timeout,-3.22,-3.22,232.07,exit_bar=2026-12-28T21:02:00Z,mom
 2026-12-28T21:04:45Z,ENTRY,Gn37AjQYkgT2V7StEJDiaCMBEgzZ4NPETL8E1GPfikh,HOPPY / SOL,0,1.00430972591e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-28T21:07:56Z,ENTRY,BuxTvtLtKe3dduDWzX9gUyARgbgQ9gedtba8PTHxV4wv,EVIL / SOL,0,9.81775786811e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=5%,control
+2026-12-28T21:10:58Z,ENTRY,4Yc9zu2RZQJf3DTDrDvg3iMQaNixm9enM9srwfyAq5qe,PBD / SOL,0,0.000142347406442,100.0,research_failed,,,232.07,score=0.00 momentum=125%,mom
+2026-12-28T21:12:29Z,EXIT,5utRisH5ZvMG93N1YWiiX8jQdVsftof7L4fD8X4MYbPT,FOMOCAT / SOL,0,7.23258443123e-06,100.0,timeout,-9.33,-9.33,232.07,exit_bar=2026-12-28T21:10:00Z,mom
+2026-12-28T21:14:01Z,EXIT,HvJyvTcPnaiXuA5x38npdayHgiRDoNWCub6VNRDyKgJn,RFUN / SOL,0,1.51676929814e-05,100.0,timeout,-5.48,-5.48,232.07,exit_bar=2026-12-28T21:11:00Z,control
