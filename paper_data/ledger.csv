@@ -33027,3 +33027,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-28T09:56:45Z,ENTRY,1zKRHaxXtogfm8Xz7iWWxCGdG7EaxeBu9ZJbYrroMJm,DREAM / SOL,0,1.40513927007e-05,100.0,research_failed,,,232.07,score=0.00 momentum=32%,mom
 2026-12-28T09:58:25Z,ENTRY,8Lcn6LaDYQxnyfh12XXk7ftLnpWbnXGu6CP48UgYR3EN,GOGE / SOL,0,2.16674556556e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-18%,control
 2026-12-28T09:58:25Z,ENTRY,FDaxngBAri4Ld5KzdQwJtSxBFnCBAJXUCtvyQ9kGFcKU,CUBA / SOL,0,5.78747982838e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=6%,control
+2026-12-28T10:01:32Z,ENTRY,Gr5EC58RDa1tJCmBt4CyYbhKPwV5J9HkpTFrpBSKYZig,CAS20 / SOL,0,0.000318901465383,100.0,proven_pool,,,232.07,age=121min,proven
+2026-12-28T10:03:06Z,ENTRY,8BGmQruppQt9qZVpNvrouTBMRt6CG4J6qBha3LA5QREU,NOON / SOL,0,8.99268316673e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-28T10:04:32Z,EXIT,ExdQXJdXKbUNm2TFuJsjq6YQVKTDh154yRnZriSeKYKu,PCT / SOL,0,7.44879474081e-05,100.0,rug,-100.02,-100.02,232.07,exit_bar=2026-12-28T10:03:00Z,mom
+2026-12-28T10:09:11Z,ENTRY,D5r7eaERUB6CmYrC1ZPE1tsqwGXYjUQj4SwHWbwjmcHB,BeeLLM / SOL,0,4.75143667493e-05,100.0,research_failed,,,232.07,score=0.00 momentum=277%,mom
