@@ -32906,3 +32906,6 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-28T06:38:46Z,ENTRY,4tezuK6aLjbgtmGTV1wE41MP6CuQLxCGcMn9pFGsLdyR,Tesla / SOL,0,4.00801367205e-05,100.0,research_failed,,,232.07,score=0.00 momentum=35%,mom
 2026-12-28T06:40:19Z,FAILED,3zmncEPUoGchY8FRnqd4VgPTB7AJhvQJuWNEsUzrKLkQ,SI / SOL,0,7.50990113783e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",control
 2026-12-28T06:41:45Z,ENTRY,5D1ntXS7AZoqVv1SPR3Xq9L9JJjHwHxTfLzbBZyacB5V,UGR / SOL,0,0.278988072309,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-28T06:43:33Z,ENTRY,A43qSe8WKXdtkdTPBZ9vvAxT4CLGg5K9zfUW7hARjqbR,Pyon / SOL,0,2.59738374668e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=2%,control
+2026-12-28T06:48:19Z,ENTRY,3gK6fpNjEonGmA1ambaZFchHvyveNdBJFEa38PdGufEP,UGR / SOL,0,0.287386851674,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-28T06:51:19Z,ENTRY,CbnUGJu1AARorPBT6UP9Mc5FyMW4F9sYzfCbAxJtB7oK,SI / SOL,0,2.34991105177e-05,100.0,research_failed,,,232.07,score=0.00 momentum=33%,mom
