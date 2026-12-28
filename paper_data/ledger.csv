@@ -33088,3 +33088,6 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-28T16:35:48Z,ENTRY,AguPtx8AGZfRsk1tBVpc4s7MaW235f8apNuLer4A47d4,HANS / SOL,0,2.27464117331e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
 2026-12-28T16:35:48Z,ENTRY,H633TSBKLSbpzRPmFyZ5Eu6isE56qE1U6GTh15CdzLXN,ONPULSE / SOL,0,5.5728374093e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=4%,control
 2026-12-28T16:35:48Z,ENTRY,14XKBQkWuh5yjHVDncYJp6fyjdjKj5msHReCAFmsQ9ig,Cigar / SOL,0,2.31644185702e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-28T16:39:07Z,ENTRY,YnURbVEntMhR8ABu4AQ7E3ZPTQDanTxMGPsRu1ib1Uy,WAR / SOL,0,2.31311023883e-05,100.0,research_failed,,,232.07,score=0.00 momentum=61%,mom
+2026-12-28T16:43:27Z,ENTRY,FpbSCWAbVHrBf5mNGHK1za5wTrM4qwqQ9aCvRZHcF83v,2099 / SOL,0,1.21740499547e-05,100.0,research_failed,,,232.07,score=0.00 momentum=75%,mom
+2026-12-28T16:46:31Z,FAILED,2bpUsAgJPd2vbcPcVLxYkarAWTEM454MSrHRLF26jwf9,GATE / wXMR,0,5.27059580685e-06,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
