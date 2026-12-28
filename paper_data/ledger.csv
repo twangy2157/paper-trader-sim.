@@ -32832,3 +32832,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-28T02:20:30Z,EXIT,91N2UomhH6J16Bo4WzPJzC4XRcFvCiqdp3akbxEGYErQ,ARTCOIN / SOL,0,3.35525894285e-05,100.0,timeout,-6.13,-6.13,232.07,exit_bar=2026-12-28T02:18:00Z,control
 2026-12-28T02:20:30Z,ENTRY,ByBt4tz4MGmvxr4VMh5mYHXq4wNTXmM2dfVwmnbz2p1N,CLAVICULAR / SOL,0,1.8733433856e-05,100.0,research_failed,,,232.07,score=0.00 momentum=39%,mom
 2026-12-28T02:22:11Z,ENTRY,AdYqykL99sA3CFh6qmYfzEjqyc8YAn4LXgUPFRUT6QJ3,ZOMX / SOL,0,5.40582848136e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-28T02:23:45Z,FAILED,3CToF2q34vpGoccNiZ2ax8F5ALi5H2HtM62quVMcLyn5,gettin57 / SOL,0,1.21161759027e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
+2026-12-28T02:26:58Z,ENTRY,9mTeCVFaKWFmarUM9W97mUhcUw3nVBUs52GMfT38VdqP,PCT / SOL,0,2.38180028383e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-0%,control
+2026-12-28T02:28:32Z,ENTRY,6mqXzRpzU8cfSHwCVUnZUm94yrfqBMQtjXyDXN28hDXD,MIBBLE / SOL,0,3.05409761528e-05,100.0,research_failed,,,232.07,score=0.00 momentum=120%,mom
+2026-12-28T02:30:05Z,EXIT,CmkAeJizkbAftkRbnwmqDiYFZ68pbeMpzJnV8BQLbbUy,FCR / SOL,0,0.00718997592186,100.0,sl,-100.03,-100.03,232.07,exit_bar=2026-12-28T01:46:00Z,mom
+2026-12-28T02:31:31Z,ENTRY,84gJsSH6CtsHwrdr9Z2jPAQX9Z4sHpZcdiKs5UQkZqb3,BLOOD / SOL,0,0.168463343576,100.0,research_failed,,,232.07,score=0.00 momentum=221070%,mom
+2026-12-28T02:33:05Z,FAILED,8xfyqSGA4kuDpz5bS6erszoHVb7EW6sGZCLpmYf8Bpxf,minecat / SOL,0,1.57008945178e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
