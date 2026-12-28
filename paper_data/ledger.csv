@@ -33051,3 +33051,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-28T10:40:28Z,EXIT,DrGThebVpcRSqZ6kJzXpAWNzJtN5rmxVapMrxHByuYpK,WWIII / SOL,0,2.3976278451e-05,100.0,rug,-100.02,-100.02,232.07,exit_bar=2026-12-28T10:39:00Z,mom
 2026-12-28T10:40:28Z,ENTRY,GwdsLfJAqq6gaPPC624EDt9kSTmb72ix7SfXhUa7RgWh,FCR / SOL,0,0.0913930473668,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
 2026-12-28T10:42:01Z,FAILED,7wAzHPmzBPZh6AaYkLG47bWRtyruWjM97EATfWFM5grT,VTEST2 / SOL,0,3.86137247887e-09,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",control
+2026-12-28T10:43:35Z,EXIT,FwumoZQRFHTz2qZNiLcvqK5jJBDtNqb8Ydi5N6KqTdG9,NBZD / SOL,0,2.53012160258e-05,100.0,honeypot,-101.0,-101.0,232.07,exit_bar=2026-12-28T10:42:00Z,control
+2026-12-28T10:45:16Z,EXIT,FjGjTStF53oLKKheuPg7JYzhG8B4AStMz8rn1Wtho1bN,loveium / SOL,0,8.45890641264e-06,100.0,timeout,-8.58,-8.58,232.07,exit_bar=2026-12-28T10:42:00Z,control
+2026-12-28T10:46:42Z,EXIT,9h74ZyQm3gtXvJ1s4gYSCQzfz6vdV34sdNdrZ7cQKHf7,OKG / USDT,0,0.99682643014,100.0,timeout,-6.07,-6.07,232.07,exit_bar=2026-12-28T10:45:00Z,control
+2026-12-28T10:51:21Z,ENTRY,FHiat6dN1oRtSa7yxZrzFpmVL37i8sxuvXikYq2kDH37,COIN / SOL,0,1.45260309185e-05,100.0,research_failed,,,232.07,score=0.00 momentum=107%,mom
