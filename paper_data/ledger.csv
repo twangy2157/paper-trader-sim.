@@ -33396,3 +33396,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-29T05:46:58Z,ENTRY,GTifHm8nFkned4TEN2crmkKUrtqqTsMwMooUWJTxM35T,CATCASH / SOL,0,0.000110010742102,100.0,proven_pool,,,232.07,age=122min,proven
 2026-12-29T05:46:58Z,ENTRY,5kcA1JikQbxrmtCNeLbTwKHcKbWgcPDvQ7CAMfocRM9v,JRDR / SOL,0,8.27786784873e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
 2026-12-29T05:50:10Z,EXIT,2eJzwrTxBeB7D5oYJCibA65oTmCjcbwH7T9QHweP9TJX,FCR / SOL,0,0.087708800362,100.0,timeout,-4.1,-4.1,232.07,exit_bar=2026-12-29T05:48:00Z,control
+2026-12-29T05:53:23Z,EXIT,4mat17Fk77uhgEpocEBxxmuKvuJ8ibhRrzBUX2uG84Ja,CLANK / SOL,0,7.86412591073e-05,100.0,rug,-100.02,-100.02,232.07,exit_bar=2026-12-29T05:51:00Z,mom
+2026-12-29T05:58:01Z,EXIT,7HAjCEd9zBeEGHHZ2s6WNSKTBrTTmnJhdprgB2megv9E,PEPAD / SOL,0,7.51831031297e-11,100.0,rug,-101.0,-101.0,232.07,exit_bar=2026-12-29T05:08:00Z,mom
+2026-12-29T05:59:27Z,ENTRY,CdV66V6b6mBK1nGM8jrV2CQNhxexfhdVb1MPmc59Bmrc,Dittmann / SOL,0,1.32536440827e-05,100.0,research_failed,,,232.07,score=0.00 momentum=68%,mom
+2026-12-29T06:02:32Z,ENTRY,BDAQ22CUvmAR5uRjL2EiugtcieDnzQU5tjojqS1aHEtp,XPAY / SOL,0,3.00854505341e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=3%,control
+2026-12-29T06:02:32Z,ENTRY,9jUASomKJQV3msfDuwTm5znfYknX6ge6fHgk5obh8gye,XPAY / SOL,0,2.91794923086e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=5%,control
