@@ -33579,3 +33579,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-29T17:59:46Z,ENTRY,5PV2x15cxtb5F6YszK2EMrSCuSETAsL653zWPwP2LeF8,AudaCity / SOL,0,0.000395051398135,100.0,research_failed,,,232.07,score=0.00 momentum=385%,mom
 2026-12-29T18:01:18Z,EXIT,bSN4En1PM2dpbDeq8ViF7kuQNAY3JLL2ZJ1iR4TGZq1,GOF / SOL,0,0.0857033043233,100.0,timeout,-3.98,-3.98,232.07,exit_bar=2026-12-29T17:59:00Z,control
 2026-12-29T18:02:43Z,ENTRY,CmLKArjnJp818uh2jRwHYSSznmjtwFwj3HqdhQGgabjN,INFR / SOL,0,9.01386731779e-06,100.0,research_failed,,,232.07,score=0.00 momentum=37%,mom
+2026-12-29T18:07:27Z,ENTRY,BBQCpWmcpHa1dHMQWeqAP5dEk85FNUQW3TjNmAY8Muwn,100M / SOL,0,4.41867999852e-08,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-100%,control
+2026-12-29T18:08:59Z,ENTRY,4RAv34gcXvhQXeaeoqhjJQvRotxEyw8v3mtjYe5wqtoZ,UGR / SOL,0,1.93247700609,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-1%,control
+2026-12-29T18:10:30Z,EXIT,68BwbRXaKiu4E4daMHcHJoRfkGGyP5dF3ZNUx2sKZQb3,SPOTTEDHYE / SOL,0,8.3417512912e-06,100.0,timeout,-8.97,-8.97,232.07,exit_bar=2026-12-29T18:09:00Z,control
+2026-12-29T18:12:09Z,EXIT,E5nhVyrn8SRsPk8hyn4J1as2HhVry4S1HKKhiqSzYXcW,PINCAT / SOL,0,3.31903210523e-05,100.0,tp,-100.01,-100.01,232.07,exit_bar=2026-12-29T17:35:00Z,mom
