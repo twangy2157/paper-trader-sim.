@@ -33570,3 +33570,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-29T17:38:29Z,ENTRY,H58XLuFaxURTwzjFuE1MsGbLHkouJEkcFkY5Vmfi1veY,Bonk / SOL,0,1.52482021323e-05,100.0,research_failed,,,232.07,score=0.00 momentum=21%,mom
 2026-12-29T17:40:00Z,ENTRY,7HkaNWyFaPGkQtXduPE57RNnVqYrSDLLWJspD4K2BxSW,FCR / SOL,0,0.224885038642,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
 2026-12-29T17:41:24Z,ENTRY,HS6MwJ5HdiECMqd9VC6XLzUucBBMzd3MbhtqdjpiMUM1,USMS / SOL,0,7.55827484055e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-29T17:42:57Z,EXIT,Bkzh3xHd2nBbX7DR9xtKMR1GzjcVJLzS8JJgTm4hPijH,LUNARLINK / SOL,0,5.47271620799e-05,100.0,timeout,-5.26,-5.26,232.07,exit_bar=2026-12-29T17:41:00Z,mom
+2026-12-29T17:46:00Z,EXIT,8jq9sBWu8H9j5EuTkhCELkUf3GvcZfUH5wb27xpQihZj,RIPPIN / SOL,0,1.99015459507e-05,100.0,timeout,-1.08,-1.08,232.07,exit_bar=2026-12-29T17:45:00Z,control
+2026-12-29T17:50:28Z,ENTRY,8Zh1VMRR3v17asdeCyYRGxbWU6Phpd4VjgYQ5yoTBmaG,2028 / SOL,0,1.65986502346e-05,100.0,research_failed,,,232.07,score=0.00 momentum=34%,mom
+2026-12-29T17:51:59Z,ENTRY,Cea95Yx31QxbfWBEpuD2EeWqLK2PXHX82iX29QwRYKR9,GREENWICH / SOL,0,1.94969762339e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=7%,control
