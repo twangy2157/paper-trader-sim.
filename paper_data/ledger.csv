@@ -33452,3 +33452,4 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-29T07:15:45Z,ENTRY,EdMyZbAB5NnFALvjVksb35pqPY9sSv1vnDTDKGZVWjJp,Quantperp / SOL,0,1.96964381973e-05,100.0,research_failed,,,232.07,score=0.00 momentum=44%,mom
 2026-12-29T07:17:25Z,EXIT,GvavSFRJacjMVVMRcgqoCXM6m9TCzWWkn2ZsvWCfNQ2T,ZOMBIE / SOL,0,9.24807201674e-06,100.0,timeout,-8.34,-8.34,232.07,exit_bar=2026-12-29T07:15:00Z,control
 2026-12-29T07:17:25Z,FAILED,71RMXo1Z6G6F3V5ivJ1HmpTccEc9Cq2xoRfH3eWTrU4X,SN / SOL,0,4.80102920366e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",control
+2026-12-29T07:20:38Z,ENTRY,7cPDJR1ALjqwxZJPnF594NmCvgBFXHRNfAoWx6d9HaYM,FCR / SOL,0,5.29847309466e-05,100.0,research_failed,,,232.07,score=0.00 momentum=11%,mom
