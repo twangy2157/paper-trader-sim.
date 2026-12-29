@@ -33603,3 +33603,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-29T18:45:48Z,ENTRY,F3z3Nw4ejsrrtrUPq7iHbcABgq2sv9QXpYwdmRS3XJqK,BNB / USDT,0,471.665553165,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-1%,control
 2026-12-29T18:45:48Z,ENTRY,8A12V3dTvTefnC8TK6V9Ax8JLfXzT9ov4v9fiU7VkSvy,GOAT / SOL,0,1.47758201688e-05,100.0,research_failed,,,232.07,score=0.00 momentum=43%,mom
 2026-12-29T18:45:48Z,ENTRY,2UTrfzJdMFLfHQm6sUi4extnC6hFhHFaWefegjJhsfmX,XSPA / SOL,0,1.32832469431e-05,100.0,research_failed,,,232.07,score=0.00 momentum=28%,mom
+2026-12-29T18:47:36Z,ENTRY,6hgMdbwCuCqxcxN6QzPcc1zm2UtTcKZfN2M6WVB8zMJS,UGR / SOL,0,1.54422948468e-05,100.0,research_failed,,,232.07,score=0.00 momentum=135%,mom
+2026-12-29T18:52:18Z,EXIT,8Zh1VMRR3v17asdeCyYRGxbWU6Phpd4VjgYQ5yoTBmaG,2028 / SOL,0,1.59968570646e-05,100.0,timeout,-7.22,-7.22,232.07,exit_bar=2026-12-29T18:51:00Z,mom
+2026-12-29T18:53:43Z,EXIT,Cea95Yx31QxbfWBEpuD2EeWqLK2PXHX82iX29QwRYKR9,GREENWICH / SOL,0,1.94136068624e-05,100.0,timeout,-3.93,-3.93,232.07,exit_bar=2026-12-29T18:52:00Z,control
+2026-12-29T18:55:22Z,EXIT,86S5tdN9aW485gkhwB1gDvbJm8YAFrXLF2zUtJLTFiu9,AudaCity / SOL,0,0.000163110158932,100.0,timeout,20.08,20.08,232.07,exit_bar=2026-12-29T18:54:00Z,mom
+2026-12-29T18:56:46Z,ENTRY,8eDaETbcpywYd5YxwyDtErBgmeWKxH2gTqXWcJg9VuT7,QUANT / SOL,0,9.00694434501e-10,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-100%,control
