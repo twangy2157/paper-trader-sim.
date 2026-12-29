@@ -33283,3 +33283,6 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-29T02:42:31Z,ENTRY,Br5auCGtPGSk5Hpvv4DXWmAmfu1QBKnJm7b8oXDcTY5m,2027 / SOL,0,0.000558021896388,100.0,research_failed,,,232.07,score=0.00 momentum=10%,mom
 2026-12-29T02:42:31Z,ENTRY,Hz9Fae2bZZPPvdsURXYSLMyUPdMzL9bNz3EUXSvM5PfA,ORANGUTAN / SOL,0,0.000102861230261,100.0,research_failed,,,232.07,score=0.00 momentum=12%,mom
 2026-12-29T02:44:11Z,ENTRY,DZtcQqgw6W5ifVzMcGYzwwDWZGEnNKUDi15cFEvPvTH7,Quant / SOL,0,1.66533975342e-05,100.0,research_failed,,,232.07,score=0.00 momentum=53%,mom
+2026-12-29T02:47:23Z,EXIT,WsuvtruzaoWwfRZxjj3EeA4kVfAd2qLgbPJaEMJQR6R,THRONE / SOL,0,4.65255125188e-06,100.0,timeout,-13.91,-13.91,232.07,exit_bar=2026-12-29T02:45:00Z,control
+2026-12-29T02:48:49Z,ENTRY,568xPKkfupyGzybiJ8FuHEGhKR1WG1PTf1Qb9UG8L8m,Orangutan / SOL,0,2.46074256409e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=5%,control
+2026-12-29T02:52:20Z,EXIT,HJSxopFQey2SBjUyXdYg2CxECmEeoUAksPq6bDNtVbyu,Opbot / SOL,0,3.78230637331e-05,100.0,rug,-100.02,-100.02,232.07,exit_bar=2026-12-29T02:50:00Z,mom
