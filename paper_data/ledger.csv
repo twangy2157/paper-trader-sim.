@@ -33433,3 +33433,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-29T06:42:57Z,EXIT,EgWf513a98qvM7DFrPYf3qS8MUrfXHpRJwCyptZfFZ1S,降龍十八掌 / SOL,0,8.71040573463e-05,100.0,tp,-100.01,-100.01,232.07,exit_bar=2026-12-29T06:27:00Z,mom
 2026-12-29T06:44:30Z,EXIT,DeK9ozwfMHg5XJMJNvSkS6RLRPwBXRzEx7Dq1L7fSuqq,🐸国王蛙 / SOL,0,6.66521774948e-07,100.0,rug,-100.42,-100.42,232.07,exit_bar=2026-12-29T06:18:00Z,mom
 2026-12-29T06:44:30Z,ENTRY,BeqqZ62okkvhEeknPK2p28AsdLzovyTS9kCC81v9LQrw,diamonds / USDC,0,7.75645741012e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-29T06:47:43Z,ENTRY,4HtPxp7kK84zxAzAHVwwAxiF7qr3UBzRKDBbTU5Wf3C4,DITTMANN / SOL,0,1.43722656071e-05,100.0,research_failed,,,232.07,score=0.00 momentum=31%,mom
+2026-12-29T06:49:23Z,EXIT,5kcA1JikQbxrmtCNeLbTwKHcKbWgcPDvQ7CAMfocRM9v,JRDR / SOL,0,8.01412465096e-06,100.0,timeout,-9.05,-9.05,232.07,exit_bar=2026-12-29T06:47:00Z,control
+2026-12-29T06:50:48Z,FAILED,831QExS3pvgEgsasM224JtJoC6jmH4gvJDk4tNLHoeaG,CAMI / SOL,0,1.86100815522e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",dip
+2026-12-29T06:52:28Z,ENTRY,2PppMspABhUpqRptzrFb7erG2bQQRyYzFxE5EDxp8un4,NIFE / SOL,0,1.82880715167e-05,100.0,research_failed,,,232.07,score=0.00 momentum=64%,mom
+2026-12-29T06:55:26Z,FAILED,7Va1ctAaTZtwEGKZMr7owoFBHdLo76JSPB6WxAaBF6R3,FUDEL / SOL,0,1.25259819772e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
