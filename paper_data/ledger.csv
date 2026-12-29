@@ -33391,3 +33391,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-29T05:37:35Z,ENTRY,491mPex88HLtgFteGKiPTffffTCi7ykQbvMwMPe95RSw,QUANTPERP / SOL,0,0.000187288822806,100.0,research_failed,,,232.07,score=0.00 momentum=137%,mom
 2026-12-29T05:37:35Z,ENTRY,5pF3LUPAZbnVu94NzviA7gtawUjYvu9jioqjsqAsc7UW,manifest / SOL,0,2.51683651901e-05,100.0,research_failed,,,232.07,score=0.00 momentum=14%,mom
 2026-12-29T05:40:40Z,ENTRY,EgWf513a98qvM7DFrPYf3qS8MUrfXHpRJwCyptZfFZ1S,降龍十八掌 / SOL,0,4.35520286732e-05,100.0,research_failed,,,232.07,score=0.00 momentum=47%,mom
+2026-12-29T05:42:28Z,EXIT,Ea2tGe9HkYfRSKWzYb8dQZoj2hq96SFpZENTkgVe9Vb,2027 / SOL,0,3.76786287233e-05,100.0,tp,-100.01,-100.01,232.07,exit_bar=2026-12-29T05:04:00Z,mom
+2026-12-29T05:42:28Z,ENTRY,DeK9ozwfMHg5XJMJNvSkS6RLRPwBXRzEx7Dq1L7fSuqq,🐸国王蛙 / SOL,0,4.73985801164e-05,100.0,research_failed,,,232.07,score=0.00 momentum=47%,mom
+2026-12-29T05:46:58Z,ENTRY,GTifHm8nFkned4TEN2crmkKUrtqqTsMwMooUWJTxM35T,CATCASH / SOL,0,0.000110010742102,100.0,proven_pool,,,232.07,age=122min,proven
+2026-12-29T05:46:58Z,ENTRY,5kcA1JikQbxrmtCNeLbTwKHcKbWgcPDvQ7CAMfocRM9v,JRDR / SOL,0,8.27786784873e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-29T05:50:10Z,EXIT,2eJzwrTxBeB7D5oYJCibA65oTmCjcbwH7T9QHweP9TJX,FCR / SOL,0,0.087708800362,100.0,timeout,-4.1,-4.1,232.07,exit_bar=2026-12-29T05:48:00Z,control
