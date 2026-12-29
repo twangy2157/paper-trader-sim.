@@ -33401,3 +33401,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-29T05:59:27Z,ENTRY,CdV66V6b6mBK1nGM8jrV2CQNhxexfhdVb1MPmc59Bmrc,Dittmann / SOL,0,1.32536440827e-05,100.0,research_failed,,,232.07,score=0.00 momentum=68%,mom
 2026-12-29T06:02:32Z,ENTRY,BDAQ22CUvmAR5uRjL2EiugtcieDnzQU5tjojqS1aHEtp,XPAY / SOL,0,3.00854505341e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=3%,control
 2026-12-29T06:02:32Z,ENTRY,9jUASomKJQV3msfDuwTm5znfYknX6ge6fHgk5obh8gye,XPAY / SOL,0,2.91794923086e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=5%,control
+2026-12-29T06:04:12Z,EXIT,78589ndm6dx92RjnfUo9rRV8R7NsZMrfzgYTkGakKCee,CAP / SOL,0,6.36020482651e-05,100.0,sl,-100.03,-100.03,232.07,exit_bar=2026-12-29T05:06:00Z,mom
+2026-12-29T06:05:38Z,ENTRY,BVG6XcaNvyGJBALh1yXkQAEQbpq5Kf2qwnPrfHzx2Vco,34% / SOL,0,1.43782605087e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-29T06:08:43Z,EXIT,AAEee2Hbxanv385QwkgXAsYrxjetoC2dR6q9YcGM4FYP,FIDEL / SOL,0,3.11497357391e-05,100.0,tp,-97.35,-97.35,232.07,exit_bar=2026-12-29T05:32:00Z,mom
+2026-12-29T06:10:22Z,EXIT,FMti4myuaT6aTwxmi84CgdFN49jQ1FhXTBbZjuyZgfCR,🔶 / SOL,0,1.45164084525e-05,100.0,rug,-100.02,-100.02,232.07,exit_bar=2026-12-29T06:08:00Z,mom
+2026-12-29T06:13:20Z,EXIT,8d9Pw61h2vNLSVig9nE1ziyX9yuNrabtYxmmwSCsyN3W,$broke / SOL,0,5.15738416879e-05,100.0,timeout,-3.97,-3.97,232.07,exit_bar=2026-12-29T06:12:00Z,mom
