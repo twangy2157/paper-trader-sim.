@@ -33444,3 +33444,11 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-29T07:04:49Z,EXIT,BDAQ22CUvmAR5uRjL2EiugtcieDnzQU5tjojqS1aHEtp,XPAY / SOL,0,3.20190755012e-05,100.0,timeout,1.27,1.27,232.07,exit_bar=2026-12-29T07:03:00Z,control
 2026-12-29T07:06:29Z,EXIT,9jUASomKJQV3msfDuwTm5znfYknX6ge6fHgk5obh8gye,XPAY / SOL,0,3.19367888601e-05,100.0,timeout,5.55,5.55,232.07,exit_bar=2026-12-29T07:03:00Z,control
 2026-12-29T07:08:02Z,EXIT,BVG6XcaNvyGJBALh1yXkQAEQbpq5Kf2qwnPrfHzx2Vco,34% / SOL,0,1.41156793155e-05,100.0,timeout,-6.51,-6.51,232.07,exit_bar=2026-12-29T07:06:00Z,control
+2026-12-29T07:09:35Z,ENTRY,8F93jbDfkKEucGLBRAC3Dku88p3Nz7htd6XDcPdcpiqv,CLANK / SOL,0,1.80920237596e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=1%,control
+2026-12-29T07:09:35Z,ENTRY,8ccyaWRzhwLmzjJxU4qGf6eGovW2yzEqTGzh5j9ugzej,UGR / USDC,0,0.0322344052783,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-29T07:11:15Z,EXIT,5jeG2YiR3tKVSSdqqmzgoLoCzd4K1txaZRu2ven3czEV,US.CUBA / SOL,0,0.000179828195532,100.0,tp,94.58,94.58,232.07,exit_bar=2026-12-29T05:03:00Z,proven
+2026-12-29T07:12:40Z,ENTRY,7p3stetw7BNpttSFjxPc4kpEbcQBvhk8ro9Kv2wxGzVU,USOV / SOL,0,0.204481067437,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-1%,control
+2026-12-29T07:14:20Z,ENTRY,B2pN9h8a5NYjcpmZzPcpFpGSM9wCUpBFDdgUCfEVRPBM,FCR / SOL,0,0.00110982853058,100.0,control_no_momentum,,,232.07,score=0.00 momentum=4%,control
+2026-12-29T07:15:45Z,ENTRY,EdMyZbAB5NnFALvjVksb35pqPY9sSv1vnDTDKGZVWjJp,Quantperp / SOL,0,1.96964381973e-05,100.0,research_failed,,,232.07,score=0.00 momentum=44%,mom
+2026-12-29T07:17:25Z,EXIT,GvavSFRJacjMVVMRcgqoCXM6m9TCzWWkn2ZsvWCfNQ2T,ZOMBIE / SOL,0,9.24807201674e-06,100.0,timeout,-8.34,-8.34,232.07,exit_bar=2026-12-29T07:15:00Z,control
+2026-12-29T07:17:25Z,FAILED,71RMXo1Z6G6F3V5ivJ1HmpTccEc9Cq2xoRfH3eWTrU4X,SN / SOL,0,4.80102920366e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",control
