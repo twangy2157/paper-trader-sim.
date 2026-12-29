@@ -33645,3 +33645,6 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-29T20:04:17Z,EXIT,89Y8GscpSkiWmx2orsKqBq6jNqFySbhEvMsCkCmx9nCZ,2027 / SOL,0,0.000285985398342,100.0,rug,-4.98,-4.98,232.07,exit_bar=2026-12-29T20:02:00Z,control
 2026-12-29T20:05:42Z,ENTRY,DnsaCVmmen44UUWy174DB6AQMn8nMabuU4kTESN1ZDe2,MOONROCK / SOL,0,7.30579042825e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
 2026-12-29T20:05:42Z,ENTRY,9Tb3v2iV42sZT38gozKr4jvCQqsJGaZnMEsk3b9a1Ky,USFF / SOL,0,0.33380149948,100.0,control_no_momentum,,,232.07,score=0.00 momentum=1%,control
+2026-12-29T20:14:59Z,EXIT,B17No7SBsEMmedHFnToSg8EuUApcu3M9BW6D4PtMefeb,AGI / SOL,0,2.36149497782e-08,100.0,timeout,-4.72,-4.72,232.07,exit_bar=2026-12-29T20:13:00Z,control
+2026-12-29T20:16:31Z,EXIT,6mXrjgnnuqtCqixiYhPodSYZvUTTpKmTB43gjjDFcuZE,2028 / SOL,0,6.57730911848e-10,100.0,rug,-101.0,-101.0,232.07,exit_bar=2026-12-29T19:17:00Z,mom
+2026-12-29T20:20:59Z,ENTRY,G9GCzkLmzZrBTqh9Jcd1a9cMKNUz7QwkLGJy42NozmJm,SLAYA / SOL,0,6.98300021135e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
