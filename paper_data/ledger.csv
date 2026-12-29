@@ -33270,3 +33270,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-29T02:05:29Z,ENTRY,3rB9Hj26pTkqBjdvQNeWcwyfesnPkeQGdz6rDBRhiyPZ,BONKCOIN / Bonk,0,2.00243935218e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-2%,control
 2026-12-29T02:08:27Z,ENTRY,ARo5jvGYwWrGDsLvt2fLbmcVqVrS7BaBBk77eo3vd8QL,TANGENT / SOL,0,4.38021180583e-05,100.0,research_failed,,,232.07,score=0.00 momentum=11%,mom
 2026-12-29T02:12:57Z,ENTRY,9HMYAg18XwmoDYbT1K3tDNt47VFzWR34FmDQzpGTfySm,AI / SOL,0,8.67499934287e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-20%,control
+2026-12-29T02:14:37Z,ENTRY,CS3SXf5X5mQvnQYHdKGkbAmB15vQTsSnmZ2JZPTir6D,Auranthe / SOL,0,9.06053910236e-06,100.0,research_failed,,,232.07,score=0.00 momentum=31%,mom
+2026-12-29T02:14:37Z,FAILED,5jeG2YiR3tKVSSdqqmzgoLoCzd4K1txaZRu2ven3czEV,US.CUBA / SOL,0,5.85872093839e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",control
+2026-12-29T02:20:47Z,ENTRY,WzPs3hMBxbGm5A1bLSDEfUAVTirWeJNwFBPcPcpBwGj,Orangutan / SOL,0,2.32899917402e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-29T02:23:45Z,ENTRY,6vceAsBs2VR4WgVm3EiNCMAheKp1z3E8dTTLvqXVUADz,INFR / SOL,0,1.45510434353e-05,100.0,research_failed,,,232.07,score=0.00 momentum=117%,mom
