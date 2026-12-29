@@ -33484,3 +33484,12 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-29T15:28:12Z,ENTRY,4i4DtZfqyVyZ6jQyA1pYeXbUeyiEbsnbJqX2ET7uKyTz,STILLLIVE / USDC,0,0.000361339953417,100.0,research_failed,,,232.07,score=0.00 momentum=18%,mom
 2026-12-29T15:29:29Z,ENTRY,HRstAZ5vAihF1AcxKrT7zkpYPLYXvEZadQv3xxK6i3zV,2027 / SOL,0,0.000285538732895,100.0,control_no_momentum,,,232.07,score=0.00 momentum=10%,control
 2026-12-29T15:32:25Z,ENTRY,52RqMtzkkMFJHgXGjLH9tdBqfsUAzJFB3iraRt32P1vn,ziman / SOL,0,1.04009146726e-05,100.0,research_failed,,,232.07,score=0.00 momentum=175%,mom
+2026-12-29T15:33:57Z,ENTRY,Dgb2yUQMy5JcbvojRSTTEdJUm5eAmDsPm8V1RJhfVEqo,TOLY / SOL,0,1.53792947704e-05,100.0,research_failed,,,232.07,score=0.00 momentum=47%,mom
+2026-12-29T15:35:28Z,ENTRY,3PkvozeQJFt5cu7rK5jWJs454M8U9XFVo4BupXgivg2p,ZEC / SOL,0,866.632458133,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-29T15:35:28Z,ENTRY,4JHMsKXrie7e8PW8Eps13PCysCGxgQt95zaPWC98Pr7n,QVIRUS / SOL,0,1.70126795535e-05,100.0,research_failed,,,232.07,score=0.00 momentum=33%,mom
+2026-12-29T15:37:00Z,ENTRY,HjKCTeQxHx8bj7LZJovmYRbhb3qknP2117VBaFB6zcSh,DOF / SOL,0,1.39397659874e-05,100.0,research_failed,,,232.07,score=0.00 momentum=85%,mom
+2026-12-29T15:37:00Z,FAILED,CJfPBhmQmKSHkAp45bApUKoFTV7zY2NPpvpyr2AUULfb,xHYPE / URANUS,0,0.620031209248,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",control
+2026-12-29T15:39:49Z,ENTRY,EeKZ6tki68J1ganPQCJ4ATqiSnAU69XCxrTrWcnauuBg,造浪 / SOL,0,0.000133240522448,100.0,research_failed,,,232.07,score=0.00 momentum=60%,mom
+2026-12-29T15:41:28Z,ENTRY,H4ZMzRpX3MiuEFfL2aryL7gBC216PQFPfCfM9t6vXeAg,2027 / SOL,0,2.21213137521e-05,100.0,research_failed,,,232.07,score=0.00 momentum=74%,mom
+2026-12-29T15:41:28Z,ENTRY,DywmrSUHuc8oakNQFMLgRb5jKy7wcTbYsCYXaaJr3ZQD,PHANTOM / SOL,0,6.74151885017e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-29T15:42:59Z,ENTRY,D7Fk394SMiQe66EGGd4QuiKXbTcqFXnaWFVTvghjzJja,$FLBZ / SOL,0,7.9444967679e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
