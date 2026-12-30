@@ -33739,3 +33739,5 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-30T03:04:37Z,FAILED,BiYuchQb1SzYcEQfVsZXeNUF9fyTq1uoE8TRGoe9Xpum,DOF / SOL,0,2.09323000729e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
 2026-12-30T03:06:16Z,EXIT,2Gp48bteQDwsmcH9vaAaJk9o2pujXfkZfkBQcPiDJsdf,EA / SOL,0,6.51418188356e-05,100.0,sl,-100.03,-100.03,232.07,exit_bar=2026-12-30T02:09:00Z,mom
 2026-12-30T03:07:41Z,EXIT,74jzkki4rLDhVCMgXzQzR1s6k2LutxekWXQRS5sJBSFZ,REKT / SOL,0,1.23294783467e-05,100.0,tp,88.47,88.47,232.07,exit_bar=2026-12-30T02:21:00Z,mom
+2026-12-30T03:09:27Z,ENTRY,8iaxkbyWeysdrnEmGMArEYeBx56ejVBXw7kKLQgJ55fx,marlix / SOL,0,0.000286406140215,100.0,research_failed,,,232.07,score=0.00 momentum=240%,mom
+2026-12-30T03:14:09Z,EXIT,895vT9XaEA3pZEyDEXbmgcD4S1AhZo3iUqxHg2ePYvoZ,FCR / SOL,0,0.00010777443025,100.0,tp,-100.01,-100.01,232.07,exit_bar=2026-12-30T02:20:00Z,mom
