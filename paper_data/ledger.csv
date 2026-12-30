@@ -33969,3 +33969,13 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-30T10:33:37Z,ENTRY,5Y32Y5K1upztxH37oaRZovXfZxmgWMuTG21nUqacKszF,RETIRE / SOL,0,7.92082418754e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
 2026-12-30T10:35:17Z,EXIT,BKwYoHE6eh2Ft61UjVtRfH5WSc1Fuhbam1VoHhuUVr2p,PANDA / SOL,0,7.00287255147e-06,100.0,timeout,-9.55,-9.55,232.07,exit_bar=2026-12-30T10:33:00Z,control
 2026-12-30T10:36:44Z,ENTRY,HuK2knaftyvxnTEPx54oKb9Zgn7fUXfDB6E9CmywvCV8,RETIRE / SOL,0,1.28831607986e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=6%,control
+2026-12-30T10:38:33Z,ENTRY,7zLpUUWJfypTxLGSC3z87Khuh6k9dxR4YQ7mKEKBSSQt,HONKC / SOL,0,3.88070944816e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-30T10:38:33Z,ENTRY,GRFET5TesAs1X4rbRkXike8GbJ9CiWfHPipsc5cFxjoV,P27 / SOL,0,0.308992415844,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-30T10:40:14Z,EXIT,DTHEwYKbyDFhaeQCUj6zXPjJZ884iibykySfB5jiSXar,SOL / SOL,0,7.11680241267e-06,100.0,timeout,-9.93,-9.93,232.07,exit_bar=2026-12-30T10:38:00Z,control
+2026-12-30T10:41:40Z,ENTRY,G8fNZEM1b24zFkKnmnieEoxWVxARqh6GM6FEabf6Feud,US.CUBA / SOL,0,5.98400752336e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=8%,control
+2026-12-30T10:41:40Z,FAILED,6KcAaiQFkiHd8kDp8tUPbWiQVoUD29UJZ6sRSa38Yj5,FROG / SOL,0,1.39092521267e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",control
+2026-12-30T10:41:40Z,ENTRY,9GCt2yR6q8vmXh8hDrxPAVGdpcweKrTmeUpv9Z5BmmV,OKKD / USDT,0,0.996396955322,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-0%,control
+2026-12-30T10:43:21Z,EXIT,HTRGTwV5rx6iLrn2psDLDSXE7dUT9LtVyvty2fYwTZ7r,OKDT / USDT,0,0.996764425292,100.0,timeout,-3.18,-3.18,232.07,exit_bar=2026-12-30T10:41:00Z,control
+2026-12-30T10:44:47Z,FAILED,FTfpz7oCidCcrv1x3MfSjd4KEQpTsNsnYkspHYLvhsEM,WOFL / SOL,0,1.54220941184e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
+2026-12-30T10:46:21Z,EXIT,8GgDqSF8gtXVXKdVXuTEtbDsTFr9D3Hokv9rzUMtQGKu,P27 / SOL,0,4.81190783502e-05,100.0,timeout,86.15,86.15,232.07,exit_bar=2026-12-30T10:44:00Z,mom
+2026-12-30T10:47:47Z,EXIT,3BikbZMbRhTMcwYXF6SzYuLNxQMazgKKgG3soeWkQhzd,NOVA / SOL,0,2.90988467817e-05,100.0,timeout,73.43,73.43,232.07,exit_bar=2026-12-30T10:46:00Z,mom
