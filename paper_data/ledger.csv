@@ -33667,3 +33667,6 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-29T23:48:20Z,EXIT,3oAvdK2QDWS7XZBRb7ejSxLgN5AW3Thqw37Xf9d2mahG,GEN / SOL,0,2.27457979843e-05,100.0,rug,-100.35,-100.35,232.07,exit_bar=2026-12-29T20:35:00Z,mom
 2026-12-29T23:49:44Z,EXIT,4uAh87iCWXMaUNNotSoyTyQ4da8hSQYKZG6f5CxiJ1Ja,OKG / USDT,0,0.995558110645,100.0,timeout,-6.07,-6.07,232.07,exit_bar=2026-12-29T21:29:00Z,control
 2026-12-29T23:52:48Z,ENTRY,5Uf8nZhujuCQx2uX4kmo4xY4svcYDN16RxX98TMWAcn7,2027 / SOL,0,1.63249313401e-05,100.0,research_failed,,,232.07,score=0.00 momentum=130%,mom
+2026-12-29T23:57:38Z,ENTRY,7c6kf4WwLzewXeMTVfvXR2JkHrFMNdQiUv1KNtJ5aT1y,INFR / SOL,0,1.21553031479e-05,100.0,research_failed,,,232.07,score=0.00 momentum=86%,mom
+2026-12-30T00:02:47Z,ENTRY,33ZijwQkh4mciuQzUsRvQP2bZWqrEC3wDvTFoFvabisM,oracle / SOL,0,1.2717192339e-05,100.0,research_failed,,,232.07,score=0.00 momentum=60%,mom
+2026-12-30T00:02:47Z,ENTRY,AoozqZagnGMFfFB2EFARdGBRGFE3dWULz3yjphvQnYxj,STENKS / SOL,0,1.91268005903e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
