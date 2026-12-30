@@ -34063,3 +34063,13 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-30T15:42:58Z,ENTRY,4Ykqe8rMLABxoxEg9wbm4pSi5VqCFQsDwV3EBSFrJFT8,SUPERVIB / SOL,0,7.3268848018e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-13%,control
 2026-12-30T15:44:32Z,EXIT,CkkWh3wcjzYM57pe4CtfAVG1GGhFWAGoHTfLVRaWxPwp,ETF / SOL,0,0.000102601349889,100.0,rug,-100.02,-100.02,232.07,exit_bar=2026-12-30T15:43:00Z,mom
 2026-12-30T15:46:05Z,ENTRY,GQkbTZFND2FrqwmYMWQrkodkx1hpmwhQnnb7xSPubci1,P27 / SOL,0,0.345324275155,100.0,control_no_momentum,,,232.07,score=0.00 momentum=1%,control
+2026-12-30T15:47:41Z,ENTRY,6t7aFspxxJpeZ88NsfMdGJwaxeYFDm2Rao8MkgA5opEJ,2029 / SOL,0,1.57134916871e-05,100.0,research_failed,,,232.07,score=0.00 momentum=128%,mom
+2026-12-30T15:47:41Z,ENTRY,FGfEBRc9SabeZpMyD94yRLcwDK8UXbxf6kq77GRixnmo,34% / SOL,0,1.11681950884e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=9%,control
+2026-12-30T15:49:22Z,ENTRY,E3Aj9QGpP59EmeJoP3ANyoUgbHbqL3D751aN5Q6TJv2w,FELON / SOL,0,4.79239505665e-05,100.0,research_failed,,,232.07,score=0.00 momentum=161%,mom
+2026-12-30T15:50:48Z,EXIT,pi9ouYsnWASaJLUbLZw6r6uLbUUVRq3We6XfDHstZjZ,BCHᅠ / USDT,0,185.593057116,100.0,timeout,-2.65,-2.65,232.07,exit_bar=2026-12-30T15:49:00Z,control
+2026-12-30T15:50:48Z,ENTRY,GndeuH2pShRCvxiZWkkq74VZUaU1k6kkQaSbfeHhCBau,QUANTUM / SOL,0,1.906509718e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-5%,control
+2026-12-30T15:52:29Z,ENTRY,Gf2nGqPFW6WpAQWfyqxi6ZfviUp8U8Dq1Smc7n3q3x9H,PONSCAT / SOL,0,2.36058393664e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-30T15:52:29Z,ENTRY,8NCWxQc4wRVhMwBvd5zkrxvUoG2dv3EPi6ibYUXUjy6X,Meme Win / SOL,0,6.44645929018e-06,100.0,research_failed,,,232.07,score=0.00 momentum=18%,mom
+2026-12-30T15:55:29Z,EXIT,4ksDwnwdbu93NT1sAXhKqozgAEj9yqu227L8KHA9YCWJ,UGR / SOL,0,0.00301464001834,100.0,sl,-100.02,-100.02,232.07,exit_bar=2026-12-30T15:10:00Z,mom
+2026-12-30T15:57:03Z,EXIT,A6i3zrHqRbpm4nXt65Q8L7x2JgiAdDJM5rhD8Z97Y2xk,量子羊 / SOL,0,0.00016944570026,100.0,rug,-100.02,-100.02,232.07,exit_bar=2026-12-30T15:56:00Z,mom
+2026-12-30T15:57:03Z,ENTRY,2vgrctAQRs95KkXcYgY3zGoZQ27eNcUquWJUiNc8rrxD,GOOPER / SOL,0,9.17227130957e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
