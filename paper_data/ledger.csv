@@ -33827,3 +33827,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-30T06:30:28Z,ENTRY,FFm6z51uJBdXwP6XY8x7j8WuKbSmABiGxoHo7Ppsfdz2,2099 / SOL,0,1.41889326429e-05,100.0,research_failed,,,232.07,score=0.00 momentum=109%,mom
 2026-12-30T06:32:02Z,ENTRY,2yN5wm7EzLVkTHw2cMWPXBiuuuqK6zFH1b3oEhgpQJNA,ERC20 / USDC,0,1.00210988481,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
 2026-12-30T06:32:02Z,ENTRY,5UbwBBdYbTN8X4rutM2nKead4RZi76nDPYgchkDQQhVK,BEP20 / USDC,0,1.00217772286,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-30T06:39:43Z,ENTRY,dD1Dw4sAfphBpEbgBSXsj4qPSwHfrK1XgBTb2o8xAKZ,Croc / SOL,0,1.80408276983e-05,100.0,research_failed,,,232.07,score=0.00 momentum=51%,mom
+2026-12-30T06:39:43Z,FAILED,5QWoyYDvkH6PjWgiREepSzfYoNAx8e6rx9tJW4hrwx5V,AINN / SOL,0,1.23253366776e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
+2026-12-30T06:42:51Z,FAILED,9Yndf9i7cNuTwjFwvdkTQPuGERTwUhAzHwbEzg65q3nd,22M / SOL,0,0.000116945087909,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
+2026-12-30T06:44:31Z,ENTRY,46aTqVfLmnxHv5gESXZ2RaH27f2cgMxioyeCX5GVBhNT,AINN / SOL,0,1.35923857781e-05,100.0,research_failed,,,232.07,score=0.00 momentum=67%,mom
