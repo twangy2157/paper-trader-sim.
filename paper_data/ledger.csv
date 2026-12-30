@@ -33935,3 +33935,11 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-30T09:39:03Z,EXIT,EwTaZTdZ5RGL7UonCozXpkzz67YkxjQsXuzEhgbkKjvG,UGR / SOL,0,0.00401951013344,100.0,tp,-100.01,-100.01,232.07,exit_bar=2026-12-30T08:58:00Z,mom
 2026-12-30T09:40:29Z,ENTRY,HTRGTwV5rx6iLrn2psDLDSXE7dUT9LtVyvty2fYwTZ7r,OKDT / USDT,0,0.997733569797,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
 2026-12-30T09:42:02Z,EXIT,EyjbnvAxuD9ce9ekhiVgW4EhDdCFxMyHR8gpX6NJnMjT,oracle / SOL,0,4.24406207333e-05,100.0,tp,93.57,93.57,232.07,exit_bar=2026-12-30T09:19:00Z,mom
+2026-12-30T09:43:38Z,ENTRY,8GgDqSF8gtXVXKdVXuTEtbDsTFr9D3Hokv9rzUMtQGKu,P27 / SOL,0,2.50346202749e-05,100.0,research_failed,,,232.07,score=0.00 momentum=60%,mom
+2026-12-30T09:45:18Z,ENTRY,3BikbZMbRhTMcwYXF6SzYuLNxQMazgKKgG3soeWkQhzd,NOVA / SOL,0,1.61809937903e-05,100.0,research_failed,,,232.07,score=0.00 momentum=51%,mom
+2026-12-30T09:45:18Z,ENTRY,73rVKzGe7DCSasgaZnRwL67GSujtWp6KqiBh9fXyeXRu,SATINU / SOL,0,6.82695615275e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-30T09:46:45Z,ENTRY,GGXcbApk1CbFjX7uBZRpgfcYh8bkTctpEu5cvjLtCY3S,gut / SOL,0,2.34007272237e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=5%,control
+2026-12-30T09:46:45Z,ENTRY,99DFFhemaL4rpb6Bcv3nqqq2jwcYS8kJpw7MNXx84sZa,GUINEAPIG / SOL,0,7.73220001328e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-30T09:48:25Z,FAILED,TpShTcYMcbADjLi1Ly5MPcq9xMMtNWMLYFMX4HSYKUZ,COGE / SOL,0,1.67725177975e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",control
+2026-12-30T09:48:25Z,ENTRY,HkrHSvhFnVobeZX9rdoJPZzHvMdZC45QopWAArqoU2KC,RECRUITER / SOL,0,1.52657338277e-05,100.0,research_failed,,,232.07,score=0.00 momentum=39%,mom
+2026-12-30T09:53:06Z,ENTRY,29BfFbnkpBaSkATAE4Hge6vPWNjY1DksXxm6VN5MDN5h,QRUSH / RUSH,0,2.12795207602e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-0%,control
