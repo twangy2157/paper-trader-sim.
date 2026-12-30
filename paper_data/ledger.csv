@@ -34174,3 +34174,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-30T19:17:39Z,ENTRY,FUKdgkunqMw6FaTsFmAReo2GwEU3tzdbkxpmHahjmMVK,TREMP / SOL,0,7.69351467353e-05,100.0,research_failed,,,232.07,score=0.00 momentum=199%,mom
 2026-12-30T19:22:19Z,ENTRY,7K5jbhPzbPC9MoPs9gkmnQbpxuSu95JbmxNaJcp7Zzio,SIUUUYEAR / SOL,0,8.35625895587e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
 2026-12-30T19:25:26Z,EXIT,9cEiNC3HLxQRN23xKWk5vmGz5xzRaSTkSd5EUSWozU4y,ACAT / SOL,0,4.7847026677e-08,100.0,rug,-100.84,-100.84,232.07,exit_bar=2026-12-30T18:28:00Z,mom
+2026-12-30T19:27:08Z,ENTRY,HkxurtF5Jzh7Ca6dd3zE1Z8gydcniSrzr9pHxu7zLKji,TRONCOIN / SOL,0,0.000100274638306,100.0,research_failed,,,232.07,score=0.00 momentum=325%,mom
+2026-12-30T19:28:35Z,ENTRY,5gUNJiRAz3VJCkYZgKXNc7mrYJQDH8e3gUCoA3LL4EmY,NIFE / SOL,0,1.52761626479e-05,100.0,research_failed,,,232.07,score=0.00 momentum=126%,mom
+2026-12-30T19:28:35Z,ENTRY,6xbgoD6k4j3uKaMhanA6N2rAMGYggUbK8fhruixfqpxV,P27 / SOL,0,0.014579149745,100.0,control_no_momentum,,,232.07,score=0.00 momentum=3%,control
+2026-12-30T19:31:42Z,ENTRY,EVLPPvn2MGVYgQAiAs8WShUUqwbMX9ax3GKNqKyUrs1Y,AINN / SOL,0,2.42809924488e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=4%,control
+2026-12-30T19:33:22Z,EXIT,CmzyH7eAioARXr5aEZv5EihzAsAWbwUnP7o6iExMUnvn,UGR / SOL,0,1.25083169205,100.0,timeout,-4.97,-4.97,232.07,exit_bar=2026-12-30T19:32:00Z,control
