@@ -34169,3 +34169,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-30T19:13:03Z,EXIT,AK6pANeFtuPPTigebVN9DLU1aqTCWWzs4TcUARy7uVG8,CMINER / SOL,0,2.32934620604e-05,100.0,rug,-6.49,-6.49,232.07,exit_bar=2026-12-30T19:11:00Z,mom
 2026-12-30T19:14:30Z,EXIT,AsLiaf32NjbeNLJezwdzUNx1J1ZFiY9Mbtjub4iYp9hU,HEDGEHOG / SOL,0,7.79680099052e-06,100.0,timeout,-9.08,-9.08,232.07,exit_bar=2026-12-30T19:11:00Z,control
 2026-12-30T19:14:30Z,ENTRY,GBScNHe5c73c9NbVq5cKj2oyNrkB5RjuGxf1pxNnxuN3,BUBBLE / SNAP,0,2.16286764113e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-10%,control
+2026-12-30T19:16:13Z,FAILED,CtYE7fDpzpBFoU9MtH3tRRHn8wBpWNbyd9e8PRPG6T2r,ORIGAMI / SOL,0,3.34433646805e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",control
+2026-12-30T19:16:13Z,ENTRY,HNqP9oNgPDSbqW5K3cT9iuq55nJxXc6gjUYMp6VmtbEj,P27 / SOL,0,7.03726255654e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=6%,control
+2026-12-30T19:17:39Z,ENTRY,FUKdgkunqMw6FaTsFmAReo2GwEU3tzdbkxpmHahjmMVK,TREMP / SOL,0,7.69351467353e-05,100.0,research_failed,,,232.07,score=0.00 momentum=199%,mom
+2026-12-30T19:22:19Z,ENTRY,7K5jbhPzbPC9MoPs9gkmnQbpxuSu95JbmxNaJcp7Zzio,SIUUUYEAR / SOL,0,8.35625895587e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-30T19:25:26Z,EXIT,9cEiNC3HLxQRN23xKWk5vmGz5xzRaSTkSd5EUSWozU4y,ACAT / SOL,0,4.7847026677e-08,100.0,rug,-100.84,-100.84,232.07,exit_bar=2026-12-30T18:28:00Z,mom
