@@ -34116,3 +34116,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-30T17:09:19Z,ENTRY,HyAMtBVZQQPPbkmppbzW5k3gWyEkJepWcPC6YtpaeWpR,WANKU / SOL,0,1.40303088773e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
 2026-12-30T17:12:19Z,ENTRY,4pVahCC4et19RqdiuVRq5F1dAUkMRKRqXDoqv56GmKPi,James / SOL,0,5.63563971887e-05,100.0,research_failed,,,232.07,score=0.00 momentum=15%,mom
 2026-12-30T17:13:46Z,ENTRY,GphuDZP8ZzFi2xqXDBZNuuEYz8cqvwhQrmQt36ZuBvzm,HANDS / SOL,0,3.29699182735e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=9%,control
+2026-12-30T17:15:28Z,ENTRY,CXd3amRMwZjrTSwRpBJavbPLrEfJvkdiCqepnEtEnveP,NBC / SOL,0,0.386609989116,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-30T17:17:01Z,ENTRY,FxK6xTXzAFzkVA5z8HgX4HQ6TMjNQxF7TASJ7E5FFBak,$LARI / USDC,0,0.0101013054796,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-30T17:21:27Z,ENTRY,HYLtQjVpcGadwCe23NYN1vkdqqwKi93iM1vfJeTQ8LvT,HANDS / SOL,0,1.69559689442e-05,100.0,research_failed,,,232.07,score=0.00 momentum=122%,mom
+2026-12-30T17:23:01Z,EXIT,H2RBfkEhSxbdgshtjjFtFkZkN3yJ7yjSZAJac3bV6BtK,ASF / SOL,0,0.000105523559008,100.0,timeout,-4.62,-4.62,232.07,exit_bar=2026-12-30T17:21:00Z,mom
+2026-12-30T17:24:27Z,EXIT,6ZTqyTfDj2mGXgbrBUkx7DsWKpYmBmLp7KaWSfDALtWW,LAYERED / SOL,0,5.07499241986e-06,100.0,sl,-47.19,-47.19,232.07,exit_bar=2026-12-30T16:37:00Z,control
