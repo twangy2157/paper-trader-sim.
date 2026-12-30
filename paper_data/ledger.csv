@@ -33821,3 +33821,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-30T06:19:30Z,EXIT,EyYq2MKprir7UJKoZfPXCsWD3QGtJ3gg3k4KvZap9o8m,LI / SOL,0,2.08908399057e-05,100.0,rug,-100.02,-100.02,232.07,exit_bar=2026-12-30T05:53:00Z,mom
 2026-12-30T06:19:30Z,ENTRY,a3Brr9MVBbCk8ArP7QgqCqWJrWDn2rvk79MDGv9jFSF,XSPA / SOL,0,1.43161398416e-05,100.0,research_failed,,,232.07,score=0.00 momentum=34%,mom
 2026-12-30T06:21:11Z,EXIT,ZgUT838Fkuik9YbQ4h2PQDV8Qb3WU4yPvycEAoD8p8C,FCR / SOL,0,0.0123917079861,100.0,timeout,-5.85,-5.85,232.07,exit_bar=2026-12-30T06:02:00Z,control
+2026-12-30T06:25:55Z,ENTRY,3oN9Kgfpe9YYgXar5qQxYJfM7gg9qTb4TSLuJatKQX9J,AINN / SOL,0,1.19628163238e-05,100.0,research_failed,,,232.07,score=0.00 momentum=37%,mom
+2026-12-30T06:27:29Z,ENTRY,6vcDaz5mmZMTxq29bwaonzUu1VXSztdLZvtTBhqucuw8,NEX Ai / SOL,0,2.00103799693e-05,100.0,research_failed,,,232.07,score=0.00 momentum=52%,mom
+2026-12-30T06:29:02Z,ENTRY,A7bD9WdxzN36mQ8imKGPQYvQ9kA2wWziABEQe9GmF1xF,UGR / SOL,0,2.53069296507,100.0,control_no_momentum,,,232.07,score=0.00 momentum=1%,control
+2026-12-30T06:30:28Z,ENTRY,FFm6z51uJBdXwP6XY8x7j8WuKbSmABiGxoHo7Ppsfdz2,2099 / SOL,0,1.41889326429e-05,100.0,research_failed,,,232.07,score=0.00 momentum=109%,mom
+2026-12-30T06:32:02Z,ENTRY,2yN5wm7EzLVkTHw2cMWPXBiuuuqK6zFH1b3oEhgpQJNA,ERC20 / USDC,0,1.00210988481,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-30T06:32:02Z,ENTRY,5UbwBBdYbTN8X4rutM2nKead4RZi76nDPYgchkDQQhVK,BEP20 / USDC,0,1.00217772286,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
