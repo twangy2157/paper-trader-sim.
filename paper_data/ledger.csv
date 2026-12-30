@@ -33730,3 +33730,5 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-30T02:41:43Z,ENTRY,GKqT2Tco5jtQsQwgRVirsRitozyAmkwPA6cnWhc1K8AA,BALL / SOL,0,0.000355561226169,100.0,research_failed,,,232.07,score=0.00 momentum=110%,mom
 2026-12-30T02:41:43Z,ENTRY,BDQr3smVTu58ZhZmVr1VsLt7vBzVHkCHwDNYBH6fefMG,SLOTH / SOL,0,1.80700021317e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-0%,control
 2026-12-30T02:43:22Z,EXIT,7yD4JAYBuWUUbrD1d3Ex3G3LHCQjNRcz7C3SouW6E7x1,SUMMER / SOL,0,0.000328788679409,100.0,rug,-100.02,-100.02,232.07,exit_bar=2026-12-30T02:41:00Z,mom
+2026-12-30T02:47:51Z,ENTRY,EhEpkRVjef5iChhCxS1Lsbm8avdJXeBUbgTGyAM78ZrE,mmrich / SOL,0,7.61764186551e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-0%,control
+2026-12-30T02:51:01Z,EXIT,GabVRdf3U9JDouKNWCriWtotXQsyws63sfcv4ujAHikp,谭秦东医生 / SOL,0,0.000116841387359,100.0,tp,-100.01,-100.01,232.07,exit_bar=2026-12-30T02:20:00Z,mom
