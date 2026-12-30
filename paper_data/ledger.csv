@@ -34034,3 +34034,5 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-30T14:34:44Z,ENTRY,Bd3XCAD22dfJvWRc7eoskLyzAs2GuBYnsGFKZWTmJEf3,Pussy / SOL,0,6.83951924823e-06,100.0,research_failed,,,232.07,score=0.00 momentum=18%,mom
 2026-12-30T14:34:44Z,FAILED,EaCPq7TQt618W9BfmVDUsAKLG7s56MpibMoN5DDMfnGE,MAMA / USDC,0,1.24527664913e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",control
 2026-12-30T14:39:32Z,ENTRY,8MD9gajVeoUfjSdHtzZmepfVXxoNJ1LwTVVywU6nwfVt,Shshzg / SOL,0,8.8602041615e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-30T14:42:41Z,ENTRY,CkkWh3wcjzYM57pe4CtfAVG1GGhFWAGoHTfLVRaWxPwp,ETF / SOL,0,9.29506610289e-05,100.0,research_failed,,,232.07,score=0.00 momentum=97%,mom
+2026-12-30T14:48:48Z,ENTRY,pi9ouYsnWASaJLUbLZw6r6uLbUUVRq3We6XfDHstZjZ,BCHᅠ / USDT,0,184.885826644,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
