@@ -33680,3 +33680,5 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-30T00:52:59Z,ENTRY,AFXE3wTfN5gxsZsYnfqAsfrFBcje8WHYYWhpjynAoRmS,2027 / SOL,0,0.000132838490076,100.0,research_failed,,,232.07,score=0.00 momentum=148%,mom
 2026-12-30T00:54:23Z,EXIT,5Uf8nZhujuCQx2uX4kmo4xY4svcYDN16RxX98TMWAcn7,2027 / SOL,0,3.26498626802e-05,100.0,tp,93.1,93.1,232.07,exit_bar=2026-12-30T00:11:00Z,mom
 2026-12-30T00:58:01Z,ENTRY,B7qWgiwqPNt7kVUzwr2v4qumTmwS9PH41A2MjrcMpSZi,pimel / SOL,0,2.94087449008e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-30T01:07:48Z,EXIT,7c6kf4WwLzewXeMTVfvXR2JkHrFMNdQiUv1KNtJ5aT1y,INFR / SOL,0,2.43106062958e-05,100.0,tp,93.08,93.08,232.07,exit_bar=2026-12-30T00:17:00Z,mom
+2026-12-30T01:09:27Z,EXIT,33ZijwQkh4mciuQzUsRvQP2bZWqrEC3wDvTFoFvabisM,oracle / SOL,0,2.5434384678e-05,100.0,tp,92.94,92.94,232.07,exit_bar=2026-12-30T00:36:00Z,mom
