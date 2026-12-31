@@ -34311,3 +34311,6 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-31T04:42:18Z,EXIT,Tnqs9y46KzFZ1ts34YJWgQvaivfMxC2mQCytj3zJ89d,GOATED / SOL,0,2.48811887113e-05,100.0,rug,-100.02,-100.02,232.07,exit_bar=2026-12-31T04:40:00Z,mom
 2026-12-31T04:43:44Z,FAILED,4S44EZYbhUwu4osAbFaX3Zjx9cvbKrAdtdvV8khSozFk,CATV / SOL,0,8.17650017513e-06,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",control
 2026-12-31T04:43:44Z,ENTRY,6j22gfjsSzDidtHosnUdiAXrRNGguQerafhKyPYFduWa,Kyivtru / SOL,0,0.0550585562839,100.0,research_failed,,,232.07,score=0.00 momentum=52%,mom
+2026-12-31T04:47:04Z,ENTRY,7DRj6YHWnXGaJNb4mvWVsQ41FKeypmz5KQgYeR7DmfdJ,mayhem / SOL,0,9.20227770678e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-31T04:50:02Z,EXIT,AgA8i1L66VHTiwQJfzGYEGMHGvDHka5kWYXtrBbg9H2w,马斯克 / SOL,0,3.48327027749e-05,100.0,rug,-100.02,-100.02,232.07,exit_bar=2026-12-31T04:48:00Z,mom
+2026-12-31T04:54:26Z,ENTRY,FXMTLPqgZcNGD1JBZgzn2RzcBCUGR8FXU7Nm1CQ7am4h,YUTO / SOL,0,1.65262126152e-05,100.0,research_failed,,,232.07,score=0.00 momentum=149%,mom
