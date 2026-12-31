@@ -34202,3 +34202,6 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-31T00:10:27Z,ENTRY,HALLr9qWLpYePfQkoG6tMzaqhPySbpPQDYECdz1AcXEg,FOLIO / SOL,0,2.99508684718e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=2%,control
 2026-12-31T00:13:33Z,ENTRY,pEMZdjggayC5NkizUz29X81zz9fbnuD63RoYW3vJvEt,WORTHLESS / SOL,0,7.28622157634e-08,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-99%,control
 2026-12-31T00:19:44Z,ENTRY,9fjCmdHhpJjVR3SQxfqjK5pu1w8VjrguUkLX1oFpPZgn,LUDLOW / SOL,0,8.53501021144e-05,100.0,research_failed,,,232.07,score=0.00 momentum=85%,mom
+2026-12-31T00:29:09Z,ENTRY,FaaNuPNbAVmibNAkQDhsoJf4bgGVFT9aNrkxMB9Aa2qg,LAUNCH2027 / SOL,0,1.54226959923e-05,100.0,research_failed,,,232.07,score=0.00 momentum=124%,mom
+2026-12-31T00:29:09Z,FAILED,EX3jYYzkvoVTpjmE6Fg6CawvXKiATUdQauRdZdWDDvqf,bot / SOL,0,3.50093677761e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",control
+2026-12-31T00:32:15Z,FAILED,6atGi1DKTPfK26XVtsFLbpGLG47rUaPdouSgV4rqJH66,SOCK / SOL,0,2.06918871388e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
