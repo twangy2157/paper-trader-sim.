@@ -34563,3 +34563,5 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-31T16:41:42Z,ENTRY,ESTLM2WDHPA6iG3cciX9iYq6MCqkJ2wDC3RUUSetFtSB,OKJP / USDT,0,1.00187409004,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
 2026-12-31T16:41:42Z,ENTRY,Bz3jbN14o1nc8v9smw1bXz1aHDSziJEHQwh2rFbxJmPC,SIRM / SOL,0,1.33230561098e-05,100.0,research_failed,,,232.07,score=0.00 momentum=97%,mom
 2026-12-31T16:41:42Z,ENTRY,718jpBZoNpTs8fRzu4nG2BtVNyCAUcfhuqReUAoouCyL,ZOLTOAD / SOL,0,2.26404633719e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-0%,control
+2026-12-31T16:45:01Z,EXIT,B2WydsXoQ6H5mrftqiysWgfN3FsbVkQaTfJd86MFJevZ,LAUNCH2027 / SOL,0,3.69263110831e-08,100.0,rug,-100.02,-100.02,232.07,exit_bar=2026-12-31T16:44:00Z,control
+2026-12-31T16:49:27Z,EXIT,CaH3zAKFimh5i125GudFaRDbdfyJP5LdEp7REoqgFuUQ,Druk / SOL,0,8.10814480652e-05,100.0,tp,-100.01,-100.01,232.07,exit_bar=2026-12-31T16:22:00Z,control
