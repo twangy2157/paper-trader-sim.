@@ -34588,3 +34588,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-31T18:00:48Z,ENTRY,5wzFUJT4nDUp4n3SDoPMi7dJDzSX43MSSwD4QojHvU53,AVEKEKIUS / SOL,0,1.09256523195e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-0%,control
 2026-12-31T18:02:26Z,ENTRY,CbqEfAspq72kisYP9FnSWcCeX76SmPRDiaNRMkbVjUnn,2027Goat / SOL,0,7.41156877696e-05,100.0,research_failed,,,232.07,score=0.00 momentum=232%,mom
 2026-12-31T18:06:59Z,ENTRY,4ybcm3FvX3Ce6pPuZT1tuZewMLmpqKaoWkvScKsLY4n,2027Cat / SOL,0,2.06906649215e-05,100.0,research_failed,,,232.07,score=0.00 momentum=47%,mom
+2026-12-31T18:10:18Z,ENTRY,BSCboznE2F1XJP9JF2LeZmBfn72mZ9BK7mHCYibN8i7A,ALBERT / SOL,0,1.35266403146e-05,100.0,research_failed,,,232.07,score=0.00 momentum=616%,mom
+2026-12-31T18:11:42Z,ENTRY,Hk4A3LYkKh7eT116gRNox2WYN9R1LcsXTQBRszaYhHWD,TAZZ / SOL,0,6.897195472e-06,100.0,research_failed,,,232.07,score=0.00 momentum=193%,mom
+2026-12-31T18:13:20Z,EXIT,9fUxedLtWej63bFiYhdp1bLkPiPS6XJ29GuF5y5D58po,UGR / SOL,0,0.231260532824,100.0,timeout,-7.61,-7.61,232.07,exit_bar=2026-12-31T18:11:00Z,control
+2026-12-31T18:14:44Z,FAILED,HrJaNsW5RxLozggFpw1e598LjegMKRYu8KJRM14zoxTa,UGR / SOL,0,0.248658071532,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",control
+2026-12-31T18:16:23Z,ENTRY,4mdqLKHsjQae9W3RcJYhsqHGFXw6vAXhZXFuGPUnWkQ6,Katniss / SOL,0,1.30352219116e-06,100.0,proven_pool,,,232.07,age=121min,proven
