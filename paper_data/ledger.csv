@@ -34247,3 +34247,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-31T02:18:44Z,ENTRY,EmnNLXtEenPe6qaVfGF3oFLaKKJQPjEDD5FZuah96USs,LaMisery / SOL,0,1.09020915746e-05,100.0,research_failed,,,232.07,score=0.00 momentum=87%,mom
 2026-12-31T02:21:50Z,EXIT,Av19DWVQ8LvJ3peZYWkqkwBcbwfG94rZrp9J8ktTT9t1,REVELLERS / SOL,0,0.00023645343427,100.0,sl,-100.02,-100.02,232.07,exit_bar=2026-12-31T01:26:00Z,mom
 2026-12-31T02:21:50Z,ENTRY,7Q42FrbXA7GMYgFxmJmhmHVM6zf5TxtccADQHnfVErTc,PNN / SOL,0,6.49537657761e-06,100.0,research_failed,,,232.07,score=0.00 momentum=15%,mom
+2026-12-31T02:23:38Z,ENTRY,bgqroyAwqDDwkiy8bbNKwNuWFXThjwe8eipz8gZJ3Qh,POOTIN / SOL,0,1.88143576263e-05,100.0,dip_after_drop,,,232.07,score=0.00 momentum=-29%,dip
+2026-12-31T02:26:43Z,FAILED,2oSCZFwa3gN7ezfXZ2bYvwY9UTzJ4u3Lo4J4jszj3ByC,ELON / SOL,0,7.59596531599e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
+2026-12-31T02:28:23Z,ENTRY,CPqGnr5RPSMAw7ddJBkWCGYjYniWhp2pAX2q1fNLzbb4,LUDLOW / SOL,0,9.65299222195e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-31T02:31:29Z,EXIT,AdxMUZU2ViRg4qX9UTT4dodvbPNgM3RYMSK5vpWeNrN,Trust / SOL,0,4.33796863225e-05,100.0,sl,-55.6,-55.6,232.07,exit_bar=2026-12-31T01:29:00Z,mom
