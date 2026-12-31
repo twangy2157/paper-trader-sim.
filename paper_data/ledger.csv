@@ -34569,3 +34569,5 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-31T17:09:23Z,EXIT,7RwqYXbtg5KBcRrg8bWzc3XzEN3e2h9ffJuPSxrdE7Fh,SID / SOL,0,6.4824700758e-05,100.0,rug,-100.02,-100.02,232.07,exit_bar=2026-12-31T17:07:00Z,mom
 2026-12-31T17:10:47Z,ENTRY,9fUxedLtWej63bFiYhdp1bLkPiPS6XJ29GuF5y5D58po,UGR / SOL,0,0.236982507195,100.0,control_no_momentum,,,232.07,score=0.00 momentum=1%,control
 2026-12-31T17:13:42Z,EXIT,4GarvAwJuSeUqm5K3qcGFE52FREC7pTkq5NP4FnPdxo9,LARP / SOL,0,6.80810417294e-06,100.0,timeout,-12.32,-12.32,232.07,exit_bar=2026-12-31T17:12:00Z,control
+2026-12-31T17:29:03Z,ENTRY,A3drEu7FSZeoy1pc9FU6h9H4bpSSiiTqeR1AAWfqgh9Q,UGR / SOL,0,0.0939647925138,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-31T17:35:01Z,EXIT,HjqqtGJsvioRnxviyEDgQQPkd4YWLgZ3jSpEtKfPWMag,FIDEL / SOL,0,9.04183649826e-06,100.0,rug,-100.02,-100.02,232.07,exit_bar=2026-12-31T17:33:00Z,mom
