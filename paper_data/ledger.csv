@@ -34425,3 +34425,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-31T09:21:36Z,FAILED,8DAyAr7SjXWqTupez4BariczbxHQ8BJPrXzX9w988sC4,CL / SOL,0,9.69024607286e-08,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",control
 2026-12-31T09:23:14Z,ENTRY,G71FBALcevbxcFCkD3hygim3FnmNCwVDQwyB5gAgPDbx,CANDY / SOL,0,8.9957694096e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-1%,control
 2026-12-31T09:24:38Z,ENTRY,DDB37JoaYahX19QYszZXrsoWoyeTWCMaKnVFBLBxxcNM,New year / SOL,0,1.54916723434e-05,100.0,research_failed,,,232.07,score=0.00 momentum=37%,mom
+2026-12-31T09:27:57Z,ENTRY,4iyNMZFaMAiEg9zG68HdwCCXnoX3ZJETr4CrN9TxUWMP,P27 / SOL,0,1.42157807398e-05,100.0,research_failed,,,232.07,score=0.00 momentum=128%,mom
+2026-12-31T09:29:28Z,EXIT,7cbxi5MCdnqy3AfhcR6YJZYU92icxFpfbbW8qBPJRSKb,AVT10 / SOL,0,7.35255376988e-06,100.0,honeypot,-101.0,-101.0,232.07,exit_bar=2026-12-31T09:27:00Z,control
+2026-12-31T09:29:28Z,FAILED,JAsy9x9GzoSKv8y2jt1ppt9YWmZE3AaB2LH2RtMX79e7,gegegeg / SOL,0,1.2541480161e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",control
+2026-12-31T09:32:30Z,EXIT,6zqdsrhxbJffpoBHt9t8dLLcy7WLfQA3qoggAkwcx4YP,XAUTᅠ / USDT,0,3536.51030058,100.0,timeout,-10.15,-10.15,232.07,exit_bar=2026-12-31T09:30:00Z,control
+2026-12-31T09:34:09Z,EXIT,6w5R8cXcN9XqrKTCGBdssJK5NSEm5E7ve4Bfbyx4PRhn,YUTO / SOL,0,3.64461476019e-11,100.0,rug,-101.0,-101.0,232.07,exit_bar=2026-12-31T08:42:00Z,mom
