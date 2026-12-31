@@ -34348,3 +34348,5 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-31T06:45:04Z,FAILED,7bVwZvw8bo5Ew6sKJBLvLGULFWrZ8LdUuThyMNzGS7DE,CLAUDE / SOL,0,1.88798563799e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
 2026-12-31T06:46:36Z,ENTRY,D3TBceejdf2ofzFvL7Z5yzEnukfkDnjDZdrqCMxjG6F1,faucet / SOL,0,7.60118700616e-05,100.0,research_failed,,,232.07,score=0.00 momentum=91%,mom
 2026-12-31T06:51:16Z,FAILED,EyWyzW2htzQyTbwNJvkCjS7DuTZ72M5369d3kCN4B2R2,ADAM / USDC,0,8.83941608094e-06,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",control
+2026-12-31T07:01:48Z,EXIT,FNjTV25LN4ofyzB2n2fbMdgU7KAkHMgaaLMmTPmbEkxm,token / SOL,0,1.08864946556e-10,100.0,rug,-101.0,-101.0,232.07,exit_bar=2026-12-31T06:06:00Z,mom
+2026-12-31T07:03:27Z,ENTRY,CFdfRLAdjqTLy9MR89MtD3xm1XQPfXCDU6HjFj8AAjJ6,P27 / SOL,0,1.51958390014e-05,100.0,research_failed,,,232.07,score=0.00 momentum=128%,mom
