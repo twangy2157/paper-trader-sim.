@@ -34341,3 +34341,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-31T06:30:12Z,ENTRY,F92u7iYbnLLVbKdvZ6HBgLiicAwXTAJHo6kMX4EcqfMY,HouseParty / SOL,0,2.43518827505e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
 2026-12-31T06:31:29Z,ENTRY,r6oYHrhc2Kc3yJAPCP3qFrkDRZZwTQtjUmmgykdmVgZ,NEBU / SOL,0,1.66800404855e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
 2026-12-31T06:33:00Z,FAILED,Bwgr8Up2TfQzRQTCibJD7TSjXzBwC8hk4CYDNmzYkF4t,P27 / SOL,0,0.00787807143663,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",control
+2026-12-31T06:35:57Z,ENTRY,9641TfjEPZdFH7rxfUD1rUmMCA4PAYLTxY5ARKZGQCgo,2027 / SOL,0,2.26406683375e-05,100.0,research_failed,,,232.07,score=0.00 momentum=47%,mom
+2026-12-31T06:37:28Z,ENTRY,4ZJseGwbnws81ZLg98sUbdeorptowxN46LGHhcsby25e,CSBE / SOL,0,1.90079554037e-05,100.0,research_failed,,,232.07,score=0.00 momentum=133%,mom
+2026-12-31T06:37:28Z,ENTRY,CLinYGvdkZ7eBR3EM7mEtDiGZHfLsytfvihucJ2aaT9K,P27 / SOL,0,0.0132504325496,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-31T06:40:30Z,ENTRY,EDQNRejbKHQLey8zJ1nCqukwxou4RBxNyvruswfFYTWD,faucet / SOL,0,1.96290434454e-05,100.0,research_failed,,,232.07,score=0.00 momentum=51%,mom
+2026-12-31T06:45:04Z,FAILED,7bVwZvw8bo5Ew6sKJBLvLGULFWrZ8LdUuThyMNzGS7DE,CLAUDE / SOL,0,1.88798563799e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
