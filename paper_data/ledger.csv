@@ -34336,3 +34336,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-31T06:11:48Z,EXIT,4GPBgjukuiMDsW9nY6W9rZ1wu2ufXCTcN5R2Z71rYNzb,LUCKYDIN / SOL,0,9.83897010404e-06,100.0,timeout,-10.42,-10.42,232.07,exit_bar=2026-12-31T06:07:00Z,control
 2026-12-31T06:13:26Z,ENTRY,GYBibW4LQjYhqGF6AyZxTasC3fbau7KbJ3CCKjwQn1yd,BIGCHUNGUS / SOL,0,1.87030214636e-05,100.0,research_failed,,,232.07,score=0.00 momentum=101%,mom
 2026-12-31T06:16:30Z,ENTRY,BhVTiYrr8gf2fMp9NhqVzPo2p4UgnwSSWhtk9k3KEpHL,LUDLOW / SOL,0,2.51168974266e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=3%,control
+2026-12-31T06:25:39Z,ENTRY,9VdzC48FLZx9PpYtHmZQf9mDjtpBfSHWFfmjTQnii86v,SELA / USDT,0,1.01729836419,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-0%,control
+2026-12-31T06:25:39Z,ENTRY,4QaZaXjT1FyGb8dS1nJn8KKAKyRcqqj6aRzg1zHbLQPr,MARLBORO / SOL,0,1.87156526613e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-31T06:30:12Z,ENTRY,F92u7iYbnLLVbKdvZ6HBgLiicAwXTAJHo6kMX4EcqfMY,HouseParty / SOL,0,2.43518827505e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-31T06:31:29Z,ENTRY,r6oYHrhc2Kc3yJAPCP3qFrkDRZZwTQtjUmmgykdmVgZ,NEBU / SOL,0,1.66800404855e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-31T06:33:00Z,FAILED,Bwgr8Up2TfQzRQTCibJD7TSjXzBwC8hk4CYDNmzYkF4t,P27 / SOL,0,0.00787807143663,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",control
