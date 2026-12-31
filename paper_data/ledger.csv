@@ -34532,3 +34532,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-31T14:59:20Z,ENTRY,3uiNUaLpsVNnJ5yaYDo29nuEewFL4mS4gHJBKYzF3ikE,FOG / SOL,0,1.73389063594e-05,100.0,research_failed,,,232.07,score=0.00 momentum=96%,mom
 2026-12-31T15:05:18Z,ENTRY,HRQaAN62KSnQvkDGzcVKKWJQrvMouBfLeJqjvePrrkSN,TIGER / SOL,0,3.68938486457e-05,100.0,research_failed,,,232.07,score=0.00 momentum=66%,mom
 2026-12-31T15:06:51Z,ENTRY,8VUAUhK2yEhNJCxFw163R5mX2QjiEXnntkjDh1V3SC1i,FOG / SOL,0,1.55530400148e-05,100.0,research_failed,,,232.07,score=0.00 momentum=65%,mom
+2026-12-31T15:17:38Z,ENTRY,J2Ee5KnhDyAMQ3c1bhDXrPwBc7gYqAUw9nFbUNiWi8Pi,AINN / SOL,0,1.63706102284e-05,100.0,research_failed,,,232.07,score=0.00 momentum=46%,mom
+2026-12-31T15:20:40Z,ENTRY,Eo8yAZpucFCpz6iEzDn5vx1qSD6uPaY5QViUQQ9fKB5r,MORAAN / SOL,0,7.912602564e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-31T15:22:18Z,EXIT,CSe5xqUEnvLHd5npnaLjoYCbgQvV3oJ8GDXjGuE9QCo8,SAM / SOL,0,1.07657370855e-06,100.0,rug,-95.5,-95.5,232.07,exit_bar=2026-12-31T15:09:00Z,mom
+2026-12-31T15:23:42Z,ENTRY,3oU7LzQwaWU651iP4F2397ST6BhhJU7aX77nVshfV5Ya,365 / SOL,0,6.05520030602e-05,100.0,research_failed,,,232.07,score=0.00 momentum=126%,mom
