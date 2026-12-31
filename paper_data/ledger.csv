@@ -34393,3 +34393,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-31T08:14:38Z,EXIT,E4wdC3jLkY7by4tocw8xoGiucPvZJEdoWKKU6aXyCofp,FCR / SOL,0,0.000117532870292,100.0,tp,-100.01,-100.01,232.07,exit_bar=2026-12-31T07:47:00Z,mom
 2026-12-31T08:17:40Z,ENTRY,qw5mYycXuxwS5UGRkQFuWDntHHECSh5JXW5eaEfJis2,COIN / SOL,0,0.000126095690791,100.0,research_failed,,,232.07,score=0.00 momentum=299%,mom
 2026-12-31T08:19:18Z,EXIT,E7NVghH7bTvU8nECS855khvGtezVhUkDX2AM8isckXpt,AMM / SOL,0,4.54746120344e-05,100.0,timeout,-5.67,-5.67,232.07,exit_bar=2026-12-31T08:17:00Z,control
+2026-12-31T08:24:00Z,EXIT,54fZL3vo7qETifuggencPYFwNtf7p7AJrjB4k4YwDX6Q,2028 / SOL,0,0.000109026368929,100.0,tp,93.44,93.44,232.07,exit_bar=2026-12-31T08:03:00Z,mom
+2026-12-31T08:26:49Z,FAILED,7tCj1gfPUXbrbrjyT2K3ryU6guGbAmXpmcdAkwmtV4bC,STONKMAN / SOL,0,0.000173091539226,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",control
+2026-12-31T08:26:49Z,ENTRY,7cbxi5MCdnqy3AfhcR6YJZYU92icxFpfbbW8qBPJRSKb,AVT10 / SOL,0,7.55023186733e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-0%,control
+2026-12-31T08:28:27Z,EXIT,BadXh2FL7vKGEJvNzNgjZ7Z7jqHJxsfF2itjyt321cFc,USFF / SOL,0,2.91168954444e-06,100.0,rug,-95.7,-95.7,232.07,exit_bar=2026-12-31T07:42:00Z,control
+2026-12-31T08:29:58Z,ENTRY,6zqdsrhxbJffpoBHt9t8dLLcy7WLfQA3qoggAkwcx4YP,XAUTᅠ / USDT,0,3675.24461692,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-31T08:31:29Z,ENTRY,6w5R8cXcN9XqrKTCGBdssJK5NSEm5E7ve4Bfbyx4PRhn,YUTO / SOL,0,2.28663048381e-05,100.0,research_failed,,,232.07,score=0.00 momentum=213%,mom
