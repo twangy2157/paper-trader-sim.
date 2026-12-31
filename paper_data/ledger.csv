@@ -34497,3 +34497,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-31T11:17:33Z,FAILED,4xepe6UnPXbGKnegNiZTJ2hGNRNobxUhBUXUFW1JebJD,Katniss / SOL,0,1.17176566822e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
 2026-12-31T11:20:28Z,FAILED,F9ZyY1WzeVQwJenejZjCkEsA4yMNm2aMA7N75rjoJQkZ,faucet / SOL,0,1.52744474084e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
 2026-12-31T11:22:00Z,FAILED,85T7sqkP5B152vJygpihWG1U1p81nNM29rRDqXcuoucz,2027 / SOL,0,2.64489391362e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
+2026-12-31T11:23:32Z,ENTRY,6X3Wa9NHpAx8GVNtYf6JsxXPmvoxqFAV2AvPd9gh5SZh,MM / SOL,0,3.84425176021e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-31T11:26:27Z,EXIT,FBr3Pc9FmL5VhSBZam87c1KCoZ8iQcvp4cgMSfoxoUF,Bosz / SOL,0,1.89029262697e-05,100.0,timeout,2.75,2.75,232.07,exit_bar=2026-12-31T11:25:00Z,mom
+2026-12-31T11:27:59Z,ENTRY,2SedjBu1992L15fJn4MwPeRwzTfuXvTjcTbhnFQcUQCs,PAXOPO / SOL,0,2.40186637578e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-31T11:29:30Z,ENTRY,C8XXjc6zyyNARNbmskMqBfCHzzJ8o2eF1hmaLa2QBhYR,FAUCET / SOL,0,4.51926470226e-08,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-100%,control
+2026-12-31T11:31:08Z,ENTRY,8D2dZxJQx9UAhENxygowXu8Zn8cWr1GSAZDpvsTvBYGz,HOLDERS / SOL,0,1.57179650335e-05,100.0,research_failed,,,232.07,score=0.00 momentum=41%,mom
+2026-12-31T11:32:33Z,FAILED,5wzTdGuZsbpUePPF3rHZawrPxa7orbvXgr2USJ96LKTB,SAM / SOL,0,2.30097569874e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
