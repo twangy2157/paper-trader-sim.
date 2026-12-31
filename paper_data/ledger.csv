@@ -34210,3 +34210,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-31T00:44:38Z,FAILED,DrwWPwV7VRKaXZPF6wK1xxznF68EFG9W3YzdEiTCcz5f,TINTIN / SOL,0,1.84023747971e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",control
 2026-12-31T00:49:23Z,ENTRY,ALVrwhcYe3mZnekchuXrNKxycgC2WvtzfuMFBw7JV86W,GRABAR / SOL,0,9.5047404375e-06,100.0,research_failed,,,232.07,score=0.00 momentum=246%,mom
 2026-12-31T00:52:29Z,ENTRY,3tgddnGZXWe5hMjCvug8g8EYP9AZHYZCpZLPjZB4bEHx,CURIE / SOL,0,3.92594306629e-05,100.0,research_failed,,,232.07,score=0.00 momentum=28%,mom
+2026-12-31T00:55:35Z,ENTRY,d9TbRmrfJnd7S7xrRDPwwNADCdFr7qocMwzTLa3Gzx1,AIAI / SOL,0,4.25055187694e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-4%,control
+2026-12-31T00:58:40Z,FAILED,JDuBDpvh6nozCLwQnNd3s8T3X91Z5mJEQg7iSio1R4Cr,2028 / SOL,0,2.40500731523e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
+2026-12-31T01:01:46Z,EXIT,48SuM3NwZghchq82iZjNtFeBR69ddFDefyeGjBBhMqNr,土豆 / SOL,0,2.31880197176e-05,100.0,tp,92.14,92.14,232.07,exit_bar=2026-12-31T00:51:00Z,mom
+2026-12-31T01:04:44Z,ENTRY,7C3bFam7omSHhL53j72yHctEpioSUEDs8jxinxb969nP,bot / SOL,0,5.90491830206e-11,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-100%,control
+2026-12-31T01:04:44Z,ENTRY,5Wp71VgCopZZV8wPKxbHqv5q4JUErbn3WGqEGnPR2ywG,pika / SOL,0,8.22286805116e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=4%,control
