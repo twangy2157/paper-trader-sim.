@@ -34350,3 +34350,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-31T06:51:16Z,FAILED,EyWyzW2htzQyTbwNJvkCjS7DuTZ72M5369d3kCN4B2R2,ADAM / USDC,0,8.83941608094e-06,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",control
 2026-12-31T07:01:48Z,EXIT,FNjTV25LN4ofyzB2n2fbMdgU7KAkHMgaaLMmTPmbEkxm,token / SOL,0,1.08864946556e-10,100.0,rug,-101.0,-101.0,232.07,exit_bar=2026-12-31T06:06:00Z,mom
 2026-12-31T07:03:27Z,ENTRY,CFdfRLAdjqTLy9MR89MtD3xm1XQPfXCDU6HjFj8AAjJ6,P27 / SOL,0,1.51958390014e-05,100.0,research_failed,,,232.07,score=0.00 momentum=128%,mom
+2026-12-31T07:08:07Z,ENTRY,Hkdc1xqoTp5NHpKnwVYMKx8UuxFYSbReFZKKJZgoDJyw,Max / SOL,0,1.48323433633e-05,100.0,research_failed,,,232.07,score=0.00 momentum=37%,mom
+2026-12-31T07:09:31Z,ENTRY,6ZbSdqtDKyh6MmooYmGmt8WrnUVpgEBdUF88wWQGuhy6,BTC / SOL,0,1.69224280982e-05,100.0,research_failed,,,232.07,score=0.00 momentum=56%,mom
+2026-12-31T07:12:26Z,ENTRY,E4wdC3jLkY7by4tocw8xoGiucPvZJEdoWKKU6aXyCofp,FCR / SOL,0,5.87664351461e-05,100.0,research_failed,,,232.07,score=0.00 momentum=26%,mom
+2026-12-31T07:15:28Z,EXIT,GYBibW4LQjYhqGF6AyZxTasC3fbau7KbJ3CCKjwQn1yd,BIGCHUNGUS / SOL,0,3.74060429273e-05,100.0,tp,-100.01,-100.01,232.07,exit_bar=2026-12-31T06:44:00Z,mom
+2026-12-31T07:16:59Z,ENTRY,E7NVghH7bTvU8nECS855khvGtezVhUkDX2AM8isckXpt,AMM / SOL,0,4.61140684101e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
