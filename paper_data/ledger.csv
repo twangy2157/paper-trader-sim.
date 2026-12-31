@@ -34221,3 +34221,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-31T01:15:50Z,EXIT,pEMZdjggayC5NkizUz29X81zz9fbnuD63RoYW3vJvEt,WORTHLESS / SOL,0,7.26883910757e-08,100.0,timeout,-3.45,-3.45,232.07,exit_bar=2026-12-31T01:14:00Z,control
 2026-12-31T01:19:19Z,ENTRY,Av19DWVQ8LvJ3peZYWkqkwBcbwfG94rZrp9J8ktTT9t1,REVELLERS / SOL,0,0.000337790620386,100.0,research_failed,,,232.07,score=0.00 momentum=335%,mom
 2026-12-31T01:22:25Z,EXIT,9fjCmdHhpJjVR3SQxfqjK5pu1w8VjrguUkLX1oFpPZgn,LUDLOW / SOL,0,1.17345538676e-06,100.0,rug,-99.66,-99.66,232.07,exit_bar=2026-12-31T00:20:00Z,mom
+2026-12-31T01:28:44Z,ENTRY,AdxMUZU2ViRg4qX9UTT4dodvbPNgM3RYMSK5vpWeNrN,Trust / SOL,0,8.68234134915e-05,100.0,research_failed,,,232.07,score=0.00 momentum=103%,mom
+2026-12-31T01:31:49Z,EXIT,FaaNuPNbAVmibNAkQDhsoJf4bgGVFT9aNrkxMB9Aa2qg,LAUNCH2027 / SOL,0,3.08453919845e-05,100.0,tp,-100.01,-100.01,232.07,exit_bar=2026-12-31T00:50:00Z,mom
+2026-12-31T01:33:29Z,ENTRY,2GNaZGPosBXVG1LPuYo1qDkimFSqJHJhXbnbeQksVa5i,DOF / SOL,0,2.03074806837e-05,100.0,research_failed,,,232.07,score=0.00 momentum=33%,mom
+2026-12-31T01:35:02Z,ENTRY,HRYfkvvqTKZ5CJRypxpMZ4E6i9ZoFDtjqngobC2jVQdb,captain / SOL,0,1.31137492154e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
