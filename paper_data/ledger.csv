@@ -34519,3 +34519,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-31T14:31:48Z,EXIT,2SedjBu1992L15fJn4MwPeRwzTfuXvTjcTbhnFQcUQCs,PAXOPO / SOL,0,2.37652454206e-05,100.0,timeout,-5.01,-5.01,232.07,exit_bar=2026-12-31T12:28:00Z,control
 2026-12-31T14:31:48Z,ENTRY,GxyUWLJbiGQbqVsnYwZYAt3XRbxNPjcTubHruzjEvsxh,FCR / SOL,0,0.0131932682868,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
 2026-12-31T14:33:26Z,EXIT,C8XXjc6zyyNARNbmskMqBfCHzzJ8o2eF1hmaLa2QBhYR,FAUCET / SOL,0,4.37410192943e-08,100.0,timeout,-9.02,-9.02,232.07,exit_bar=2026-12-31T12:30:00Z,control
+2026-12-31T14:35:06Z,EXIT,8D2dZxJQx9UAhENxygowXu8Zn8cWr1GSAZDpvsTvBYGz,HOLDERS / SOL,0,1.04875601405e-07,100.0,rug,-100.61,-100.61,232.07,exit_bar=2026-12-31T11:40:00Z,mom
+2026-12-31T14:36:30Z,FAILED,45u1SwF22mxyYjB7ZWStQtM6hiWKUj91z1q66u6cqzk8,Afterglow / SOL,0,0.00012873310042,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
+2026-12-31T14:36:30Z,ENTRY,VRyYwoWtYWYHV1t4ALeK7xY5bqLXMSFD51GU6EEknJT,CAP / USDC,0,8.70771032864e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-0%,control
+2026-12-31T14:38:08Z,ENTRY,5f88UiMzRCAH4HLyUJjWTuBy5Pjy5wigzL6wdcUM86uU,雷龙 / SOL,0,6.24477066194e-05,100.0,research_failed,,,232.07,score=0.00 momentum=52%,mom
+2026-12-31T14:39:32Z,ENTRY,AnnexpQdq3dqTeyS9umLNSHqiGVX6fywShQEvW2R1ZNx,BASEDBUL / SOL,0,7.75153997367e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-31T14:43:58Z,ENTRY,6jzk1nevEHPtwEnUK1JDbE29mMRnzxyrV1UukB1uB8DV,New Year / SOL,0,1.53564932632e-05,100.0,research_failed,,,232.07,score=0.00 momentum=124%,mom
