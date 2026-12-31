@@ -34335,3 +34335,4 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-31T06:10:24Z,EXIT,BwuZa66sKNrn7PGm5MshN4oJrnUv4h9fhp27T2RiftGR,DOOB / SOL,0,9.79054001999e-06,100.0,timeout,-11.14,-11.14,232.07,exit_bar=2026-12-31T06:06:00Z,control
 2026-12-31T06:11:48Z,EXIT,4GPBgjukuiMDsW9nY6W9rZ1wu2ufXCTcN5R2Z71rYNzb,LUCKYDIN / SOL,0,9.83897010404e-06,100.0,timeout,-10.42,-10.42,232.07,exit_bar=2026-12-31T06:07:00Z,control
 2026-12-31T06:13:26Z,ENTRY,GYBibW4LQjYhqGF6AyZxTasC3fbau7KbJ3CCKjwQn1yd,BIGCHUNGUS / SOL,0,1.87030214636e-05,100.0,research_failed,,,232.07,score=0.00 momentum=101%,mom
+2026-12-31T06:16:30Z,ENTRY,BhVTiYrr8gf2fMp9NhqVzPo2p4UgnwSSWhtk9k3KEpHL,LUDLOW / SOL,0,2.51168974266e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=3%,control
