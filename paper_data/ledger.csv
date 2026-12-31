@@ -34198,3 +34198,5 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-30T23:51:39Z,EXIT,6xbgoD6k4j3uKaMhanA6N2rAMGYggUbK8fhruixfqpxV,P27 / SOL,0,0.0152808959435,100.0,timeout,1.65,1.65,232.07,exit_bar=2026-12-30T20:29:00Z,control
 2026-12-30T23:53:19Z,EXIT,EVLPPvn2MGVYgQAiAs8WShUUqwbMX9ax3GKNqKyUrs1Y,AINN / SOL,0,2.40814586543e-05,100.0,rug,-4.59,-4.59,232.07,exit_bar=2026-12-30T20:32:00Z,control
 2026-12-30T23:59:31Z,ENTRY,48SuM3NwZghchq82iZjNtFeBR69ddFDefyeGjBBhMqNr,土豆 / SOL,0,1.15940098588e-05,100.0,research_failed,,,232.07,score=0.00 momentum=72%,mom
+2026-12-31T00:02:45Z,ENTRY,6xbgoD6k4j3uKaMhanA6N2rAMGYggUbK8fhruixfqpxV,P27 / SOL,0,0.0179108986243,100.0,proven_pool,,,232.07,age=288min,proven
+2026-12-31T00:10:27Z,ENTRY,HALLr9qWLpYePfQkoG6tMzaqhPySbpPQDYECdz1AcXEg,FOLIO / SOL,0,2.99508684718e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=2%,control
