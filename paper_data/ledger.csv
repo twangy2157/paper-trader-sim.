@@ -34593,3 +34593,4 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-31T18:13:20Z,EXIT,9fUxedLtWej63bFiYhdp1bLkPiPS6XJ29GuF5y5D58po,UGR / SOL,0,0.231260532824,100.0,timeout,-7.61,-7.61,232.07,exit_bar=2026-12-31T18:11:00Z,control
 2026-12-31T18:14:44Z,FAILED,HrJaNsW5RxLozggFpw1e598LjegMKRYu8KJRM14zoxTa,UGR / SOL,0,0.248658071532,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",control
 2026-12-31T18:16:23Z,ENTRY,4mdqLKHsjQae9W3RcJYhsqHGFXw6vAXhZXFuGPUnWkQ6,Katniss / SOL,0,1.30352219116e-06,100.0,proven_pool,,,232.07,age=121min,proven
+2026-12-31T18:19:26Z,ENTRY,6Te2kphA2qsgms5pNprd3Zu2RBJe9xTn7QwB4pxqFi3b,2027Goat / SOL,0,4.69221820107e-05,100.0,research_failed,,,232.07,score=0.00 momentum=51%,mom
