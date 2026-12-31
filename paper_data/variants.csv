@@ -78524,3 +78524,8 @@ FaaNuPNbAVmibNAkQDhsoJf4bgGVFT9aNrkxMB9Aa2qg,mom,0,wide_sl50_tp100,tp,-100.01
 FaaNuPNbAVmibNAkQDhsoJf4bgGVFT9aNrkxMB9Aa2qg,mom,0,sl30_tp50,tp,-100.02
 FaaNuPNbAVmibNAkQDhsoJf4bgGVFT9aNrkxMB9Aa2qg,mom,0,sl50_tp50,tp,-100.02
 FaaNuPNbAVmibNAkQDhsoJf4bgGVFT9aNrkxMB9Aa2qg,mom,0,no_stop_tp100,tp,-100.01
+G7CqySRdRmmiZj5He1Qt3WSPH1bTt1L1c2aZge6Ufm2F,control,0,base_sl30_tp100,sl,-53.4
+G7CqySRdRmmiZj5He1Qt3WSPH1bTt1L1c2aZge6Ufm2F,control,0,wide_sl50_tp100,sl,-53.4
+G7CqySRdRmmiZj5He1Qt3WSPH1bTt1L1c2aZge6Ufm2F,control,0,sl30_tp50,sl,-53.4
+G7CqySRdRmmiZj5He1Qt3WSPH1bTt1L1c2aZge6Ufm2F,control,0,sl50_tp50,sl,-53.4
+G7CqySRdRmmiZj5He1Qt3WSPH1bTt1L1c2aZge6Ufm2F,control,0,no_stop_tp100,timeout,-75.4
