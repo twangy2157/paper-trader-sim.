@@ -34621,3 +34621,5 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-31T19:18:19Z,FAILED,FudW5CvkyCJyKyv62ZLe8b43hys6CRpqtAZVL5wWqdjx,HELLO / 10M,0,8.8530232726e-06,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
 2026-12-31T19:19:43Z,ENTRY,5aTDYNoJ6xaESxbdLEDsjA4t9Z8qjbdBzFiDE4r9tKRS,UGR / SOL,0,2.55951924809e-05,100.0,research_failed,,,232.07,score=0.00 momentum=52%,mom
 2026-12-31T19:21:21Z,EXIT,6Te2kphA2qsgms5pNprd3Zu2RBJe9xTn7QwB4pxqFi3b,2027Goat / SOL,0,4.67022590791e-05,100.0,timeout,-3.91,-3.91,232.07,exit_bar=2026-12-31T19:20:00Z,mom
+2026-12-31T19:28:58Z,ENTRY,72bQyc2iKcyGfM6iDtJZsPsv4F7h4LhWcY2sH5Trvsuw,10M / SOL,0,4.21624690675e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=7%,control
+2026-12-31T19:30:30Z,ENTRY,HjH11yTHeBEhet7StyxCFbsk6fPHdAKpQdAbVG5RxRPG,P27 / SOL,0,0.371767327977,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-0%,control
