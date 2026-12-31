@@ -34463,3 +34463,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-31T10:24:17Z,ENTRY,FBr3Pc9FmL5VhSBZam87c1KCoZ8iQcvp4cgMSfoxoUF,Bosz / SOL,0,1.77347960871e-05,100.0,research_failed,,,232.07,score=0.00 momentum=33%,mom
 2026-12-31T10:25:41Z,EXIT,G71FBALcevbxcFCkD3hygim3FnmNCwVDQwyB5gAgPDbx,CANDY / SOL,0,8.89050821522e-06,100.0,timeout,-5.26,-5.26,232.07,exit_bar=2026-12-31T10:24:00Z,control
 2026-12-31T10:27:20Z,EXIT,DDB37JoaYahX19QYszZXrsoWoyeTWCMaKnVFBLBxxcNM,New year / SOL,0,6.96022980286e-11,100.0,rug,-101.0,-101.0,232.07,exit_bar=2026-12-31T09:36:00Z,mom
+2026-12-31T10:30:31Z,EXIT,4iyNMZFaMAiEg9zG68HdwCCXnoX3ZJETr4CrN9TxUWMP,P27 / SOL,0,2.07648456425e-05,100.0,rug,-100.02,-100.02,232.07,exit_bar=2026-12-31T10:28:00Z,mom
+2026-12-31T10:32:03Z,ENTRY,FRJTBzc8TnPgNfpnxTSvv4JqJzs2HxusYy3fiNtcGVZ8,New Year / SOL,0,1.66121470708e-05,100.0,research_failed,,,232.07,score=0.00 momentum=28%,mom
+2026-12-31T10:36:30Z,ENTRY,73bwGMxivhh2t2RNx87iYopENxXW2sgyHmCaXw7us3Fs,10M / SOL,0,2.58334991514e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-31T10:38:01Z,ENTRY,7xRcASYUbaVkNWjvpuFW47Chx5V6oj2ZvngC7ULgFCfG,10M / SOL,0,9.93188600597e-05,100.0,research_failed,,,232.07,score=0.00 momentum=407%,mom
+2026-12-31T10:39:25Z,EXIT,7rAiQurqtZcxhEv6Bjc4Ck4EvCguUdcqhHRsQvXuLvaT,ZEC / USDT,0,1033.14394603,100.0,timeout,-5.85,-5.85,232.07,exit_bar=2026-12-31T10:38:00Z,control
+2026-12-31T10:39:25Z,ENTRY,Hpo8hFSpgnLfExXTEsYLyH2syxZg47jrT1eVRy6JBkt2,SATP / SOL,0,0.0127006010735,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-0%,control
