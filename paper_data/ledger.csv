@@ -34361,3 +34361,14 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-31T07:24:29Z,FAILED,CkogN2BoaVPeTUt3ByPzPt1HbMmxs6Fc35wZt29FPDzr,CAT / SOL,0,4.72056511476e-06,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",control
 2026-12-31T07:26:00Z,ENTRY,BadXh2FL7vKGEJvNzNgjZ7Z7jqHJxsfF2itjyt321cFc,USFF / SOL,0,5.1917925977e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-87%,control
 2026-12-31T07:27:24Z,EXIT,9VdzC48FLZx9PpYtHmZQf9mDjtpBfSHWFfmjTQnii86v,SELA / USDT,0,0.997957144177,100.0,timeout,-6.66,-6.66,232.07,exit_bar=2026-12-31T07:26:00Z,control
+2026-12-31T07:28:56Z,EXIT,4QaZaXjT1FyGb8dS1nJn8KKAKyRcqqj6aRzg1zHbLQPr,MARLBORO / SOL,0,1.83216147549e-05,100.0,timeout,-6.06,-6.06,232.07,exit_bar=2026-12-31T07:26:00Z,control
+2026-12-31T07:30:27Z,ENTRY,FdiobVrwjsW5uhssq98s2KbghHnwqdtuvptKo1YyBBT3,Qac / SOL,0,0.000134584046966,100.0,research_failed,,,232.07,score=0.00 momentum=75%,mom
+2026-12-31T07:31:58Z,ENTRY,7ucH7Hy3bzUdraVircNkLpvYUFSfzNv3hntMQ7zAEXyJ,QLBK / SOL,0,8.58348628396e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-31T07:31:58Z,ENTRY,GTFECWV4ynmDWmxhPdoNDZqZir8w9heMingyownZREft,TENEO / SOL,0,5.91928512915e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=2%,control
+2026-12-31T07:31:58Z,FAILED,Ff6MR4GwoYPZxJfbwk6aPsxgaFkexLXq9SHeenyWu4vF,TENEO / SOL,0,5.67960429888e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",control
+2026-12-31T07:33:30Z,EXIT,F92u7iYbnLLVbKdvZ6HBgLiicAwXTAJHo6kMX4EcqfMY,HouseParty / SOL,0,2.41721513628e-05,100.0,timeout,-4.51,-4.51,232.07,exit_bar=2026-12-31T07:31:00Z,control
+2026-12-31T07:33:30Z,ENTRY,FqLZ2T3Rzjor7r8StiKs2uzYuEPzm4RZj9HmfoxSpB1b,RADARO13 / SOL,0,8.17073577797e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2026-12-31T07:35:01Z,EXIT,r6oYHrhc2Kc3yJAPCP3qFrkDRZZwTQtjUmmgykdmVgZ,NEBU / SOL,0,1.64273524846e-05,100.0,timeout,-5.92,-5.92,232.07,exit_bar=2026-12-31T07:32:00Z,control
+2026-12-31T07:36:25Z,FAILED,HnszAgBaZbkJqoq2iv7WJGqjp8CfcVn3HYbUqwqviFcW,NBC / SOL,0,0.0397642682256,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",control
+2026-12-31T07:36:25Z,ENTRY,BpP8WqTuk4CqrNpkz14N2JSnvDurECYP6PjpwsWgu5o5,prismon / SOL,0,8.49956560352e-06,100.0,research_failed,,,232.07,score=0.00 momentum=135%,mom
+2026-12-31T07:37:56Z,EXIT,9641TfjEPZdFH7rxfUD1rUmMCA4PAYLTxY5ARKZGQCgo,2027 / SOL,0,1.8935744624e-11,100.0,rug,-101.0,-101.0,232.07,exit_bar=2026-12-31T07:04:00Z,mom
