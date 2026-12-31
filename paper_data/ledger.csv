@@ -34251,3 +34251,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2026-12-31T02:26:43Z,FAILED,2oSCZFwa3gN7ezfXZ2bYvwY9UTzJ4u3Lo4J4jszj3ByC,ELON / SOL,0,7.59596531599e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
 2026-12-31T02:28:23Z,ENTRY,CPqGnr5RPSMAw7ddJBkWCGYjYniWhp2pAX2q1fNLzbb4,LUDLOW / SOL,0,9.65299222195e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
 2026-12-31T02:31:29Z,EXIT,AdxMUZU2ViRg4qX9UTT4dodvbPNgM3RYMSK5vpWeNrN,Trust / SOL,0,4.33796863225e-05,100.0,sl,-55.6,-55.6,232.07,exit_bar=2026-12-31T01:29:00Z,mom
+2026-12-31T02:36:16Z,EXIT,2GNaZGPosBXVG1LPuYo1qDkimFSqJHJhXbnbeQksVa5i,DOF / SOL,0,4.06149613673e-05,100.0,tp,-100.01,-100.01,232.07,exit_bar=2026-12-31T01:55:00Z,mom
+2026-12-31T02:37:42Z,EXIT,HRYfkvvqTKZ5CJRypxpMZ4E6i9ZoFDtjqngobC2jVQdb,captain / SOL,0,1.28561842615e-05,100.0,timeout,-6.77,-6.77,232.07,exit_bar=2026-12-31T02:36:00Z,control
+2026-12-31T02:39:22Z,ENTRY,FK86cgeK6vVunpz9i8aXpWvAhibQzhiHug5EtaUx3qkf,FOLIO / SOL,0,3.73312422967e-05,100.0,proven_pool,,,232.07,age=138min,proven
+2026-12-31T02:42:28Z,ENTRY,48YbDuhfYrK6jT4tMLhuFBJZoLBk1yqvLeHrukU9XLZd,$LA BEAST / SOL,0,0.000115505593414,100.0,research_failed,,,232.07,score=0.00 momentum=930%,mom
+2026-12-31T02:44:01Z,EXIT,75xHbuvMgm5D61yaqHttezeGrxwibASu8m8kzgHvQ8L9,AVT6 / SOL,0,7.47729917459e-06,100.0,timeout,-7.96,-7.96,232.07,exit_bar=2026-12-31T02:42:00Z,control
