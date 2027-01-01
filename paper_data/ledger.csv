@@ -35159,3 +35159,6 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2027-01-01T23:32:33Z,EXIT,HUf4kCekaDQscoXSioVa9xujRsoWzMnF5qa6dPaQXHHF,UNICORN / SOL,0,1.04320632366e-05,100.0,timeout,-7.55,-7.55,132.07,exit_bar=2027-01-01T23:30:00Z,mom
 2027-01-01T23:37:19Z,ENTRY,LkqrzAk5zSaisTrS8h4PCqeJNF4ehQpNSwRdam2eVLF,STRK / SOL,0,1.6021185606e-05,100.0,research_failed,,,132.07,score=0.00 momentum=55%,mom
 2027-01-01T23:38:45Z,FAILED,4GZurVysccAo4cPBZX233ohvbZpaeBhNs2cYJKJjvHAg,Dchsswbt / SOL,0,1.25906153196e-05,0,tx_failed,-0.5,,132.07,"buy reverted, tip lost",mom
+2027-01-01T23:43:39Z,EXIT,JDMP5gYrvcTvKjpZHpNqQrKYXrFoRsEEiv64PjevWCjy,SPEEDYHO / SOL,0,8.82975820122e-06,100.0,timeout,-11.02,-11.02,132.07,exit_bar=2027-01-01T23:41:00Z,control
+2027-01-01T23:48:18Z,EXIT,5Fo245xKXqJXQw75B8aRM7PfgWmeivKRKVAB6pJx1AZD,GIRAFFEV / SOL,0,9.99177111256e-06,100.0,timeout,-11.42,-11.42,132.07,exit_bar=2027-01-01T23:47:00Z,control
+2027-01-01T23:49:44Z,ENTRY,GeHenF974qdG3mCvKMTQN6gbgBLdfEMQhaLims71jSi1,1M / USDC,0,4.21614159626e-05,100.0,research_failed,,,132.07,score=0.00 momentum=1258%,mom
