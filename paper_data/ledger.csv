@@ -34752,3 +34752,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2027-01-01T03:11:48Z,EXIT,Gox5Qhg6PdLSLgKz9ixxCkhK7knU9cfbtb3BKBsZiESC,TIGERV / SOL,0,1.1277136356e-05,100.0,timeout,-8.59,-8.59,232.07,exit_bar=2027-01-01T03:10:00Z,control
 2027-01-01T03:11:48Z,ENTRY,3CD9bCd8xk1jpBSTBYaZ3F5i21LNdsEkvvx2pZSzF2oh,XRS / SOL,0,1.19179221616e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-47%,control
 2027-01-01T03:13:31Z,ENTRY,7p5DBBfASa3E4VUxEYxBBnBKXYjFzpYXmEz6iXb7cQuH,FCR / SOL,0,5.7173004512e-08,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-99%,control
+2027-01-01T03:15:29Z,ENTRY,Di5vmiFWu6Dg5huD2RL3hQtSJdyAgYf58QNagcV8V82m,THE CULT / SOL,0,9.9963552612e-06,100.0,research_failed,,,232.07,score=0.00 momentum=309%,mom
+2027-01-01T03:18:47Z,ENTRY,2Evw8UjGhrhBJUCCmALmcYUeXTMdiD7CoDwpG7N1TdFQ,JackieChan / SOL,0,4.86020819701e-05,100.0,research_failed,,,232.07,score=0.00 momentum=49%,mom
+2027-01-01T03:22:03Z,ENTRY,AZ7gdMRqdRzNR9NSqf5W4HgC9fdq1jif6rVAc3wyJFh6,XQCGAMES / SOL,0,3.80181147613e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2027-01-01T03:23:31Z,ENTRY,G2p647jRtY21GRknaJ12t44f99fJ6Fumi2Z5eMz7Fdz7,FCR / SOL,0,1.68511635751e-05,100.0,research_failed,,,232.07,score=0.00 momentum=154%,mom
+2027-01-01T03:25:17Z,EXIT,7vLSaRoLTyGcf2EKDmaoJmXp9nLtowv14tHL8F3mwaRW,XPAY / SOL,0,1.23514152177e-05,100.0,tp,88.92,88.92,232.07,exit_bar=2027-01-01T02:39:00Z,mom
