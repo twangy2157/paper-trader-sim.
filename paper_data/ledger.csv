@@ -35138,3 +35138,5 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2027-01-01T22:37:19Z,EXIT,CV6AiiRNwcFLdJryTZ1PT6cj3NSWrxne4NXCFQKvcNaU,SII / SOL,0,4.76786943245e-05,100.0,timeout,49.16,49.16,232.07,exit_bar=2027-01-01T22:35:00Z,mom
 2027-01-01T22:40:24Z,ENTRY,JDMP5gYrvcTvKjpZHpNqQrKYXrFoRsEEiv64PjevWCjy,SPEEDYHO / SOL,0,9.35786622442e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
 2027-01-01T22:46:36Z,ENTRY,5Fo245xKXqJXQw75B8aRM7PfgWmeivKRKVAB6pJx1AZD,GIRAFFEV / SOL,0,1.0616138557e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2027-01-01T22:51:31Z,EXIT,vhf99wwBDuarpW13R9tKZkDnACb74RmKY7EGcqNvFXt,LAUNCH2027 / SOL,0,3.273044107e-05,100.0,tp,92.27,92.27,232.07,exit_bar=2027-01-01T22:39:00Z,mom
+2027-01-01T22:57:42Z,ENTRY,DqpPusahbmwEQAXZV1FmrqQmbigW8VDkaqEEnPdBQQ3K,TINYOWL / SOL,0,8.1748689547e-06,100.0,research_failed,,,232.07,score=0.00 momentum=149%,mom
