@@ -35156,3 +35156,6 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2027-01-01T23:29:19Z,EXIT,GeXqiwGLJvs2RHewVRD8B3VHEoYRJd7nWQkt9aYQ6Yvv,BRMMPPND / SOL,0,7.85613981816e-06,100.0,timeout,-8.95,-8.95,132.07,exit_bar=2027-01-01T23:28:00Z,mom
 2027-01-01T23:30:44Z,FAILED,2ZFQmm4i1DeSJgcYj74t5wuMBu6dJZZcPMpbJ1o2Gxkw,TENEO / SOL,0,5.4400142851e-05,0,tx_failed,-0.5,,132.07,"buy reverted, tip lost",control
 2027-01-01T23:30:44Z,ENTRY,G3YBokaZ2vDtQYY2hMF7Lqnp1sGo35dEMpwrNiWn9YSq,TENEO / SOL,0,5.6295518812e-05,100.0,control_no_momentum,,,132.07,score=0.00 momentum=3%,control
+2027-01-01T23:32:33Z,EXIT,HUf4kCekaDQscoXSioVa9xujRsoWzMnF5qa6dPaQXHHF,UNICORN / SOL,0,1.04320632366e-05,100.0,timeout,-7.55,-7.55,132.07,exit_bar=2027-01-01T23:30:00Z,mom
+2027-01-01T23:37:19Z,ENTRY,LkqrzAk5zSaisTrS8h4PCqeJNF4ehQpNSwRdam2eVLF,STRK / SOL,0,1.6021185606e-05,100.0,research_failed,,,132.07,score=0.00 momentum=55%,mom
+2027-01-01T23:38:45Z,FAILED,4GZurVysccAo4cPBZX233ohvbZpaeBhNs2cYJKJjvHAg,Dchsswbt / SOL,0,1.25906153196e-05,0,tx_failed,-0.5,,132.07,"buy reverted, tip lost",mom
