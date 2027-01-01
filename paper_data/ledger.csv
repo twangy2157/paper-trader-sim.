@@ -34692,3 +34692,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2027-01-01T01:20:31Z,EXIT,6XdkbQdApH4yBShfj6tWgeriin5nnaujhkemD34G7p7,Optimi / SOL,0,4.35512319768e-05,100.0,tp,93.56,93.56,232.07,exit_bar=2027-01-01T01:19:00Z,mom
 2027-01-01T01:23:51Z,EXIT,Az6dv2he5cDEzficdgnCx36frmk1UBDGxazrC8Rs6EzN,P27 / SOL,0,3.34200727027e-05,100.0,timeout,81.85,81.85,232.07,exit_bar=2027-01-01T01:22:00Z,mom
 2027-01-01T01:23:51Z,ENTRY,Fxq3i4SQ3AbyP1Wt6wdrPpweWd4P5s6sn449nB6FYvjL,ROKO / SOL,0,1.71272178979e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-22%,control
+2027-01-01T01:25:43Z,ENTRY,527S8rw4GvtLAp4NDhP8ZkSSkwuwxUJwtodxrY94dVVU,Serengueti / SOL,0,1.43532741953e-05,100.0,research_failed,,,232.07,score=0.00 momentum=36%,mom
+2027-01-01T01:27:32Z,EXIT,GxkMLfh1DbkzUP9zsX7ekRo7Gt3MxKYTwVbgWt7SoLfH,2027 / SOL,0,1.59976826393e-07,100.0,rug,-100.49,-100.49,232.07,exit_bar=2027-01-01T00:31:00Z,mom
+2027-01-01T01:30:52Z,ENTRY,4NEuS8AymNCskXYjD2HVsMYSde9VFCXKbUTNabXPsM2L,MetaMask / SOL,0,1.29141516333e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-96%,control
+2027-01-01T01:32:35Z,EXIT,5A2zxfypawe4amoWBiATS1CUqFR5aYiH5TDNP4pQNqtn,🚀 / SOL,0,2.35508446054e-05,100.0,timeout,-5.03,-5.03,232.07,exit_bar=2027-01-01T01:30:00Z,control
+2027-01-01T01:32:35Z,FAILED,HWQwq5uUGN8T9mHFUMELmLodT5fC4dSbPbquCGDVWjhd,TENEO / SOL,0,5.77000780547e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",proven
+2027-01-01T01:32:35Z,ENTRY,5c13J3fxVZpc5K6RYawzjkwDoyEKK9y6uw4EADzBHxk7,UOAF / SOL,0,0.323456072788,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
