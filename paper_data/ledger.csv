@@ -35140,3 +35140,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2027-01-01T22:46:36Z,ENTRY,5Fo245xKXqJXQw75B8aRM7PfgWmeivKRKVAB6pJx1AZD,GIRAFFEV / SOL,0,1.0616138557e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
 2027-01-01T22:51:31Z,EXIT,vhf99wwBDuarpW13R9tKZkDnACb74RmKY7EGcqNvFXt,LAUNCH2027 / SOL,0,3.273044107e-05,100.0,tp,92.27,92.27,232.07,exit_bar=2027-01-01T22:39:00Z,mom
 2027-01-01T22:57:42Z,ENTRY,DqpPusahbmwEQAXZV1FmrqQmbigW8VDkaqEEnPdBQQ3K,TINYOWL / SOL,0,8.1748689547e-06,100.0,research_failed,,,232.07,score=0.00 momentum=149%,mom
+2027-01-01T23:01:11Z,FAILED,HEDa74ZTZFi37rzfHu9BDFCuDYyDX4fB8mAYzPoxUYjX,LM / SOL,0,3.0775526148e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
+2027-01-01T23:02:36Z,ENTRY,AsfogGXgKxJFUBdEbxH9kEw1YCEZXLQTjCCagMRqbzui,COGE / SOL,0,1.24634718577e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2027-01-01T23:04:16Z,EXIT,3JfqRUrfbkadfunvUJMfp63We9YaacNzquUmN56ww8fW,TARSIERV / SOL,0,8.66940115367e-06,100.0,timeout,-8.45,-8.45,232.07,exit_bar=2027-01-01T23:03:00Z,control
+2027-01-01T23:07:22Z,ENTRY,aWgvZtes3jb1UrP51Mm4yuE5GfBuN2XuPVanwe3xLEc,WAR / SOL,1,7.4878028434e-05,100.0,research_passed,,,132.07,score=0.76 momentum=141%,mom
+2027-01-01T23:08:48Z,ENTRY,9ZUeceQ4Wm9gSTfaCfQm65DTL5ZJvmhE5dZMmh81MfeA,DIABLO / SOL,0,2.41681095399e-05,100.0,control_no_momentum,,,132.07,score=0.00 momentum=5%,control
