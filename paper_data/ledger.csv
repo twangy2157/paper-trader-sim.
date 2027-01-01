@@ -35126,3 +35126,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2027-01-01T22:10:25Z,ENTRY,cM2UPexvDEN3fuQxYVjHfHVqz1VARQ7qXFL1sKTzBtB,$GOAT / SOL,0,6.67651972672e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-5%,control
 2027-01-01T22:13:31Z,EXIT,E19iY11pxwnSRUw1LbjJ4MqtqywDerbi8MYHE5H4CzmK,LM / SOL,0,3.63510442584e-08,100.0,rug,-100.8,-100.8,232.07,exit_bar=2027-01-01T21:13:00Z,mom
 2027-01-01T22:13:31Z,ENTRY,AY82uQs6tF3K719FzmH8LZszNZfFZQJqbdenZLiuRfBx,Paid / SOL,0,1.05408130196e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2027-01-01T22:16:46Z,ENTRY,6GY4Ppno1WCavA2jYkSfXdhQTb5XfTQF7yVVUotZPfgf,FROQ / SOL,0,3.03503986467e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-9%,control
+2027-01-01T22:22:50Z,EXIT,J5KsVaPxKqrRwERWJVTePVndjYzoFM9R9YacALn3tGjd,LM / SOL,0,1.21979821956e-07,100.0,rug,-100.68,-100.68,232.07,exit_bar=2027-01-01T21:21:00Z,mom
+2027-01-01T22:24:31Z,ENTRY,Da6GBnHUUnzhgaaT1NvaZgciXC6ZxrzKirYnKisP89fc,welpit / SOL,0,1.3593720182e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2027-01-01T22:24:31Z,ENTRY,4nZpRitsduA1svXEXkaauXpnqBcn64g88oZSrTnHoGGv,BigAngel / SOL,0,6.43809589957e-06,100.0,research_failed,,,232.07,score=0.00 momentum=14%,mom
