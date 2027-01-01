@@ -34744,3 +34744,11 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2027-01-01T02:57:34Z,ENTRY,7TDi7AiRSUujD6t2UDZ2eDzbin2pH823kEfBXxxjMnmi,MOONCOIN / SOL,0,0.000189345521557,100.0,research_failed,,,232.07,score=0.00 momentum=183%,mom
 2027-01-01T02:59:15Z,EXIT,5X8LGU3hLQNeq7Fo3HhazbVYFnmoVg3nb4j9qwuFVA8U,KEN / SOL,0,2.12410111759e-05,100.0,timeout,-5.02,-5.02,232.07,exit_bar=2027-01-01T02:58:00Z,mom
 2027-01-01T03:02:24Z,ENTRY,FNKDZmxShVy372TYmDsh3Hi1RpyG7sUwZ6NzJUnr2ZsW,ZORI / SOL,0,9.40904791482e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-30%,control
+2027-01-01T03:04:09Z,EXIT,2oFh8VW9hGdhAwMiroMdz59iTmPs4hpMSq93bwJ8m4na,MGOAT / SOL,0,1.16025527286e-05,100.0,timeout,-7.03,-7.03,232.07,exit_bar=2027-01-01T03:03:00Z,control
+2027-01-01T03:05:36Z,EXIT,4LGFMmYJhixf1TsCBTsNHYvuDhonU4UnC3Foy7RBtR6x,MINT / SOL,0,2.41526882617e-05,100.0,timeout,-4.57,-4.57,232.07,exit_bar=2027-01-01T03:03:00Z,control
+2027-01-01T03:08:46Z,ENTRY,BiBo35rMF9za2AwSppZeVShnZW5k9txRU95FPbdtZETr,P27 / SOL,0,2.78906174524,100.0,control_no_momentum,,,232.07,score=0.00 momentum=1%,control
+2027-01-01T03:08:46Z,ENTRY,4LukZT1Ra6FgeSWs8hjjy1Le9PPz3ase9mRafM1PzWse,free / SOL,0,1.10174568927e-05,100.0,research_failed,,,232.07,score=0.00 momentum=48%,mom
+2027-01-01T03:10:21Z,ENTRY,9fHsSnuUM5rBs7aLVXLTT4Pvxn9smU4k9HttKQZakT1v,ORB76 / SOL,0,9.21602323497e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2027-01-01T03:11:48Z,EXIT,Gox5Qhg6PdLSLgKz9ixxCkhK7knU9cfbtb3BKBsZiESC,TIGERV / SOL,0,1.1277136356e-05,100.0,timeout,-8.59,-8.59,232.07,exit_bar=2027-01-01T03:10:00Z,control
+2027-01-01T03:11:48Z,ENTRY,3CD9bCd8xk1jpBSTBYaZ3F5i21LNdsEkvvx2pZSzF2oh,XRS / SOL,0,1.19179221616e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-47%,control
+2027-01-01T03:13:31Z,ENTRY,7p5DBBfASa3E4VUxEYxBBnBKXYjFzpYXmEz6iXb7cQuH,FCR / SOL,0,5.7173004512e-08,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-99%,control
