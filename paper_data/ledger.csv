@@ -35059,3 +35059,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2027-01-01T19:58:30Z,FAILED,7SxEP2PQk36PfgsL58fFRY5GwRq6gyDpySEzUx28p1Es,UGR / SOL,0,2.17857899141e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
 2027-01-01T20:00:10Z,EXIT,3m34wC1Zcua8VXWVs1FKtCHoBa418QJuCDtAWDv4xWoY,CORWEN / P27,0,0.00412522119675,100.0,timeout,-5.86,-5.86,232.07,exit_bar=2027-01-01T12:53:00Z,control
 2027-01-01T20:01:36Z,EXIT,Cx1bWqacJ3qbyuggRJ16BTKaQmyqY9RQnTGm7vGie5jR,oracle / SOL,0,5.54491130683e-05,100.0,tp,-100.01,-100.01,232.07,exit_bar=2027-01-01T12:26:00Z,mom
+2027-01-01T20:03:25Z,EXIT,5kDqdr9K9gd9W1uarTu6xwfYPTjxaNenexUMkL3QDq2E,dogbaton / SOL,0,8.89449213434e-06,100.0,timeout,-8.33,-8.33,232.07,exit_bar=2027-01-01T12:58:00Z,control
+2027-01-01T20:03:25Z,ENTRY,6nc6HAPvnVRD64uuvyt2xPLdng6MZxDKb7htnr6KPLkV,XPAY / SOL,0,3.67184495294e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=6%,control
+2027-01-01T20:06:31Z,ENTRY,3Wc4TzuT5c9CidNoVPRhRMr1PeQsikqa5G1A97BRt3T2,DUCK / SOL,0,5.73973368325e-05,100.0,research_failed,,,232.07,score=0.00 momentum=56%,mom
+2027-01-01T20:08:10Z,ENTRY,5Nfsg5R5L8YJPgT6W9QdjyuvSB3j6JdAs83eWTVHQbzf,2027NYC / SOL,0,1.71968385103e-05,100.0,research_failed,,,232.07,score=0.00 momentum=30%,mom
