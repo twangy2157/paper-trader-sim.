@@ -34663,3 +34663,6 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2027-01-01T00:22:33Z,FAILED,A8mEe7BucYD2BBYv9GVzMq24a2MWhEgt9ghcbCSRtbWu,2027NYC / SOL,0,1.89356976542e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",mom
 2027-01-01T00:24:16Z,ENTRY,GxkMLfh1DbkzUP9zsX7ekRo7Gt3MxKYTwVbgWt7SoLfH,2027 / SOL,0,1.46740134842e-05,100.0,research_failed,,,232.07,score=0.00 momentum=37%,mom
 2027-01-01T00:27:20Z,EXIT,C3yqfLQVTgDY27pDpXmERq3Dp19idPiBzmGE9BaMbwPq,$LEANBOY / SOL,0,0.000224793325759,100.0,tp,-100.01,-100.01,232.07,exit_bar=2026-12-31T23:55:00Z,mom
+2027-01-01T00:29:01Z,ENTRY,5A2zxfypawe4amoWBiATS1CUqFR5aYiH5TDNP4pQNqtn,🚀 / SOL,0,2.38515572601e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2027-01-01T00:30:30Z,EXIT,EcJkQDp12qtyx1GxBo3un9t9qzaotiCsQPyZ1gbQs8c5,RESOLUTION / SOL,0,2.38795039723e-05,100.0,rug,-2.12,-2.12,232.07,exit_bar=2027-01-01T00:29:00Z,control
+2027-01-01T00:38:35Z,ENTRY,CenaHHWUbKbVYW2AunC1kdB7N2AusLhkFv1RJykoWXUP,USMS / SOL,0,1.19108727167e-05,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
