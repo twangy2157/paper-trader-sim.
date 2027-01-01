@@ -34698,3 +34698,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2027-01-01T01:32:35Z,EXIT,5A2zxfypawe4amoWBiATS1CUqFR5aYiH5TDNP4pQNqtn,🚀 / SOL,0,2.35508446054e-05,100.0,timeout,-5.03,-5.03,232.07,exit_bar=2027-01-01T01:30:00Z,control
 2027-01-01T01:32:35Z,FAILED,HWQwq5uUGN8T9mHFUMELmLodT5fC4dSbPbquCGDVWjhd,TENEO / SOL,0,5.77000780547e-05,0,tx_failed,-0.5,,232.07,"buy reverted, tip lost",proven
 2027-01-01T01:32:35Z,ENTRY,5c13J3fxVZpc5K6RYawzjkwDoyEKK9y6uw4EADzBHxk7,UOAF / SOL,0,0.323456072788,100.0,control_no_momentum,,,232.07,score=0.00 momentum=0%,control
+2027-01-01T01:40:55Z,EXIT,CenaHHWUbKbVYW2AunC1kdB7N2AusLhkFv1RJykoWXUP,USMS / SOL,0,1.16569335199e-05,100.0,timeout,-7.09,-7.09,232.07,exit_bar=2027-01-01T01:39:00Z,control
+2027-01-01T01:42:39Z,ENTRY,5YveviteYNaCGcJDrRLVaPFjcjNx9heYcPEnMLe49FT5,FOMOCAT / SOL,0,9.91997189457e-06,100.0,research_failed,,,232.07,score=0.00 momentum=13%,mom
+2027-01-01T01:42:39Z,ENTRY,4DBnMZ2vB5dRqya9KvDC8bBWNZ15hDry1MjYhnysu5GN,Faucetball / PUMP,0,8.41032226393e-06,100.0,control_no_momentum,,,232.07,score=0.00 momentum=-11%,control
+2027-01-01T01:44:28Z,EXIT,64jobVoKmbwWuC9xEkJhR7erY6u39VFzVXGodWoBVtoX,2027NYC / SOL,0,4.12355667096e-05,100.0,tp,-100.01,-100.01,232.07,exit_bar=2027-01-01T00:59:00Z,mom
