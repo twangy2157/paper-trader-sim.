@@ -35202,3 +35202,5 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2027-01-02T06:11:45Z,ENTRY,GyF81LG17qXsMutiPg4jRJTYjDuvhLpxV35PGQ29vFzS,oracle / SOL,0,2.5007290932e-05,100.0,research_failed,,,199.43,score=0.00 momentum=73%,mom
 2027-01-02T06:13:24Z,FAILED,AVdJoSwXQkEAWwH3puunLVXmyqZAJApmfxkkb6viBvCs,SOLC / SOL,0,1.53749357965e-05,0,tx_failed,-0.5,,199.43,"buy reverted, tip lost",mom
 2027-01-02T06:14:48Z,ENTRY,AK4CqAHLRYn6zHAiyFBPcb97b42QT41FYaxqwaLJHnoX,Iran / SOL,0,5.40999578947e-05,100.0,research_failed,,,199.43,score=0.00 momentum=16%,mom
+2027-01-02T06:16:35Z,ENTRY,EvZ1wkKuWHRxB2t1SmrBzDvMRoNX4G3qnpYtH6QGrtwe,UOAF / SOL,0,0.275244189151,100.0,control_no_momentum,,,199.43,score=0.00 momentum=0%,control
+2027-01-02T06:22:40Z,ENTRY,HqjYU139BqVGiStnWALmnh23t1nZZcFTrCcngbjPiZ7P,TACR / SOL,0,4.80178547983e-05,100.0,research_failed,,,199.43,score=0.00 momentum=28%,mom
