@@ -35430,3 +35430,6 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2027-01-02T14:03:01Z,FAILED,B9nrimi5AwDgFDv2beZ2AuFaNznVbAPvfWrpSHquJtzM,Grimly / SOL,0,2.63128137618e-05,0,tx_failed,-0.5,,199.43,"buy reverted, tip lost",control
 2027-01-02T14:04:25Z,ENTRY,CWcM3A3Ekhd2Czem6kYgpm312VQHJ64TS9sWd7fVCMJz,MOOCHA / SOL,0,9.9643127639e-05,100.0,research_failed,,,199.43,score=0.00 momentum=36%,mom
 2027-01-02T14:05:57Z,ENTRY,HWDDiMXzJZUseSj4GCKRTXq8wMQNer9hPmAJYFQCoWo5,Pilly / SOL,0,1.58424450734e-05,100.0,research_failed,,,199.43,score=0.00 momentum=51%,mom
+2027-01-02T14:07:36Z,ENTRY,6DiBU544Qb99xbEcbd1bPeRUq2BC16fugeAmucYMUpBZ,xGames / SOL,0,2.38673769729e-05,100.0,control_no_momentum,,,199.43,score=0.00 momentum=-0%,control
+2027-01-02T14:10:39Z,ENTRY,DxmG42NVmooBNKEQ6QHqVEdPkmF89Kjn2VWkB9B3qqNx,Willow / SOL,0,8.57114877127e-06,100.0,research_failed,,,199.43,score=0.00 momentum=43%,mom
+2027-01-02T14:10:39Z,ENTRY,5VfAKy59VtBQvAn81GJPttiS45zZMdTyXRCC7sXRhJNP,COSMICTI / SOL,0,9.68765148952e-06,100.0,control_no_momentum,,,199.43,score=0.00 momentum=0%,control
