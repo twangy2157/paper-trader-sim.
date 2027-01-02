@@ -35530,3 +35530,9 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2027-01-02T17:13:28Z,ENTRY,cXnD6eNFUHdDGAvA8qDx1AMbgaDtWwv5kvbe8VqNc6t,XArcade / SOL,0,2.18054254881e-05,100.0,control_no_momentum,,,199.43,score=0.00 momentum=1%,control
 2027-01-02T17:18:09Z,FAILED,BkoQQKxJaN5Bvc1nS5LsaZmAmuhMEz1aZUSCsiAy1wdP,Fox / SOL,0,6.57944194634e-06,0,tx_failed,-0.5,,199.43,"buy reverted, tip lost",control
 2027-01-02T17:19:33Z,ENTRY,GkvZsRnuSaGLq9w1e3xjJskVHJDFYCL3Yx8xhdVWRBh,din / SOL,0,1.62492951349e-05,100.0,research_failed,,,199.43,score=0.00 momentum=1036%,mom
+2027-01-02T17:21:21Z,ENTRY,8P7dixxCJ6dHd8NyCPuX5W8eSFiq84rXJhQxMfaBzUcr,MYCITY / SOL,0,0.00011553147586,100.0,research_failed,,,199.43,score=0.00 momentum=133%,mom
+2027-01-02T17:22:46Z,ENTRY,3p5iBn6mdrVBPdFCVB28aGHBcpcQoJTKJjqeKK7qoMki,HOODCAT / SOL,0,1.461490297e-05,100.0,research_failed,,,199.43,score=0.00 momentum=131%,mom
+2027-01-02T17:25:34Z,ENTRY,HfaSafeAYU492P3wR5w7F61Axw9RZqaPpp1gYYBnuGMU,IRAN / SOL,0,3.65832560717e-05,100.0,research_failed,,,199.43,score=0.00 momentum=20%,mom
+2027-01-02T17:25:34Z,FAILED,J5PHUUpgzRrHatWz2PCi3PQ1qgiRCorNAU4n2qCDYt4D,SPAWN / SOL,0,1.7670173555e-05,0,tx_failed,-0.5,,199.43,"buy reverted, tip lost",control
+2027-01-02T17:28:37Z,ENTRY,55APJ6LioHcz9jjTMkhadQ7XX5v6F31L4hN9yMs2ipPg,zerocoin / SOL,0,2.92558170609e-05,100.0,control_no_momentum,,,199.43,score=0.00 momentum=0%,control
+2027-01-02T17:28:37Z,ENTRY,GzUtmwPQDEUrsQabEB1VjfZi68WGXWvrUkumCbTERtAq,ru / SOL,0,6.83309995422e-06,100.0,control_no_momentum,,,199.43,score=0.00 momentum=-57%,control
