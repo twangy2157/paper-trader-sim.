@@ -35460,3 +35460,13 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2027-01-02T15:07:34Z,ENTRY,C1jJCjky77Nd7FHg32XWC2SZNB6rmkzH2VJbcyyviRsz,RICK / USDC,0,1.64079161013e-05,100.0,control_no_momentum,,,199.43,score=0.00 momentum=0%,control
 2027-01-02T15:09:13Z,EXIT,6DiBU544Qb99xbEcbd1bPeRUq2BC16fugeAmucYMUpBZ,xGames / SOL,0,2.30829183317e-05,100.0,rug,-7.03,-7.03,199.43,exit_bar=2027-01-02T15:08:00Z,control
 2027-01-02T15:10:37Z,ENTRY,6MNu22Gg1MVRTdRj5NWyHzVDFs3yK86qQiyyPKGLa7Ly,Lone / SOL,0,7.29464319523e-06,100.0,control_no_momentum,,,199.43,score=0.00 momentum=0%,control
+2027-01-02T15:12:25Z,EXIT,DxmG42NVmooBNKEQ6QHqVEdPkmF89Kjn2VWkB9B3qqNx,Willow / SOL,0,1.37628248564e-10,100.0,rug,-101.0,-101.0,199.43,exit_bar=2027-01-02T14:15:00Z,mom
+2027-01-02T15:12:25Z,ENTRY,2EdgW6KJTR3C9vHTrzuPckBdB2hGFGXfRcsHX7y8qKaV,FUTURE / SOL,0,1.22594691344e-05,100.0,control_no_momentum,,,199.43,score=0.00 momentum=0%,control
+2027-01-02T15:13:57Z,EXIT,5VfAKy59VtBQvAn81GJPttiS45zZMdTyXRCC7sXRhJNP,COSMICTI / SOL,0,9.43566901934e-06,100.0,timeout,-7.97,-7.97,199.43,exit_bar=2027-01-02T15:11:00Z,control
+2027-01-02T15:13:57Z,ENTRY,BLvJorKkAgWufnCXQhGs5hDLG2xSA1SgHMxNZcY2g7Go,RICK / USDC,0,1.35743908162e-05,100.0,control_no_momentum,,,199.43,score=0.00 momentum=-0%,control
+2027-01-02T15:15:28Z,ENTRY,142JETpAAccfk6xALjMVKMbrrm7hmkoeFYCb1urhw9Z6,GROKCADE / SOL,0,1.59939656126e-08,100.0,control_no_momentum,,,199.43,score=0.00 momentum=-100%,control
+2027-01-02T15:17:00Z,ENTRY,BVZA3uQpNoD6aBkk3G8i9RK6WVNYCqMrFtPGGUof4chS,GROKCADE / SOL,0,0.000126572864595,100.0,research_failed,,,199.43,score=0.00 momentum=69%,mom
+2027-01-02T15:18:24Z,FAILED,7fVk7Y7mgd3y4uzGJUcze2BB4XvLgdUZQqowVxyoFJ5r,P27 / SOL,0,0.528175225358,0,tx_failed,-0.5,,199.43,"buy reverted, tip lost",control
+2027-01-02T15:19:48Z,ENTRY,3GRuxg6ox7rrgarh2khn9fTAmyxM7jEVEXCHeqrMTHHK,P27 / SOL,0,0.543846914248,100.0,control_no_momentum,,,199.43,score=0.00 momentum=0%,control
+2027-01-02T15:19:48Z,FAILED,79omULvEcmwkipFbZ9fqR3zLxgjyzLVBmFmqiW3owzke,XGames / SOL,0,2.7728937935e-05,0,tx_failed,-0.5,,199.43,"buy reverted, tip lost",mom
+2027-01-02T15:21:27Z,ENTRY,9Xjo9bP1G19hiUQMaaW9dSBSqNqvm1c9qk5Vyai6kgxW,P27 / SOL,0,0.52744361982,100.0,control_no_momentum,,,199.43,score=0.00 momentum=0%,control
