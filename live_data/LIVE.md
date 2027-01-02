@@ -2,11 +2,11 @@
 
 SIMULATION ONLY. Fixed rules, 0.30% round-trip costs, hourly bars.
 
-Live since 2026-11-02 03:00 UTC. Updated 2027-01-02 11:00 UTC.
+Live since 2026-11-02 03:00 UTC. Updated 2027-01-02 18:00 UTC.
 
 | rule | closed | win | avg | open now |
 |---|---|---|---|---|
-| momentum | 11 | 18% | -5.42% | 1 |
+| momentum | 12 | 17% | -5.96% | 0 |
 | dip | 16 | 44% | -1.30% | 1 |
 | trend | 24 | 17% | -2.53% | 0 |
 
@@ -14,7 +14,6 @@ Open positions (marked at the last closed hour):
 
 | coin | rule | opened | return so far |
 |---|---|---|---|
-| FLOKI | momentum | 2026-12-31 05:00 | -11.1% |
 | PEPE | dip | 2027-01-02 01:00 | -0.6% |
 
 Each rule needs 30+ closed trades before the average means anything,
