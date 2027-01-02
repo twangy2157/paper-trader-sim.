@@ -35426,3 +35426,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2027-01-02T13:46:27Z,EXIT,GgyHLCg3PgUp1PP4n94KekDjvfvFMJfAK9TNxQ2KwRvQ,Sadtron / SOL,0,9.74682412821e-06,100.0,timeout,-7.83,-7.83,199.43,exit_bar=2027-01-02T12:20:00Z,control
 2027-01-02T13:47:59Z,FAILED,CEGVXMwErt61u7EcF3CPV4m5zaiRqr8TjCVb8TkZbtU1,TACR / SOL,0,0.652682399608,0,tx_failed,-0.5,,199.43,"buy reverted, tip lost",control
 2027-01-02T13:52:33Z,ENTRY,wZNYLRuGCe5RpJrPEXNcYrUbRj3YkBR57oeJLtSbR9y,GHAIMO / USDC,0,5.20140121507e-06,100.0,control_no_momentum,,,199.43,score=0.00 momentum=0%,control
+2027-01-02T13:58:33Z,ENTRY,9qaRVytSn3TpFmjjDkPWQKViz7Rm8RSTeGFdJLBBw3Rr,best shot / SOL,0,5.77569159755e-05,100.0,research_failed,,,199.43,score=0.00 momentum=11%,mom
+2027-01-02T14:03:01Z,FAILED,B9nrimi5AwDgFDv2beZ2AuFaNznVbAPvfWrpSHquJtzM,Grimly / SOL,0,2.63128137618e-05,0,tx_failed,-0.5,,199.43,"buy reverted, tip lost",control
+2027-01-02T14:04:25Z,ENTRY,CWcM3A3Ekhd2Czem6kYgpm312VQHJ64TS9sWd7fVCMJz,MOOCHA / SOL,0,9.9643127639e-05,100.0,research_failed,,,199.43,score=0.00 momentum=36%,mom
+2027-01-02T14:05:57Z,ENTRY,HWDDiMXzJZUseSj4GCKRTXq8wMQNer9hPmAJYFQCoWo5,Pilly / SOL,0,1.58424450734e-05,100.0,research_failed,,,199.43,score=0.00 momentum=51%,mom
