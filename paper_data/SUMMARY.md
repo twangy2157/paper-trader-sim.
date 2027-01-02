@@ -2,13 +2,13 @@
 
 SIMULATION ONLY. No real trades.
 
-Updated 2027-01-02T11:07:42Z. Bankroll cash (research-selected trades): 199.4292815340729. Open positions: 14. Pools on watchlist: 32.
+Updated 2027-01-02T11:18:40Z. Bankroll cash (research-selected trades): 199.4292815340729. Open positions: 15. Pools on watchlist: 40.
 
 | group | n | win | avg | CI | P&L $ |
 |---|---|---|---|---|---|
 | research-picked | 39 | 26% | -20.4% | -39 to -2 | -801 |
-| momentum, not picked | 7610 | 14% | -56.9% | -58 to -55 | -433506 |
-| all momentum | 7649 | 14% | -56.7% | -58 to -55 | -434306 |
+| momentum, not picked | 7612 | 14% | -56.9% | -58 to -55 | -433613 |
+| all momentum | 7651 | 14% | -56.7% | -58 to -55 | -434413 |
 | control | 8235 | 7% | -18.8% | -20 to -18 | -155211 |
 | dip buy | 78 | 26% | -12.3% | -25 to 1 | -966 |
 | proven pools | 306 | 27% | -42.1% | -48 to -36 | -12906 |
@@ -17,22 +17,22 @@ What-if exit rules on the SAME trades. Cells: avg return (trades, win rate).
 
 | exit rule | momentum | control | dip | proven |
 |---|---|---|---|---|
-| base_sl30_tp100 | -57% (7628, 14%) | -19% (8235, 7%) | -12% (78, 26%) | -42% (306, 27%) |
-| wide_sl50_tp100 | -57% (7628, 15%) | -19% (8235, 8%) | -10% (78, 31%) | -42% (306, 28%) |
-| sl30_tp50 | -60% (7628, 16%) | -19% (8235, 8%) | -16% (78, 32%) | -43% (306, 28%) |
-| sl50_tp50 | -59% (7628, 17%) | -19% (8235, 8%) | -15% (78, 37%) | -43% (306, 29%) |
-| no_stop_tp100 | -56% (7628, 16%) | -19% (8235, 8%) | -10% (78, 31%) | -42% (306, 29%) |
+| base_sl30_tp100 | -57% (7630, 14%) | -19% (8235, 7%) | -12% (78, 26%) | -42% (306, 27%) |
+| wide_sl50_tp100 | -57% (7630, 15%) | -19% (8235, 8%) | -10% (78, 31%) | -42% (306, 28%) |
+| sl30_tp50 | -60% (7630, 16%) | -19% (8235, 8%) | -16% (78, 32%) | -43% (306, 28%) |
+| sl50_tp50 | -59% (7630, 17%) | -19% (8235, 8%) | -15% (78, 37%) | -43% (306, 29%) |
+| no_stop_tp100 | -56% (7630, 16%) | -19% (8235, 8%) | -10% (78, 31%) | -42% (306, 29%) |
 
 Verdict: check the CI column: only a lower bound above 0 is evidence.
 
-Pools seen: 226234. Outcomes:
+Pools seen: 226269. Outcomes:
 
-- missed_window: 140210
-- low_liquidity: 43579
-- proven_liquidity_gone: 20253
-- no_momentum: 8283
-- research_failed: 7620
-- simulated failed buy: 2847
+- missed_window: 140222
+- low_liquidity: 43591
+- proven_liquidity_gone: 20260
+- no_momentum: 8284
+- research_failed: 7622
+- simulated failed buy: 2848
 - proven_low_volume: 2592
 - proven: 306
 - proven_price_collapsed_or_parabolic: 298
@@ -40,4 +40,4 @@ Pools seen: 226234. Outcomes:
 - dip: 78
 - research_passed: 39
 
-Warning: 1709 judged pools had an unreadable mint/freeze value. Check mint_raw / freeze_raw in candidates.csv; the parsing may need fixing.
+Warning: 1710 judged pools had an unreadable mint/freeze value. Check mint_raw / freeze_raw in candidates.csv; the parsing may need fixing.
