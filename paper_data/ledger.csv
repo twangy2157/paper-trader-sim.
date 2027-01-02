@@ -35172,3 +35172,5 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2027-01-02T00:15:04Z,ENTRY,6cfMEqZLyPzondnusG8PBRi1FeZfP4hyx5XMFY9piBYX,XPAY / SOL,0,2.88203941699e-05,100.0,control_no_momentum,,,199.43,score=0.00 momentum=3%,control
 2027-01-02T00:18:19Z,EXIT,FZEDLcdqsPeReodHmPAsjsSDr8ifPXegfJrvGN5Mhc4e,WAR / SOL,0,4.85224257637e-05,100.0,timeout,23.52,23.52,199.43,exit_bar=2027-01-02T00:17:00Z,control
 2027-01-02T00:24:30Z,EXIT,4uM1eCtWa9KY3BvC5CzGTkyuCzk1p2t33nRZi8S4gEZk,Zorth / SOL,0,3.85824963097e-05,100.0,timeout,-4.27,-4.27,199.43,exit_bar=2027-01-02T00:22:00Z,mom
+2027-01-02T00:30:44Z,ENTRY,4DVDQDWWjLmGkmBADB5G4LZrwPTwbYm8jFrpMEfkzuG4,TRUMPEDO / SOL,0,6.69094348476e-05,100.0,research_failed,,,199.43,score=0.00 momentum=65%,mom
+2027-01-02T00:32:25Z,EXIT,G3YBokaZ2vDtQYY2hMF7Lqnp1sGo35dEMpwrNiWn9YSq,TENEO / SOL,0,5.60381478145e-05,100.0,timeout,-3.76,-3.76,199.43,exit_bar=2027-01-02T00:31:00Z,control
