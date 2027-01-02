@@ -35178,3 +35178,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2027-01-02T00:51:19Z,EXIT,GeHenF974qdG3mCvKMTQN6gbgBLdfEMQhaLims71jSi1,1M / USDC,0,4.19077421583e-05,100.0,honeypot,-101.0,-101.0,199.43,exit_bar=2027-01-02T00:50:00Z,mom
 2027-01-02T00:55:50Z,ENTRY,GkzZ875LoVC2Pu2ANteACwXf7bRtvbzXA7fYPLXKnTa3,MONO / SOL,0,0.000109937291579,100.0,control_no_momentum,,,199.43,score=0.00 momentum=0%,control
 2027-01-02T00:59:10Z,ENTRY,CJTEVXEw7VjVdKur3hPcFd9HGUjNMwBdnWZhYD98CAnq,P27 / SOL,0,0.405771447069,100.0,control_no_momentum,,,199.43,score=0.00 momentum=0%,control
+2027-01-02T01:00:46Z,FAILED,FQGThbZkDiFKPQRVbHFEvszeVPW9HuPiTasGU27JPF28,P27 / SOL,0,0.409194211411,0,tx_failed,-0.5,,199.43,"buy reverted, tip lost",control
+2027-01-02T01:00:46Z,ENTRY,9ZWQpVhknn37yJfbkEP9KE5QZ96EMqcvPV4GaqiPXFmV,P27 / SOL,0,0.409491584836,100.0,control_no_momentum,,,199.43,score=0.00 momentum=0%,control
+2027-01-02T01:03:44Z,ENTRY,FZEDLcdqsPeReodHmPAsjsSDr8ifPXegfJrvGN5Mhc4e,WAR / SOL,0,5.64194014537e-05,100.0,proven_pool,,,199.43,age=121min,proven
+2027-01-02T01:05:26Z,EXIT,5dSkWF2CskP3663SBgE5X5zUQd4Sa7ZGVrwQuYopVM4X,sol / SOL,0,8.44193568485e-06,100.0,timeout,-11.17,-11.17,199.43,exit_bar=2027-01-02T01:03:00Z,control
+2027-01-02T01:09:59Z,ENTRY,6VC11yqP1DhKMnN3gonFccVfXRAtgLLKgpiKLb5kGJ1C,P27 / SOL,0,5.11824871348e-05,100.0,control_no_momentum,,,199.43,score=0.00 momentum=7%,control
