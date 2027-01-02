@@ -35536,3 +35536,5 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2027-01-02T17:25:34Z,FAILED,J5PHUUpgzRrHatWz2PCi3PQ1qgiRCorNAU4n2qCDYt4D,SPAWN / SOL,0,1.7670173555e-05,0,tx_failed,-0.5,,199.43,"buy reverted, tip lost",control
 2027-01-02T17:28:37Z,ENTRY,55APJ6LioHcz9jjTMkhadQ7XX5v6F31L4hN9yMs2ipPg,zerocoin / SOL,0,2.92558170609e-05,100.0,control_no_momentum,,,199.43,score=0.00 momentum=0%,control
 2027-01-02T17:28:37Z,ENTRY,GzUtmwPQDEUrsQabEB1VjfZi68WGXWvrUkumCbTERtAq,ru / SOL,0,6.83309995422e-06,100.0,control_no_momentum,,,199.43,score=0.00 momentum=-57%,control
+2027-01-02T17:34:58Z,ENTRY,6VHiZoKgMpeA9ZBcMhWwRA8UCZjBmkoQQ1GjCQFaBm3r,XGAMES / SOL,0,9.32158544998e-05,100.0,research_failed,,,199.43,score=0.00 momentum=65%,mom
+2027-01-02T17:41:46Z,EXIT,4qMaSEyMhk2htYVUYatnPcNu8DQvPc6xCG4JRz3iA8Qr,TomCat / SOL,0,7.2583645158e-06,100.0,timeout,-9.35,-9.35,199.43,exit_bar=2027-01-02T17:40:00Z,control
