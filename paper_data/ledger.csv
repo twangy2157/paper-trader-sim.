@@ -35402,3 +35402,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2027-01-02T11:13:21Z,FAILED,47sQE2kHvCzND9a8XdyGHVwF6By1m5cpMYbdGTGmZS9W,RICK / USDC,0,9.90779887762e-06,0,tx_failed,-0.5,,199.43,"buy reverted, tip lost",control
 2027-01-02T11:14:45Z,EXIT,BSgUwfn4t7ujLM4Uc3ex82tpr2seDFpo8itrXHf4u43a,AOH / SOL,0,0.000125373060487,100.0,sl,-100.03,-100.03,199.43,exit_bar=2027-01-02T10:16:00Z,mom
 2027-01-02T11:17:48Z,ENTRY,BA975rHy1mrKwVnMesP5SKkfeLFeLctFivLU3StdmWtf,P27 / SOL,0,0.507461871417,100.0,control_no_momentum,,,199.43,score=0.00 momentum=0%,control
+2027-01-02T11:19:36Z,ENTRY,6tNtZdjSG2AZWKzWLvAJjxZveQs1nJ5qBFqMVp9BtuX4,faucet / SOL,0,1.33158518644e-05,100.0,research_failed,,,199.43,score=0.00 momentum=114%,mom
+2027-01-02T11:19:36Z,ENTRY,GgyHLCg3PgUp1PP4n94KekDjvfvFMJfAK9TNxQ2KwRvQ,Sadtron / SOL,0,9.99946492802e-06,100.0,control_no_momentum,,,199.43,score=0.00 momentum=0%,control
+2027-01-02T11:21:14Z,EXIT,GUZ8pmkRQdun4AQErNVE96hY4EnSr8mAH1DJ9u3Tkh7V,CIGCAT / SOL,0,9.62648619124e-06,100.0,timeout,-5.46,-5.46,199.43,exit_bar=2027-01-02T11:19:00Z,control
+2027-01-02T11:22:39Z,EXIT,D4jafupHLKR4dXMzXa862xv8N2bhLhLeSvypai4ycPj4,Willow / SOL,0,2.3273437608e-05,100.0,tp,92.3,92.3,199.43,exit_bar=2027-01-02T10:53:00Z,mom
