@@ -35197,3 +35197,8 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2027-01-02T05:53:21Z,EXIT,G3YBokaZ2vDtQYY2hMF7Lqnp1sGo35dEMpwrNiWn9YSq,TENEO / SOL,0,6.36324436834e-05,100.0,timeout,4.02,4.02,199.43,exit_bar=2027-01-02T04:18:00Z,proven
 2027-01-02T05:54:55Z,EXIT,EAueKKRM9pn4wh2jE3Y9GKc35nuq2X3gpcTUNmTpArrQ,LiveWar / SOL,0,1.17250886075e-06,100.0,rug,-98.52,-98.52,199.43,exit_bar=2027-01-02T01:36:00Z,mom
 2027-01-02T06:04:12Z,FAILED,3hE8v2M3z7TAEfdp1JiKxEXcxYYVH7sPV5qdCuZ2ugpD,mmrich / USDC,0,8.63264481062e-06,0,tx_failed,-0.5,,199.43,"buy reverted, tip lost",control
+2027-01-02T06:07:17Z,ENTRY,H3zfudy9QNF1TeNYPCvMnAJaD1MVZvMx4GbfhHb6BTha,fun / SOL,0,1.52993474424e-05,100.0,research_failed,,,199.43,score=0.00 momentum=484%,mom
+2027-01-02T06:10:21Z,ENTRY,G8L9nkHKSsrjuLg8j8XzAKgp2LbjK8ZbTzy74pMHRjpt,Opium / SOL,0,1.89861640235e-05,100.0,control_no_momentum,,,199.43,score=0.00 momentum=-0%,control
+2027-01-02T06:11:45Z,ENTRY,GyF81LG17qXsMutiPg4jRJTYjDuvhLpxV35PGQ29vFzS,oracle / SOL,0,2.5007290932e-05,100.0,research_failed,,,199.43,score=0.00 momentum=73%,mom
+2027-01-02T06:13:24Z,FAILED,AVdJoSwXQkEAWwH3puunLVXmyqZAJApmfxkkb6viBvCs,SOLC / SOL,0,1.53749357965e-05,0,tx_failed,-0.5,,199.43,"buy reverted, tip lost",mom
+2027-01-02T06:14:48Z,ENTRY,AK4CqAHLRYn6zHAiyFBPcb97b42QT41FYaxqwaLJHnoX,Iran / SOL,0,5.40999578947e-05,100.0,research_failed,,,199.43,score=0.00 momentum=16%,mom
