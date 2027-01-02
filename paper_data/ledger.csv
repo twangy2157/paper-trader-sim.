@@ -35239,3 +35239,10 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2027-01-02T07:19:42Z,ENTRY,7en5qrPysAMf3GKTF8QhjDGt73VusKk4rKY3zhhzN1W5,THELASTOFUS / SOL,0,8.16509420984e-06,100.0,control_no_momentum,,,199.43,score=0.00 momentum=-7%,control
 2027-01-02T07:19:42Z,ENTRY,F4KNNghBxk8W4ToLQt9ySyJ2RLx9kYrQUzaiGMnF5wCP,faucet / SOL,0,1.88646036499e-05,100.0,research_failed,,,199.43,score=0.00 momentum=25%,mom
 2027-01-02T07:19:42Z,ENTRY,Cy1wzvzPDyAEZsUNwLQ4jidycLho2dwQQ4KyrKtwfwvu,OUTCOME / SOL,0,5.17228327605e-05,100.0,control_no_momentum,,,199.43,score=0.00 momentum=5%,control
+2027-01-02T07:23:09Z,ENTRY,A5zqPkoRCL6qViRWwg4ZADPcF7SAehZXSA3j8axGTkV7,Katniss / SOL,0,1.19973741967e-05,100.0,research_failed,,,199.43,score=0.00 momentum=82%,mom
+2027-01-02T07:24:34Z,EXIT,HqjYU139BqVGiStnWALmnh23t1nZZcFTrCcngbjPiZ7P,TACR / SOL,0,7.58764798555e-05,100.0,timeout,51.01,51.01,199.43,exit_bar=2027-01-02T07:23:00Z,mom
+2027-01-02T07:26:13Z,ENTRY,3YvuLwYUr3aJJ2EruwDwmbpmoDBbH1AMGYU7WRHzBf3q,CHUNKYBOY / SOL,0,0.000173477357453,100.0,research_failed,,,199.43,score=0.00 momentum=256%,mom
+2027-01-02T07:27:37Z,ENTRY,GbEoD3EYtFZhxJzv2ZqT9TDLkUkD122dUruq95xNRkeE,1M / USDC,0,1.02132050032e-05,100.0,control_no_momentum,,,199.43,score=0.00 momentum=0%,control
+2027-01-02T07:29:16Z,ENTRY,2V5H1C1VAuUxra8M21hLdaMsUG87LXTdD7saR7cf8F88,BEETC / SOL,0,1.97759166699e-05,100.0,research_failed,,,199.43,score=0.00 momentum=50%,mom
+2027-01-02T07:30:40Z,ENTRY,tMkEK86jXXFyzCby6WzZDntcTn1FYu5NwWtBB9Ecu73,GROKBOY / SOL,0,2.37304416073e-05,100.0,control_no_momentum,,,199.43,score=0.00 momentum=0%,control
+2027-01-02T07:30:40Z,ENTRY,4DNxSi3haDsmmE2YawtVmPPfg1ywqFLbfYf6ATWYnNBR,CHUNKYBOY / SOL,0,0.000233229232824,100.0,research_failed,,,199.43,score=0.00 momentum=466%,mom
