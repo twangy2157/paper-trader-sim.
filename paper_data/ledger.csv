@@ -35208,3 +35208,10 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2027-01-02T06:33:36Z,ENTRY,ACh8Jgzr8378Fd7pSXGQDo2XUP7bwwu7AJf2MuNTtvHB,LMRNK / SOL,0,7.77062112019e-06,100.0,control_no_momentum,,,199.43,score=0.00 momentum=0%,control
 2027-01-02T06:36:39Z,ENTRY,D7MsYykAyYQAAvXqbpZb5RXxEsTQXRTD5mq89R6tvXUS,PLETHORA / SOL,0,3.61877108487e-05,100.0,research_failed,,,199.43,score=0.00 momentum=344%,mom
 2027-01-02T06:36:39Z,ENTRY,2p43YH11beopJJQKLATBgLhymS8r6aews6bjLBLV9LFh,TACR / SOL,0,0.013789458011,100.0,control_no_momentum,,,199.43,score=0.00 momentum=2%,control
+2027-01-02T06:41:29Z,ENTRY,25EVfex6qCtVAeA6UVGfMc46MV4ZMkAjen1G5LHSE1Z5,P27 / SOL,0,0.0150419665097,100.0,control_no_momentum,,,199.43,score=0.00 momentum=1%,control
+2027-01-02T06:43:00Z,ENTRY,27n42h2Thr7EGL9WKU6AT5zNuj2MUPg9DmL5NDQS5nNU,$BRMK / SOL,0,1.03865466994e-05,100.0,control_no_momentum,,,199.43,score=0.00 momentum=0%,control
+2027-01-02T06:44:25Z,ENTRY,8YLc2wwDdnkDT6SzNup8qkzsahWpv3bCDHqibsiJoFjf,GROKBOY / SOL,0,7.70077518964e-05,100.0,research_failed,,,199.43,score=0.00 momentum=177%,mom
+2027-01-02T06:45:56Z,FAILED,6GLhnqdRLk6otv1qdzA1gW4ncLRKcfCc2TAXkpBDkFNm,fomo / SOL,0,4.61976011146e-05,0,tx_failed,-0.5,,199.43,"buy reverted, tip lost",mom
+2027-01-02T06:45:56Z,ENTRY,3RQz3Xeamt8vPKPohAqA4jbFSMx3j78mnHJjbmuyEDSP,Yarus / SOL,0,1.30950151626e-05,100.0,research_failed,,,199.43,score=0.00 momentum=65%,mom
+2027-01-02T06:47:28Z,ENTRY,3JD2wJXTZ2mDSaRtHtSrWU14pSkcALrSppgw7ciVsnqy,领头羊 / SOL,0,1.51634486504e-05,100.0,research_failed,,,199.43,score=0.00 momentum=98%,mom
+2027-01-02T06:47:28Z,ENTRY,AGhVJXDTmKegnpC4bZAsb3TfsW7R17Xe26DNkY1p2DAW,ROBOT / SOL,0,9.34474454289e-06,100.0,control_no_momentum,,,199.43,score=0.00 momentum=0%,control
