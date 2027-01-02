@@ -35437,3 +35437,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2027-01-02T14:21:28Z,ENTRY,5Rgt8paj5AJReDd7g1SSjSBNFsbjMif6fEdbHWE83bat,DOGE PAID / SOL,0,7.91850173252e-06,100.0,control_no_momentum,,,199.43,score=0.00 momentum=0%,control
 2027-01-02T14:24:30Z,ENTRY,6KHFGprnByeawctCrDoqYvpgoTgNusDJKCWdFvaP1wVh,BNCᅠ / USDT,0,1.03303916818,100.0,control_no_momentum,,,199.43,score=0.00 momentum=0%,control
 2027-01-02T14:27:33Z,ENTRY,BHDDxmoCRmp74DxcrgvDRJ5XM1Vd7b5VajPcKCnpxFLo,XCOL / SOL,0,0.0119555886312,100.0,control_no_momentum,,,199.43,score=0.00 momentum=-0%,control
+2027-01-02T14:32:23Z,EXIT,2rAyU9YN7FBCWyAZHLzTcv8o8qYqJGwWudFgJs56mBSR,BPV / SOL,0,3.68565770749e-05,100.0,timeout,0.46,0.46,199.43,exit_bar=2027-01-02T14:30:00Z,mom
+2027-01-02T14:35:19Z,EXIT,73WySi6e9DKiVLrhZ2417tazA3zboxHntCXLVC9eCfcL,TACR / SOL,0,0.652950972252,100.0,timeout,-6.02,-6.02,199.43,exit_bar=2027-01-02T14:33:00Z,control
+2027-01-02T14:36:43Z,ENTRY,HkbjEicsMrsZT3Nch9wBRdLpnEmSUvJM5TqQYCtWf8W3,Yang 2027 / SOL,0,3.18599996469e-05,100.0,research_failed,,,199.43,score=0.00 momentum=40%,mom
+2027-01-02T14:36:43Z,ENTRY,77XiBK8NMBAVJqgNr6zaaiBzkBvDLccT3VRH63kKKm8r,FCR / SOL,0,0.0274281989155,100.0,control_no_momentum,,,199.43,score=0.00 momentum=1%,control
