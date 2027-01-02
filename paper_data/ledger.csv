@@ -35519,3 +35519,7 @@ ts,event,pool,name,filter,price,size_usd,reason,pnl_usd,ret_pct,cash_after,note,
 2027-01-02T16:52:04Z,EXIT,9sqo14QCo4MKVokMuoac7LfpgvLavhoaVPqEgbwN1LQq,RICK / USDC,0,1.57652301033e-05,100.0,timeout,-6.0,-6.0,199.43,exit_bar=2027-01-02T16:51:00Z,control
 2027-01-02T16:53:29Z,ENTRY,GKUMy6LYMkvJoS3TuciW1BB9nDkGseSesRZnd6W9Xude,GROK5 / SOL,0,0.000108820964393,100.0,research_failed,,,199.43,score=0.00 momentum=391%,mom
 2027-01-02T16:55:00Z,ENTRY,9E4svKUgrnW1HwiJPwonr6PGx4froqXnF4EsHn3WwoFL,LM / SOL,0,3.1272074675e-05,100.0,control_no_momentum,,,199.43,score=0.00 momentum=0%,control
+2027-01-02T16:59:36Z,EXIT,2UCPmhaTiB478X9ocav2iUT5HEawd7wtuXtNXrMdt9XB,GROKCADE / SOL,0,3.07486173742e-05,100.0,timeout,-4.21,-4.21,199.43,exit_bar=2027-01-02T16:57:00Z,control
+2027-01-02T17:07:20Z,ENTRY,Aqrg9JFMGzyMqX88ut3rGKzP4feySVbpEZmnXpxSDh5n,GROK5 / SOL,0,3.61046379707e-05,100.0,control_no_momentum,,,199.43,score=0.00 momentum=-7%,control
+2027-01-02T17:07:20Z,FAILED,3wkyPerLcdDAPi31Nq1WPArKuhefMrBtdDj6AtnStVMJ,LM / SOL,0,9.36689209001e-05,0,tx_failed,-0.5,,199.43,"buy reverted, tip lost",control
+2027-01-02T17:08:44Z,ENTRY,CzJtE474KVcTmHD4auADeGeeo8vuXoyDqaVfY9tM4Y8V,GROK5 / SOL,0,1.84575621288e-05,100.0,control_no_momentum,,,199.43,score=0.00 momentum=1%,control
